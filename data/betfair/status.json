@@ -30,13 +30,13 @@
  ],
  "firstDay": "2026-11-20",
  "days": 7,
- "marketsFollowed": 4,
- "awaitingResult": 52,
- "catalogueAt": "2026-11-28T15:02:13.808Z",
+ "marketsFollowed": 2,
+ "awaitingResult": 2,
+ "catalogueAt": "2026-11-28T18:02:16.129Z",
  "delayedData": true,
- "betfairCalls": 2951,
+ "betfairCalls": 3095,
  "errors": 11,
  "lastError": "Unexpected token < in JSON at position 0",
  "lastErrorAt": "2026-11-17T08:59:53.959Z",
- "now": "2026-11-28T15:30:02.496Z"
+ "now": "2026-11-28T18:25:46.114Z"
 }
