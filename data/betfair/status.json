@@ -27,14 +27,14 @@
   "English Sky Bet League 2"
  ],
  "firstDay": "2026-11-20",
- "days": 7,
- "marketsFollowed": 0,
+ "days": 8,
+ "marketsFollowed": 44,
  "awaitingResult": 0,
- "catalogueAt": "2026-11-29T15:02:28.185Z",
+ "catalogueAt": "2026-11-29T18:32:30.842Z",
  "delayedData": true,
- "betfairCalls": 3151,
+ "betfairCalls": 3171,
  "errors": 11,
  "lastError": "Unexpected token < in JSON at position 0",
  "lastErrorAt": "2026-11-17T08:59:53.959Z",
- "now": "2026-11-29T15:31:31.176Z"
+ "now": "2026-11-29T18:51:25.612Z"
 }
