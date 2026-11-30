@@ -1,67 +1,67 @@
 {
- "generated": "2026-11-30T03:23+00:00",
+ "generated": "2026-11-30T12:15+00:00",
  "tagged": 19,
- "settled": 13,
+ "settled": 19,
  "matches": [
   {
    "date": "2026-11-28",
    "home": "Bromley",
    "away": "Burton",
    "tags": "Burton (Joe Lewis): injury - first-choice defender out - forced off v Luton expected to miss - Sports Mole 26/11",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "0-3",
+   "shift": 0.0185,
+   "move": -0.0106
   },
   {
    "date": "2026-11-28",
    "home": "Wycombe",
    "away": "Bradford",
    "tags": "Bradford (Ibou Touray): suspended - regular defender - yellow card accumulation - Sports Mole 26/11",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "2-2",
+   "shift": 0.0119,
+   "move": -0.0471
   },
   {
    "date": "2026-11-28",
    "home": "Luton",
    "away": "Oxford",
    "tags": "Luton (Jordan Clark): injury - regular attacking midfielder out - forced off v Burton expected to miss - Sports Mole 26/11",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "2-2",
+   "shift": -0.0185,
+   "move": -0.0183
   },
   {
    "date": "2026-11-28",
    "home": "Leicester",
    "away": "Mansfield",
    "tags": "Leicester (Will Smallbone): injury - key midfielder out - still out after Huddersfield injury 21/11 - Sports Mole 26/11",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "1-0",
+   "shift": -0.0185,
+   "move": 0.0047
   },
   {
    "date": "2026-11-28",
    "home": "Swindon",
    "away": "Chesterfield",
    "tags": "Swindon: manager sacked - caretakers in charge - Holloway sacked 23/11 Gunning and Mildenhall interim - LiveScore 26/11",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "0-2",
+   "shift": -0.0092,
+   "move": -0.0992
   },
   {
    "date": "2026-11-28",
    "home": "Peterboro",
    "away": "Cambridge",
    "tags": "Cambridge (Kelland Watts): doubt - first-choice CB - forced off v Stockport - Sports Mole 26/11",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "1-2",
+   "shift": 0.0094,
+   "move": 0.0744
   },
   {
    "date": "2026-11-24",
@@ -202,7 +202,7 @@
   "note": "34 Sat fixtures tagged 27 Nov + 12 L1 Tue 1 Dec from FWP - no new previews - L2 Tue fixtures unknown"
  },
  "runs": 8,
- "moved_our_way_pct": 0.615,
- "capture": -0.56,
- "avg_shift_pts": 2.7
+ "moved_our_way_pct": 0.579,
+ "capture": -0.43,
+ "avg_shift_pts": 2.3
 }
