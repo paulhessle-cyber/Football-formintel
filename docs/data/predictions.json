@@ -1,6 +1,6 @@
 {
  "version": "0.9",
- "generated": "2026-11-29T18:51+00:00",
+ "generated": "2026-11-30T03:23+00:00",
  "model_fitted_to": "2026-11-26",
  "min_edge": 0.05,
  "error": null,
@@ -30,7 +30,7 @@
    "home": "Leyton Orient",
    "away": "Peterboro",
    "xg": {
-    "home": 1.76,
+    "home": 1.75,
     "away": 1.37
    },
    "xg_model": {
@@ -42,11 +42,11 @@
     "away": 1.29
    },
    "prob": {
-    "h": 0.458,
-    "d": 0.241,
-    "a": 0.301,
-    "o25": 0.621,
-    "u25": 0.379
+    "h": 0.456,
+    "d": 0.243,
+    "a": 0.3,
+    "o25": 0.619,
+    "u25": 0.381
    },
    "prob_base": {
     "h": 0.475,
@@ -66,2387 +66,14 @@
     "w_ou25": 0.017
    },
    "prob_market": {
-    "h": 0.458,
-    "d": 0.241,
-    "a": 0.301
-   },
-   "fair": {
-    "h": 2.19,
-    "d": 4.15,
-    "a": 3.32,
-    "o25": 1.61,
-    "u25": 2.64
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 2.3,
-    "d": 4.36,
-    "a": 3.48,
-    "o25": 1.69,
-    "u25": 2.77
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.4575,
-     0.2411,
-     0.3014
-    ],
-    "first": [
-     0.3629,
-     0.2742,
-     0.3629
-    ],
-    "first_at": 1795966348377,
-    "at": 1795977150997,
-    "move": 0.1561,
-    "mt": 400,
-    "over": 0.6218
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Burton",
-   "away": "Wigan",
-   "xg": {
-    "home": 1.25,
-    "away": 1.32
-   },
-   "xg_model": {
-    "home": 1.24,
-    "away": 1.0
-   },
-   "xg_base": {
-    "home": 1.24,
-    "away": 1.0
-   },
-   "prob": {
-    "h": 0.322,
-    "d": 0.273,
-    "a": 0.405,
-    "o25": 0.519,
-    "u25": 0.481
-   },
-   "prob_base": {
-    "h": 0.414,
-    "d": 0.292,
-    "a": 0.295
-   },
-   "prob_model": {
-    "h": 0.414,
-    "d": 0.292,
-    "a": 0.295,
-    "o25": 0.389,
-    "u25": 0.611
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.322,
-    "d": 0.273,
-    "a": 0.405
-   },
-   "fair": {
-    "h": 3.1,
-    "d": 3.67,
-    "a": 2.47,
-    "o25": 1.93,
-    "u25": 2.08
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 3.26,
-    "d": 3.85,
-    "a": 2.59,
-    "o25": 2.02,
-    "u25": 2.18
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.3221,
-     0.2725,
-     0.4054
-    ],
-    "first": [
-     0.3629,
-     0.2742,
-     0.3629
-    ],
-    "first_at": 1795966348377,
-    "at": 1795977150997,
-    "move": -0.0833,
-    "mt": 0,
-    "over": 0.5212
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Notts County",
-   "away": "AFC Wimbledon",
-   "xg": {
-    "home": 1.73,
-    "away": 0.88
-   },
-   "xg_model": {
-    "home": 1.55,
-    "away": 0.85
-   },
-   "xg_base": {
-    "home": 1.55,
-    "away": 0.85
-   },
-   "prob": {
-    "h": 0.581,
-    "d": 0.244,
-    "a": 0.175,
-    "o25": 0.512,
-    "u25": 0.488
-   },
-   "prob_base": {
-    "h": 0.536,
-    "d": 0.262,
-    "a": 0.202
-   },
-   "prob_model": {
-    "h": 0.536,
-    "d": 0.262,
-    "a": 0.202,
-    "o25": 0.428,
-    "u25": 0.572
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.581,
-    "d": 0.244,
-    "a": 0.175
-   },
-   "fair": {
-    "h": 1.72,
-    "d": 4.1,
-    "a": 5.7,
-    "o25": 1.95,
-    "u25": 2.05
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 1.81,
-    "d": 4.3,
-    "a": 5.98,
-    "o25": 2.05,
-    "u25": 2.15
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.5805,
-     0.244,
-     0.1755
-    ],
-    "first": [
-     0.3629,
-     0.2742,
-     0.3629
-    ],
-    "first_at": 1795966348377,
-    "at": 1795977150997,
-    "move": 0.405,
-    "mt": 0,
-    "over": 0.5136
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Barnsley",
-   "away": "Wycombe",
-   "xg": {
-    "home": 1.53,
-    "away": 1.65
-   },
-   "xg_model": {
-    "home": 1.52,
-    "away": 1.57
-   },
-   "xg_base": {
-    "home": 1.52,
-    "away": 1.57
-   },
-   "prob": {
-    "h": 0.351,
-    "d": 0.24,
-    "a": 0.41,
-    "o25": 0.631,
-    "u25": 0.369
-   },
-   "prob_base": {
-    "h": 0.366,
-    "d": 0.244,
-    "a": 0.39
-   },
-   "prob_model": {
-    "h": 0.366,
-    "d": 0.244,
-    "a": 0.39,
-    "o25": 0.597,
-    "u25": 0.403
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.351,
-    "d": 0.24,
-    "a": 0.41
-   },
-   "fair": {
-    "h": 2.85,
-    "d": 4.17,
-    "a": 2.44,
-    "o25": 1.58,
-    "u25": 2.71
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 2.99,
-    "d": 4.38,
-    "a": 2.56,
-    "o25": 1.66,
-    "u25": 2.85
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.3508,
-     0.2396,
-     0.4096
-    ],
-    "first": [
-     0.3629,
-     0.2742,
-     0.3629
-    ],
-    "first_at": 1795966348377,
-    "at": 1795977150997,
-    "move": -0.0588,
-    "mt": 1492,
-    "over": 0.6319
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Mansfield",
-   "away": "Stockport",
-   "xg": {
-    "home": 1.14,
-    "away": 1.71
-   },
-   "xg_model": {
-    "home": 1.28,
-    "away": 1.39
-   },
-   "xg_base": {
-    "home": 1.28,
-    "away": 1.39
-   },
-   "prob": {
-    "h": 0.217,
-    "d": 0.246,
-    "a": 0.536,
-    "o25": 0.566,
-    "u25": 0.434
-   },
-   "prob_base": {
-    "h": 0.341,
-    "d": 0.266,
-    "a": 0.393
-   },
-   "prob_model": {
-    "h": 0.341,
-    "d": 0.266,
-    "a": 0.393,
-    "o25": 0.497,
-    "u25": 0.503
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.217,
-    "d": 0.246,
-    "a": 0.536
-   },
-   "fair": {
-    "h": 4.6,
-    "d": 4.06,
-    "a": 1.86,
-    "o25": 1.77,
-    "u25": 2.31
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 4.83,
-    "d": 4.26,
-    "a": 1.96,
-    "o25": 1.85,
-    "u25": 2.42
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.2175,
-     0.2463,
-     0.5362
-    ],
-    "first": [
-     0.3629,
-     0.2742,
-     0.3629
-    ],
-    "first_at": 1795966348377,
-    "at": 1795977150997,
-    "move": -0.3187,
-    "mt": 0,
-    "over": 0.5675
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Cambridge",
-   "away": "Leicester",
-   "xg": {
-    "home": 1.24,
-    "away": 1.66
-   },
-   "xg_model": {
-    "home": 1.16,
-    "away": 1.33
-   },
-   "xg_base": {
-    "home": 1.16,
-    "away": 1.33
-   },
-   "prob": {
-    "h": 0.272,
-    "d": 0.237,
-    "a": 0.491,
-    "o25": 0.611,
-    "u25": 0.389
-   },
-   "prob_base": {
-    "h": 0.323,
-    "d": 0.276,
-    "a": 0.402
-   },
-   "prob_model": {
-    "h": 0.323,
-    "d": 0.276,
-    "a": 0.402,
-    "o25": 0.454,
-    "u25": 0.546
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.272,
-    "d": 0.237,
-    "a": 0.491
-   },
-   "fair": {
-    "h": 3.67,
-    "d": 4.22,
-    "a": 2.04,
-    "o25": 1.64,
-    "u25": 2.57
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 3.86,
-    "d": 4.43,
-    "a": 2.14,
-    "o25": 1.72,
-    "u25": 2.7
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.2722,
-     0.2368,
-     0.491
-    ],
-    "first": [
-     0.3629,
-     0.2742,
-     0.3629
-    ],
-    "first_at": 1795966348377,
-    "at": 1795977150997,
-    "move": -0.2188,
-    "mt": 1838,
-    "over": 0.6138
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Oxford",
-   "away": "Sheffield Weds",
-   "xg": {
-    "home": 1.65,
-    "away": 1.29
-   },
-   "xg_model": {
-    "home": 1.66,
-    "away": 1.04
-   },
-   "xg_base": {
-    "home": 1.66,
-    "away": 1.04
-   },
-   "prob": {
-    "h": 0.431,
-    "d": 0.253,
-    "a": 0.316,
-    "o25": 0.6,
-    "u25": 0.4
-   },
-   "prob_base": {
-    "h": 0.516,
-    "d": 0.25,
-    "a": 0.234
-   },
-   "prob_model": {
-    "h": 0.516,
-    "d": 0.25,
-    "a": 0.234,
-    "o25": 0.506,
-    "u25": 0.494
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.431,
-    "d": 0.253,
-    "a": 0.316
-   },
-   "fair": {
-    "h": 2.32,
-    "d": 3.95,
-    "a": 3.17,
-    "o25": 1.67,
-    "u25": 2.5
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 2.44,
-    "d": 4.15,
-    "a": 3.33,
-    "o25": 1.75,
-    "u25": 2.63
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.4312,
-     0.2533,
-     0.3155
-    ],
-    "first": [
-     0.4363,
-     0.2517,
-     0.3119
-    ],
-    "first_at": 1795968148728,
-    "at": 1795977150997,
-    "move": -0.0087,
-    "mt": 0,
-    "over": 0.602
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Bradford",
-   "away": "Milton Keynes Dons",
-   "xg": {
-    "home": 1.48,
-    "away": 1.16
-   },
-   "xg_model": {
-    "home": 1.36,
-    "away": 0.99
-   },
-   "xg_base": {
-    "home": 1.36,
-    "away": 0.99
-   },
-   "prob": {
-    "h": 0.436,
-    "d": 0.264,
-    "a": 0.3,
-    "o25": 0.53,
-    "u25": 0.47
-   },
-   "prob_base": {
-    "h": 0.45,
-    "d": 0.28,
-    "a": 0.27
-   },
-   "prob_model": {
-    "h": 0.45,
-    "d": 0.28,
-    "a": 0.27,
-    "o25": 0.419,
-    "u25": 0.581
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.436,
-    "d": 0.264,
+    "h": 0.456,
+    "d": 0.243,
     "a": 0.3
    },
    "fair": {
-    "h": 2.29,
-    "d": 3.78,
-    "a": 3.34,
-    "o25": 1.89,
-    "u25": 2.13
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 2.41,
-    "d": 3.97,
-    "a": 3.5,
-    "o25": 1.98,
-    "u25": 2.23
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.4358,
-     0.2644,
-     0.2998
-    ],
-    "first": [
-     0.4358,
-     0.2644,
-     0.2998
-    ],
-    "first_at": 1795968148783,
-    "at": 1795977151074,
-    "move": 0.0,
-    "mt": 0,
-    "over": 0.5315
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Huddersfield",
-   "away": "Stevenage",
-   "xg": {
-    "home": 1.78,
-    "away": 0.86
-   },
-   "xg_model": {
-    "home": 1.36,
-    "away": 0.91
-   },
-   "xg_base": {
-    "home": 1.36,
-    "away": 0.91
-   },
-   "prob": {
-    "h": 0.634,
-    "d": 0.215,
-    "a": 0.15,
-    "o25": 0.535,
-    "u25": 0.465
-   },
-   "prob_base": {
-    "h": 0.47,
-    "d": 0.283,
-    "a": 0.247
-   },
-   "prob_model": {
-    "h": 0.47,
-    "d": 0.283,
-    "a": 0.247,
-    "o25": 0.396,
-    "u25": 0.604
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.634,
-    "d": 0.215,
-    "a": 0.15
-   },
-   "fair": {
-    "h": 1.58,
-    "d": 4.65,
-    "a": 6.65,
-    "o25": 1.87,
-    "u25": 2.15
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 1.66,
-    "d": 4.88,
-    "a": 6.98,
-    "o25": 1.96,
-    "u25": 2.26
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.6343,
-     0.2153,
-     0.1505
-    ],
-    "first": [
-     0.6343,
-     0.2153,
-     0.1505
-    ],
-    "first_at": 1795968148728,
-    "at": 1795977150997,
-    "move": 0.0,
-    "mt": 2,
-    "over": 0.5376
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Blackpool",
-   "away": "Luton",
-   "xg": {
-    "home": 1.18,
-    "away": 1.92
-   },
-   "xg_model": {
-    "home": 1.28,
-    "away": 1.59
-   },
-   "xg_base": {
-    "home": 1.28,
-    "away": 1.59
-   },
-   "prob": {
-    "h": 0.204,
-    "d": 0.217,
-    "a": 0.58,
-    "o25": 0.628,
-    "u25": 0.372
-   },
-   "prob_base": {
-    "h": 0.307,
-    "d": 0.252,
-    "a": 0.442
-   },
-   "prob_model": {
-    "h": 0.307,
-    "d": 0.252,
-    "a": 0.442,
-    "o25": 0.547,
-    "u25": 0.453
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.204,
-    "d": 0.217,
-    "a": 0.58
-   },
-   "fair": {
-    "h": 4.91,
-    "d": 4.61,
-    "a": 1.73,
-    "o25": 1.59,
-    "u25": 2.69
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 5.16,
-    "d": 4.85,
-    "a": 1.81,
-    "o25": 1.67,
-    "u25": 2.83
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.2036,
-     0.2167,
-     0.5797
-    ],
-    "first": [
-     0.2289,
-     0.2356,
-     0.5356
-    ],
-    "first_at": 1795968148783,
-    "at": 1795977151074,
-    "move": -0.0694,
-    "mt": 7,
-    "over": 0.6297
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Accrington",
-   "away": "Crewe",
-   "xg": {
-    "home": 1.52,
-    "away": 1.1
-   },
-   "xg_model": {
-    "home": 1.45,
-    "away": 1.06
-   },
-   "xg_base": {
-    "home": 1.45,
-    "away": 1.06
-   },
-   "prob": {
-    "h": 0.464,
-    "d": 0.271,
-    "a": 0.265,
-    "o25": 0.499,
-    "u25": 0.501
-   },
-   "prob_base": {
-    "h": 0.459,
-    "d": 0.269,
-    "a": 0.272
-   },
-   "prob_model": {
-    "h": 0.459,
-    "d": 0.269,
-    "a": 0.272,
-    "o25": 0.459,
-    "u25": 0.541
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.464,
-    "d": 0.271,
-    "a": 0.265
-   },
-   "fair": {
-    "h": 2.15,
-    "d": 3.69,
-    "a": 3.78,
-    "o25": 2.0,
-    "u25": 2.0
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 2.26,
-    "d": 3.87,
-    "a": 3.97,
-    "o25": 2.1,
-    "u25": 2.1
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.4643,
-     0.271,
-     0.2647
-    ],
-    "first": [
-     0.4667,
-     0.2662,
-     0.2671
-    ],
-    "first_at": 1795968148728,
-    "at": 1795977150997,
-    "move": 0.0,
-    "mt": 0,
-    "over": 0.5
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Barnet",
-   "away": "Rotherham",
-   "xg": {
-    "home": 1.98,
-    "away": 0.99
-   },
-   "xg_model": {
-    "home": 1.82,
-    "away": 0.93
-   },
-   "xg_base": {
-    "home": 1.82,
-    "away": 0.93
-   },
-   "prob": {
-    "h": 0.606,
-    "d": 0.219,
-    "a": 0.175,
-    "o25": 0.596,
-    "u25": 0.404
-   },
-   "prob_base": {
-    "h": 0.58,
-    "d": 0.233,
-    "a": 0.187
-   },
-   "prob_model": {
-    "h": 0.58,
-    "d": 0.233,
-    "a": 0.187,
-    "o25": 0.52,
-    "u25": 0.48
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.606,
-    "d": 0.219,
-    "a": 0.175
-   },
-   "fair": {
-    "h": 1.65,
-    "d": 4.57,
-    "a": 5.72,
-    "o25": 1.68,
-    "u25": 2.48
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 1.73,
-    "d": 4.79,
-    "a": 6.0,
-    "o25": 1.76,
-    "u25": 2.6
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.6061,
-     0.219,
-     0.1749
-    ],
-    "first": [
-     0.5868,
-     0.2238,
-     0.1894
-    ],
-    "first_at": 1795968148783,
-    "at": 1795977151074,
-    "move": 0.0338,
-    "mt": 0,
-    "over": 0.5974
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Cheltenham",
-   "away": "Rochdale",
-   "xg": {
-    "home": 1.52,
-    "away": 1.29
-   },
-   "xg_model": {
-    "home": 1.26,
-    "away": 1.45
-   },
-   "xg_base": {
-    "home": 1.26,
-    "away": 1.45
-   },
-   "prob": {
-    "h": 0.452,
-    "d": 0.256,
-    "a": 0.292,
-    "o25": 0.549,
-    "u25": 0.451
-   },
-   "prob_base": {
-    "h": 0.326,
-    "d": 0.262,
-    "a": 0.412
-   },
-   "prob_model": {
-    "h": 0.326,
-    "d": 0.262,
-    "a": 0.412,
-    "o25": 0.509,
-    "u25": 0.491
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.452,
-    "d": 0.256,
-    "a": 0.292
-   },
-   "fair": {
-    "h": 2.21,
-    "d": 3.9,
-    "a": 3.42,
-    "o25": 1.82,
-    "u25": 2.21
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 2.33,
-    "d": 4.1,
-    "a": 3.59,
-    "o25": 1.91,
-    "u25": 2.33
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.4516,
-     0.2562,
-     0.2922
-    ],
-    "first": [
-     0.4535,
-     0.2529,
-     0.2936
-    ],
-    "first_at": 1795968148728,
-    "at": 1795977150997,
-    "move": -0.0005,
-    "mt": 0,
-    "over": 0.5492
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Chesterfield",
-   "away": "Exeter",
-   "xg": {
-    "home": 1.79,
-    "away": 0.95
-   },
-   "xg_model": {
-    "home": 1.48,
-    "away": 0.97
-   },
-   "xg_base": {
-    "home": 1.48,
-    "away": 0.97
-   },
-   "prob": {
-    "h": 0.594,
-    "d": 0.232,
-    "a": 0.174,
-    "o25": 0.553,
-    "u25": 0.447
-   },
-   "prob_base": {
-    "h": 0.486,
-    "d": 0.268,
-    "a": 0.246
-   },
-   "prob_model": {
-    "h": 0.486,
-    "d": 0.268,
-    "a": 0.246,
-    "o25": 0.445,
-    "u25": 0.555
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.594,
-    "d": 0.232,
-    "a": 0.174
-   },
-   "fair": {
-    "h": 1.68,
-    "d": 4.31,
-    "a": 5.74,
-    "o25": 1.81,
-    "u25": 2.24
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 1.77,
-    "d": 4.53,
-    "a": 6.03,
-    "o25": 1.9,
-    "u25": 2.35
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.594,
-     0.2318,
-     0.1742
-    ],
-    "first": [
-     0.6069,
-     0.225,
-     0.1681
-    ],
-    "first_at": 1795968148783,
-    "at": 1795977151074,
-    "move": -0.019,
-    "mt": 0,
-    "over": 0.5546
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Northampton",
-   "away": "Fleetwood Town",
-   "xg": {
-    "home": 1.25,
-    "away": 1.16
-   },
-   "xg_model": {
-    "home": 1.14,
-    "away": 1.13
-   },
-   "xg_base": {
-    "home": 1.14,
-    "away": 1.13
-   },
-   "prob": {
-    "h": 0.38,
-    "d": 0.296,
-    "a": 0.324,
-    "o25": 0.452,
-    "u25": 0.548
-   },
-   "prob_base": {
-    "h": 0.355,
-    "d": 0.293,
-    "a": 0.352
-   },
-   "prob_model": {
-    "h": 0.355,
-    "d": 0.293,
-    "a": 0.352,
-    "o25": 0.394,
-    "u25": 0.606
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.38,
-    "d": 0.296,
-    "a": 0.324
-   },
-   "fair": {
-    "h": 2.63,
-    "d": 3.38,
-    "a": 3.09,
-    "o25": 2.21,
-    "u25": 1.82
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 2.76,
-    "d": 3.55,
-    "a": 3.24,
-    "o25": 2.32,
-    "u25": 1.92
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.3802,
-     0.296,
-     0.3238
-    ],
-    "first": [
-     0.3792,
-     0.2981,
-     0.3227
-    ],
-    "first_at": 1795968148783,
-    "at": 1795977151074,
-    "move": -0.0001,
-    "mt": 0,
-    "over": 0.4529
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Grimsby",
-   "away": "Colchester",
-   "xg": {
-    "home": 1.87,
-    "away": 1.06
-   },
-   "xg_model": {
-    "home": 1.68,
-    "away": 1.02
-   },
-   "xg_base": {
-    "home": 1.68,
-    "away": 1.02
-   },
-   "prob": {
-    "h": 0.571,
-    "d": 0.228,
-    "a": 0.201,
-    "o25": 0.592,
-    "u25": 0.408
-   },
-   "prob_base": {
-    "h": 0.528,
-    "d": 0.247,
-    "a": 0.225
-   },
-   "prob_model": {
-    "h": 0.528,
-    "d": 0.247,
-    "a": 0.225,
-    "o25": 0.506,
-    "u25": 0.494
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.571,
-    "d": 0.228,
-    "a": 0.201
-   },
-   "fair": {
-    "h": 1.75,
-    "d": 4.38,
-    "a": 4.97,
-    "o25": 1.69,
-    "u25": 2.45
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 1.84,
-    "d": 4.6,
-    "a": 5.22,
-    "o25": 1.77,
-    "u25": 2.57
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.5707,
-     0.2282,
-     0.2011
-    ],
-    "first": [
-     0.5704,
-     0.2287,
-     0.2009
-    ],
-    "first_at": 1795968148728,
-    "at": 1795977150997,
-    "move": 0.0001,
-    "mt": 0,
-    "over": 0.5931
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Crawley Town",
-   "away": "Port Vale",
-   "xg": {
-    "home": 1.15,
-    "away": 1.51
-   },
-   "xg_model": {
-    "home": 1.23,
-    "away": 1.19
-   },
-   "xg_base": {
-    "home": 1.23,
-    "away": 1.19
-   },
-   "prob": {
-    "h": 0.247,
-    "d": 0.284,
-    "a": 0.469,
-    "o25": 0.532,
-    "u25": 0.468
-   },
-   "prob_base": {
-    "h": 0.367,
-    "d": 0.282,
-    "a": 0.351
-   },
-   "prob_model": {
-    "h": 0.367,
-    "d": 0.282,
-    "a": 0.351,
-    "o25": 0.435,
-    "u25": 0.565
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.247,
-    "d": 0.284,
-    "a": 0.469
-   },
-   "fair": {
-    "h": 4.04,
-    "d": 3.53,
-    "a": 2.13,
-    "o25": 1.88,
-    "u25": 2.14
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 4.25,
-    "d": 3.7,
-    "a": 2.24,
-    "o25": 1.97,
-    "u25": 2.24
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.2473,
-     0.2837,
-     0.4691
-    ],
-    "first": [
-     0.2468,
-     0.2832,
-     0.4699
-    ],
-    "first_at": 1795968148728,
-    "at": 1795977150997,
-    "move": 0.0013,
-    "mt": 3,
-    "over": 0.5335
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Gillingham",
-   "away": "Swindon",
-   "xg": {
-    "home": 1.67,
-    "away": 1.21
-   },
-   "xg_model": {
-    "home": 1.51,
-    "away": 1.31
-   },
-   "xg_base": {
-    "home": 1.51,
-    "away": 1.31
-   },
-   "prob": {
-    "h": 0.494,
-    "d": 0.255,
-    "a": 0.251,
-    "o25": 0.555,
-    "u25": 0.445
-   },
-   "prob_base": {
-    "h": 0.416,
-    "d": 0.256,
-    "a": 0.327
-   },
-   "prob_model": {
-    "h": 0.416,
-    "d": 0.256,
-    "a": 0.327,
-    "o25": 0.535,
-    "u25": 0.465
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.494,
-    "d": 0.255,
-    "a": 0.251
-   },
-   "fair": {
-    "h": 2.02,
-    "d": 3.92,
-    "a": 3.98,
-    "o25": 1.8,
-    "u25": 2.25
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 2.13,
-    "d": 4.12,
-    "a": 4.18,
-    "o25": 1.89,
-    "u25": 2.36
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.494,
-     0.2548,
-     0.2512
-    ],
-    "first": [
-     0.4771,
-     0.2633,
-     0.2596
-    ],
-    "first_at": 1795968148783,
-    "at": 1795977151074,
-    "move": 0.0253,
-    "mt": 0,
-    "over": 0.5557
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Newport County",
-   "away": "Walsall",
-   "xg": {
-    "home": 1.44,
-    "away": 1.33
-   },
-   "xg_model": {
-    "home": 1.23,
-    "away": 1.35
-   },
-   "xg_base": {
-    "home": 1.23,
-    "away": 1.35
-   },
-   "prob": {
-    "h": 0.403,
-    "d": 0.274,
-    "a": 0.323,
-    "o25": 0.551,
-    "u25": 0.449
-   },
-   "prob_base": {
-    "h": 0.338,
-    "d": 0.271,
-    "a": 0.392
-   },
-   "prob_model": {
-    "h": 0.338,
-    "d": 0.271,
-    "a": 0.392,
-    "o25": 0.476,
-    "u25": 0.524
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.403,
-    "d": 0.274,
-    "a": 0.323
-   },
-   "fair": {
-    "h": 2.48,
-    "d": 3.65,
-    "a": 3.1,
-    "o25": 1.82,
-    "u25": 2.23
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 2.6,
-    "d": 3.83,
-    "a": 3.25,
-    "o25": 1.91,
-    "u25": 2.34
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.4032,
-     0.2739,
-     0.3229
-    ],
-    "first": [
-     0.3894,
-     0.2627,
-     0.3479
-    ],
-    "first_at": 1795968148728,
-    "at": 1795977150997,
-    "move": 0.0388,
-    "mt": 0,
-    "over": 0.5522
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "York",
-   "away": "Shrewsbury",
-   "xg": {
-    "home": 1.76,
-    "away": 1.0
-   },
-   "xg_model": {
-    "home": 1.86,
-    "away": 0.92
-   },
-   "xg_base": {
-    "home": 1.86,
-    "away": 0.92
-   },
-   "prob": {
-    "h": 0.527,
-    "d": 0.256,
-    "a": 0.217,
-    "o25": 0.525,
-    "u25": 0.475
-   },
-   "prob_base": {
-    "h": 0.592,
-    "d": 0.228,
-    "a": 0.18
-   },
-   "prob_model": {
-    "h": 0.592,
-    "d": 0.228,
-    "a": 0.18,
-    "o25": 0.527,
-    "u25": 0.473
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.527,
-    "d": 0.256,
-    "a": 0.217
-   },
-   "fair": {
-    "h": 1.9,
-    "d": 3.91,
-    "a": 4.61,
-    "o25": 1.91,
-    "u25": 2.1
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 1.99,
+    "h": 2.19,
     "d": 4.11,
-    "a": 4.84,
-    "o25": 2.0,
-    "u25": 2.21
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.5275,
-     0.2557,
-     0.2168
-    ],
-    "first": [
-     0.5141,
-     0.2596,
-     0.2263
-    ],
-    "first_at": 1795968148728,
-    "at": 1795977150997,
-    "move": 0.0229,
-    "mt": 0,
-    "over": 0.5246
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2026-12-01",
-   "time": "19:45",
-   "home": "Oldham",
-   "away": "Bristol Rvs",
-   "xg": {
-    "home": 1.44,
-    "away": 1.19
-   },
-   "xg_model": {
-    "home": 1.38,
-    "away": 1.05
-   },
-   "xg_base": {
-    "home": 1.38,
-    "away": 1.05
-   },
-   "prob": {
-    "h": 0.414,
-    "d": 0.274,
-    "a": 0.312,
-    "o25": 0.515,
-    "u25": 0.485
-   },
-   "prob_base": {
-    "h": 0.439,
-    "d": 0.276,
-    "a": 0.284
-   },
-   "prob_model": {
-    "h": 0.439,
-    "d": 0.276,
-    "a": 0.284,
-    "o25": 0.438,
-    "u25": 0.562
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.414,
-    "d": 0.274,
-    "a": 0.312
-   },
-   "fair": {
-    "h": 2.42,
-    "d": 3.65,
-    "a": 3.2,
-    "o25": 1.94,
-    "u25": 2.06
-   },
-   "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
-   },
-   "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "min_odds": {
-    "h": 2.54,
-    "d": 3.83,
-    "a": 3.36,
-    "o25": 2.04,
-    "u25": 2.16
-   },
-   "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
-   },
-   "ah_market": null,
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.4138,
-     0.2738,
-     0.3123
-    ],
-    "first": [
-     0.4137,
-     0.2742,
-     0.3122
-    ],
-    "first_at": 1795968148728,
-    "at": 1795977150997,
-    "move": -0.0,
-    "mt": 0,
-    "over": 0.516
-   },
-   "market_source": "betfair"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2026-12-01",
-   "time": "20:00",
-   "home": "Reading",
-   "away": "Doncaster",
-   "xg": {
-    "home": 1.92,
-    "away": 1.13
-   },
-   "xg_model": {
-    "home": 1.67,
-    "away": 1.15
-   },
-   "xg_base": {
-    "home": 1.67,
-    "away": 1.15
-   },
-   "prob": {
-    "h": 0.575,
-    "d": 0.225,
-    "a": 0.2,
-    "o25": 0.618,
-    "u25": 0.382
-   },
-   "prob_base": {
-    "h": 0.491,
-    "d": 0.248,
-    "a": 0.261
-   },
-   "prob_model": {
-    "h": 0.491,
-    "d": 0.248,
-    "a": 0.261,
-    "o25": 0.535,
-    "u25": 0.465
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.017
-   },
-   "prob_market": {
-    "h": 0.575,
-    "d": 0.225,
-    "a": 0.2
-   },
-   "fair": {
-    "h": 1.74,
-    "d": 4.45,
-    "a": 5.0,
+    "a": 3.33,
     "o25": 1.62,
     "u25": 2.62
    },
@@ -2472,9 +99,9 @@
     "u25": null
    },
    "min_odds": {
-    "h": 1.83,
-    "d": 4.67,
-    "a": 5.25,
+    "h": 2.3,
+    "d": 4.31,
+    "a": 3.49,
     "o25": 1.7,
     "u25": 2.75
    },
@@ -2491,9 +118,2382 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.5753,
-     0.2248,
-     0.2
+     0.4562,
+     0.2434,
+     0.3005
+    ],
+    "first": [
+     0.3629,
+     0.2742,
+     0.3629
+    ],
+    "first_at": 1795966348377,
+    "at": 1796007755887,
+    "move": 0.1557,
+    "mt": 924,
+    "over": 0.6194
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E2",
+   "league": "League One",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Burton",
+   "away": "Wigan",
+   "xg": {
+    "home": 1.24,
+    "away": 1.33
+   },
+   "xg_model": {
+    "home": 1.24,
+    "away": 1.0
+   },
+   "xg_base": {
+    "home": 1.24,
+    "away": 1.0
+   },
+   "prob": {
+    "h": 0.318,
+    "d": 0.273,
+    "a": 0.409,
+    "o25": 0.522,
+    "u25": 0.478
+   },
+   "prob_base": {
+    "h": 0.414,
+    "d": 0.292,
+    "a": 0.295
+   },
+   "prob_model": {
+    "h": 0.414,
+    "d": 0.292,
+    "a": 0.295,
+    "o25": 0.389,
+    "u25": 0.611
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.318,
+    "d": 0.273,
+    "a": 0.409
+   },
+   "fair": {
+    "h": 3.15,
+    "d": 3.67,
+    "a": 2.44,
+    "o25": 1.92,
+    "u25": 2.09
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 3.3,
+    "d": 3.85,
+    "a": 2.56,
+    "o25": 2.01,
+    "u25": 2.2
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.3178,
+     0.2727,
+     0.4095
+    ],
+    "first": [
+     0.3629,
+     0.2742,
+     0.3629
+    ],
+    "first_at": 1795966348377,
+    "at": 1796007755887,
+    "move": -0.0917,
+    "mt": 0,
+    "over": 0.5241
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E2",
+   "league": "League One",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Notts County",
+   "away": "AFC Wimbledon",
+   "xg": {
+    "home": 1.73,
+    "away": 0.89
+   },
+   "xg_model": {
+    "home": 1.55,
+    "away": 0.85
+   },
+   "xg_base": {
+    "home": 1.55,
+    "away": 0.85
+   },
+   "prob": {
+    "h": 0.577,
+    "d": 0.244,
+    "a": 0.178,
+    "o25": 0.515,
+    "u25": 0.485
+   },
+   "prob_base": {
+    "h": 0.536,
+    "d": 0.262,
+    "a": 0.202
+   },
+   "prob_model": {
+    "h": 0.536,
+    "d": 0.262,
+    "a": 0.202,
+    "o25": 0.428,
+    "u25": 0.572
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.577,
+    "d": 0.244,
+    "a": 0.178
+   },
+   "fair": {
+    "h": 1.73,
+    "d": 4.09,
+    "a": 5.61,
+    "o25": 1.94,
+    "u25": 2.06
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 1.82,
+    "d": 4.3,
+    "a": 5.89,
+    "o25": 2.04,
+    "u25": 2.16
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.5774,
+     0.2444,
+     0.1782
+    ],
+    "first": [
+     0.3629,
+     0.2742,
+     0.3629
+    ],
+    "first_at": 1795966348377,
+    "at": 1796007755887,
+    "move": 0.3992,
+    "mt": 59,
+    "over": 0.5162
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E2",
+   "league": "League One",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Barnsley",
+   "away": "Wycombe",
+   "xg": {
+    "home": 1.54,
+    "away": 1.65
+   },
+   "xg_model": {
+    "home": 1.52,
+    "away": 1.57
+   },
+   "xg_base": {
+    "home": 1.52,
+    "away": 1.57
+   },
+   "prob": {
+    "h": 0.355,
+    "d": 0.237,
+    "a": 0.408,
+    "o25": 0.632,
+    "u25": 0.368
+   },
+   "prob_base": {
+    "h": 0.366,
+    "d": 0.244,
+    "a": 0.39
+   },
+   "prob_model": {
+    "h": 0.366,
+    "d": 0.244,
+    "a": 0.39,
+    "o25": 0.597,
+    "u25": 0.403
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.355,
+    "d": 0.237,
+    "a": 0.408
+   },
+   "fair": {
+    "h": 2.82,
+    "d": 4.22,
+    "a": 2.45,
+    "o25": 1.58,
+    "u25": 2.72
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 2.96,
+    "d": 4.43,
+    "a": 2.57,
+    "o25": 1.66,
+    "u25": 2.85
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.3546,
+     0.2369,
+     0.4085
+    ],
+    "first": [
+     0.3629,
+     0.2742,
+     0.3629
+    ],
+    "first_at": 1795966348377,
+    "at": 1796007755887,
+    "move": -0.0539,
+    "mt": 1554,
+    "over": 0.6326
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E2",
+   "league": "League One",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Mansfield",
+   "away": "Stockport",
+   "xg": {
+    "home": 1.13,
+    "away": 1.71
+   },
+   "xg_model": {
+    "home": 1.28,
+    "away": 1.39
+   },
+   "xg_base": {
+    "home": 1.28,
+    "away": 1.39
+   },
+   "prob": {
+    "h": 0.217,
+    "d": 0.241,
+    "a": 0.542,
+    "o25": 0.566,
+    "u25": 0.434
+   },
+   "prob_base": {
+    "h": 0.341,
+    "d": 0.266,
+    "a": 0.393
+   },
+   "prob_model": {
+    "h": 0.341,
+    "d": 0.266,
+    "a": 0.393,
+    "o25": 0.497,
+    "u25": 0.503
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.217,
+    "d": 0.241,
+    "a": 0.542
+   },
+   "fair": {
+    "h": 4.61,
+    "d": 4.14,
+    "a": 1.85,
+    "o25": 1.77,
+    "u25": 2.3
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 4.85,
+    "d": 4.35,
+    "a": 1.94,
+    "o25": 1.86,
+    "u25": 2.42
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.2167,
+     0.2413,
+     0.542
+    ],
+    "first": [
+     0.3629,
+     0.2742,
+     0.3629
+    ],
+    "first_at": 1795966348377,
+    "at": 1796007755887,
+    "move": -0.3253,
+    "mt": 49,
+    "over": 0.5668
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E2",
+   "league": "League One",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Cambridge",
+   "away": "Leicester",
+   "xg": {
+    "home": 1.22,
+    "away": 1.65
+   },
+   "xg_model": {
+    "home": 1.16,
+    "away": 1.33
+   },
+   "xg_base": {
+    "home": 1.16,
+    "away": 1.33
+   },
+   "prob": {
+    "h": 0.266,
+    "d": 0.244,
+    "a": 0.49,
+    "o25": 0.599,
+    "u25": 0.401
+   },
+   "prob_base": {
+    "h": 0.323,
+    "d": 0.276,
+    "a": 0.402
+   },
+   "prob_model": {
+    "h": 0.323,
+    "d": 0.276,
+    "a": 0.402,
+    "o25": 0.454,
+    "u25": 0.546
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.266,
+    "d": 0.244,
+    "a": 0.49
+   },
+   "fair": {
+    "h": 3.77,
+    "d": 4.1,
+    "a": 2.04,
+    "o25": 1.67,
+    "u25": 2.49
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 3.95,
+    "d": 4.3,
+    "a": 2.14,
+    "o25": 1.75,
+    "u25": 2.62
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.2656,
+     0.2441,
+     0.4903
+    ],
+    "first": [
+     0.3629,
+     0.2742,
+     0.3629
+    ],
+    "first_at": 1795966348377,
+    "at": 1796007755887,
+    "move": -0.2247,
+    "mt": 1844,
+    "over": 0.6011
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E2",
+   "league": "League One",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Oxford",
+   "away": "Sheffield Weds",
+   "xg": {
+    "home": 1.64,
+    "away": 1.25
+   },
+   "xg_model": {
+    "home": 1.66,
+    "away": 1.04
+   },
+   "xg_base": {
+    "home": 1.66,
+    "away": 1.04
+   },
+   "prob": {
+    "h": 0.442,
+    "d": 0.247,
+    "a": 0.31,
+    "o25": 0.582,
+    "u25": 0.418
+   },
+   "prob_base": {
+    "h": 0.516,
+    "d": 0.25,
+    "a": 0.234
+   },
+   "prob_model": {
+    "h": 0.516,
+    "d": 0.25,
+    "a": 0.234,
+    "o25": 0.506,
+    "u25": 0.494
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.442,
+    "d": 0.247,
+    "a": 0.31
+   },
+   "fair": {
+    "h": 2.26,
+    "d": 4.04,
+    "a": 3.22,
+    "o25": 1.72,
+    "u25": 2.39
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 2.38,
+    "d": 4.24,
+    "a": 3.38,
+    "o25": 1.8,
+    "u25": 2.51
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.4421,
+     0.2474,
+     0.3105
+    ],
+    "first": [
+     0.4363,
+     0.2517,
+     0.3119
+    ],
+    "first_at": 1795968148728,
+    "at": 1796007755887,
+    "move": 0.0072,
+    "mt": 10,
+    "over": 0.5832
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E2",
+   "league": "League One",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Bradford",
+   "away": "Milton Keynes Dons",
+   "xg": {
+    "home": 1.5,
+    "away": 1.14
+   },
+   "xg_model": {
+    "home": 1.36,
+    "away": 0.99
+   },
+   "xg_base": {
+    "home": 1.36,
+    "away": 0.99
+   },
+   "prob": {
+    "h": 0.446,
+    "d": 0.267,
+    "a": 0.287,
+    "o25": 0.533,
+    "u25": 0.467
+   },
+   "prob_base": {
+    "h": 0.45,
+    "d": 0.28,
+    "a": 0.27
+   },
+   "prob_model": {
+    "h": 0.45,
+    "d": 0.28,
+    "a": 0.27,
+    "o25": 0.419,
+    "u25": 0.581
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.446,
+    "d": 0.267,
+    "a": 0.287
+   },
+   "fair": {
+    "h": 2.24,
+    "d": 3.75,
+    "a": 3.48,
+    "o25": 1.88,
+    "u25": 2.14
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 2.35,
+    "d": 3.94,
+    "a": 3.66,
+    "o25": 1.97,
+    "u25": 2.25
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.4463,
+     0.2667,
+     0.287
+    ],
+    "first": [
+     0.4358,
+     0.2644,
+     0.2998
+    ],
+    "first_at": 1795968148783,
+    "at": 1796007785791,
+    "move": 0.0233,
+    "mt": 4,
+    "over": 0.5351
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E2",
+   "league": "League One",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Huddersfield",
+   "away": "Stevenage",
+   "xg": {
+    "home": 1.79,
+    "away": 0.84
+   },
+   "xg_model": {
+    "home": 1.36,
+    "away": 0.91
+   },
+   "xg_base": {
+    "home": 1.36,
+    "away": 0.91
+   },
+   "prob": {
+    "h": 0.642,
+    "d": 0.221,
+    "a": 0.138,
+    "o25": 0.534,
+    "u25": 0.466
+   },
+   "prob_base": {
+    "h": 0.47,
+    "d": 0.283,
+    "a": 0.247
+   },
+   "prob_model": {
+    "h": 0.47,
+    "d": 0.283,
+    "a": 0.247,
+    "o25": 0.396,
+    "u25": 0.604
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.642,
+    "d": 0.221,
+    "a": 0.138
+   },
+   "fair": {
+    "h": 1.56,
+    "d": 4.53,
+    "a": 7.26,
+    "o25": 1.87,
+    "u25": 2.15
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 1.64,
+    "d": 4.76,
+    "a": 7.62,
+    "o25": 1.97,
+    "u25": 2.25
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.6416,
+     0.2206,
+     0.1378
+    ],
+    "first": [
+     0.6343,
+     0.2153,
+     0.1505
+    ],
+    "first_at": 1795968148728,
+    "at": 1796007755887,
+    "move": 0.02,
+    "mt": 81,
+    "over": 0.5366
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E2",
+   "league": "League One",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Blackpool",
+   "away": "Luton",
+   "xg": {
+    "home": 1.18,
+    "away": 1.91
+   },
+   "xg_model": {
+    "home": 1.28,
+    "away": 1.59
+   },
+   "xg_base": {
+    "home": 1.28,
+    "away": 1.59
+   },
+   "prob": {
+    "h": 0.207,
+    "d": 0.216,
+    "a": 0.577,
+    "o25": 0.627,
+    "u25": 0.373
+   },
+   "prob_base": {
+    "h": 0.307,
+    "d": 0.252,
+    "a": 0.442
+   },
+   "prob_model": {
+    "h": 0.307,
+    "d": 0.252,
+    "a": 0.442,
+    "o25": 0.547,
+    "u25": 0.453
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.207,
+    "d": 0.216,
+    "a": 0.577
+   },
+   "fair": {
+    "h": 4.84,
+    "d": 4.63,
+    "a": 1.73,
+    "o25": 1.59,
+    "u25": 2.68
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 5.08,
+    "d": 4.86,
+    "a": 1.82,
+    "o25": 1.67,
+    "u25": 2.82
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.2067,
+     0.216,
+     0.5773
+    ],
+    "first": [
+     0.2289,
+     0.2356,
+     0.5356
+    ],
+    "first_at": 1795968148783,
+    "at": 1796007785791,
+    "move": -0.0639,
+    "mt": 138,
+    "over": 0.6287
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E3",
+   "league": "League Two",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Accrington",
+   "away": "Crewe",
+   "xg": {
+    "home": 1.53,
+    "away": 1.1
+   },
+   "xg_model": {
+    "home": 1.45,
+    "away": 1.06
+   },
+   "xg_base": {
+    "home": 1.45,
+    "away": 1.06
+   },
+   "prob": {
+    "h": 0.465,
+    "d": 0.27,
+    "a": 0.265,
+    "o25": 0.505,
+    "u25": 0.495
+   },
+   "prob_base": {
+    "h": 0.459,
+    "d": 0.269,
+    "a": 0.272
+   },
+   "prob_model": {
+    "h": 0.459,
+    "d": 0.269,
+    "a": 0.272,
+    "o25": 0.459,
+    "u25": 0.541
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.465,
+    "d": 0.27,
+    "a": 0.265
+   },
+   "fair": {
+    "h": 2.15,
+    "d": 3.7,
+    "a": 3.78,
+    "o25": 1.98,
+    "u25": 2.02
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 2.26,
+    "d": 3.88,
+    "a": 3.96,
+    "o25": 2.08,
+    "u25": 2.12
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.4647,
+     0.2704,
+     0.2649
+    ],
+    "first": [
+     0.4667,
+     0.2662,
+     0.2671
+    ],
+    "first_at": 1795968148728,
+    "at": 1796007755887,
+    "move": 0.0002,
+    "mt": 24,
+    "over": 0.5057
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E3",
+   "league": "League Two",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Barnet",
+   "away": "Rotherham",
+   "xg": {
+    "home": 1.97,
+    "away": 1.0
+   },
+   "xg_model": {
+    "home": 1.82,
+    "away": 0.93
+   },
+   "xg_base": {
+    "home": 1.82,
+    "away": 0.93
+   },
+   "prob": {
+    "h": 0.602,
+    "d": 0.219,
+    "a": 0.179,
+    "o25": 0.6,
+    "u25": 0.4
+   },
+   "prob_base": {
+    "h": 0.58,
+    "d": 0.233,
+    "a": 0.187
+   },
+   "prob_model": {
+    "h": 0.58,
+    "d": 0.233,
+    "a": 0.187,
+    "o25": 0.52,
+    "u25": 0.48
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.602,
+    "d": 0.219,
+    "a": 0.179
+   },
+   "fair": {
+    "h": 1.66,
+    "d": 4.56,
+    "a": 5.6,
+    "o25": 1.67,
+    "u25": 2.5
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 1.74,
+    "d": 4.79,
+    "a": 5.88,
+    "o25": 1.75,
+    "u25": 2.62
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.6019,
+     0.2194,
+     0.1787
+    ],
+    "first": [
+     0.5868,
+     0.2238,
+     0.1894
+    ],
+    "first_at": 1795968148783,
+    "at": 1796007785791,
+    "move": 0.0258,
+    "mt": 48,
+    "over": 0.6009
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E3",
+   "league": "League Two",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Cheltenham",
+   "away": "Rochdale",
+   "xg": {
+    "home": 1.51,
+    "away": 1.29
+   },
+   "xg_model": {
+    "home": 1.26,
+    "away": 1.45
+   },
+   "xg_base": {
+    "home": 1.26,
+    "away": 1.45
+   },
+   "prob": {
+    "h": 0.437,
+    "d": 0.279,
+    "a": 0.284,
+    "o25": 0.544,
+    "u25": 0.456
+   },
+   "prob_base": {
+    "h": 0.326,
+    "d": 0.262,
+    "a": 0.412
+   },
+   "prob_model": {
+    "h": 0.326,
+    "d": 0.262,
+    "a": 0.412,
+    "o25": 0.509,
+    "u25": 0.491
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.437,
+    "d": 0.279,
+    "a": 0.284
+   },
+   "fair": {
+    "h": 2.29,
+    "d": 3.59,
+    "a": 3.51,
+    "o25": 1.84,
+    "u25": 2.19
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 2.4,
+    "d": 3.77,
+    "a": 3.69,
+    "o25": 1.93,
+    "u25": 2.3
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.4367,
+     0.2788,
+     0.2845
+    ],
+    "first": [
+     0.4535,
+     0.2529,
+     0.2936
+    ],
+    "first_at": 1795968148728,
+    "at": 1796007755887,
+    "move": -0.0077,
+    "mt": 20,
+    "over": 0.5445
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E3",
+   "league": "League Two",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Chesterfield",
+   "away": "Exeter",
+   "xg": {
+    "home": 1.84,
+    "away": 0.91
+   },
+   "xg_model": {
+    "home": 1.48,
+    "away": 0.97
+   },
+   "xg_base": {
+    "home": 1.48,
+    "away": 0.97
+   },
+   "prob": {
+    "h": 0.624,
+    "d": 0.223,
+    "a": 0.153,
+    "o25": 0.556,
+    "u25": 0.444
+   },
+   "prob_base": {
+    "h": 0.486,
+    "d": 0.268,
+    "a": 0.246
+   },
+   "prob_model": {
+    "h": 0.486,
+    "d": 0.268,
+    "a": 0.246,
+    "o25": 0.445,
+    "u25": 0.555
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.624,
+    "d": 0.223,
+    "a": 0.153
+   },
+   "fair": {
+    "h": 1.6,
+    "d": 4.48,
+    "a": 6.55,
+    "o25": 1.8,
+    "u25": 2.25
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 1.68,
+    "d": 4.7,
+    "a": 6.88,
+    "o25": 1.89,
+    "u25": 2.36
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.624,
+     0.2234,
+     0.1526
+    ],
+    "first": [
+     0.6069,
+     0.225,
+     0.1681
+    ],
+    "first_at": 1795968148783,
+    "at": 1796007785791,
+    "move": 0.0326,
+    "mt": 44,
+    "over": 0.5574
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E3",
+   "league": "League Two",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Northampton",
+   "away": "Fleetwood Town",
+   "xg": {
+    "home": 1.23,
+    "away": 1.17
+   },
+   "xg_model": {
+    "home": 1.14,
+    "away": 1.13
+   },
+   "xg_base": {
+    "home": 1.14,
+    "away": 1.13
+   },
+   "prob": {
+    "h": 0.377,
+    "d": 0.284,
+    "a": 0.339,
+    "o25": 0.45,
+    "u25": 0.55
+   },
+   "prob_base": {
+    "h": 0.355,
+    "d": 0.293,
+    "a": 0.352
+   },
+   "prob_model": {
+    "h": 0.355,
+    "d": 0.293,
+    "a": 0.352,
+    "o25": 0.394,
+    "u25": 0.606
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.377,
+    "d": 0.284,
+    "a": 0.339
+   },
+   "fair": {
+    "h": 2.65,
+    "d": 3.52,
+    "a": 2.95,
+    "o25": 2.22,
+    "u25": 1.82
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 2.79,
+    "d": 3.7,
+    "a": 3.09,
+    "o25": 2.34,
+    "u25": 1.91
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.3768,
+     0.2838,
+     0.3393
+    ],
+    "first": [
+     0.3792,
+     0.2981,
+     0.3227
+    ],
+    "first_at": 1795968148783,
+    "at": 1796007785791,
+    "move": -0.019,
+    "mt": 19,
+    "over": 0.4506
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E3",
+   "league": "League Two",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Grimsby",
+   "away": "Colchester",
+   "xg": {
+    "home": 1.88,
+    "away": 1.05
+   },
+   "xg_model": {
+    "home": 1.68,
+    "away": 1.02
+   },
+   "xg_base": {
+    "home": 1.68,
+    "away": 1.02
+   },
+   "prob": {
+    "h": 0.574,
+    "d": 0.225,
+    "a": 0.2,
+    "o25": 0.592,
+    "u25": 0.408
+   },
+   "prob_base": {
+    "h": 0.528,
+    "d": 0.247,
+    "a": 0.225
+   },
+   "prob_model": {
+    "h": 0.528,
+    "d": 0.247,
+    "a": 0.225,
+    "o25": 0.506,
+    "u25": 0.494
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.574,
+    "d": 0.225,
+    "a": 0.2
+   },
+   "fair": {
+    "h": 1.74,
+    "d": 4.44,
+    "a": 4.99,
+    "o25": 1.69,
+    "u25": 2.45
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 1.83,
+    "d": 4.66,
+    "a": 5.24,
+    "o25": 1.77,
+    "u25": 2.57
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.5744,
+     0.2251,
+     0.2004
+    ],
+    "first": [
+     0.5704,
+     0.2287,
+     0.2009
+    ],
+    "first_at": 1795968148728,
+    "at": 1796007755887,
+    "move": 0.0045,
+    "mt": 54,
+    "over": 0.5932
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E3",
+   "league": "League Two",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Crawley Town",
+   "away": "Port Vale",
+   "xg": {
+    "home": 1.12,
+    "away": 1.5
+   },
+   "xg_model": {
+    "home": 1.23,
+    "away": 1.19
+   },
+   "xg_base": {
+    "home": 1.23,
+    "away": 1.19
+   },
+   "prob": {
+    "h": 0.25,
+    "d": 0.266,
+    "a": 0.484,
+    "o25": 0.513,
+    "u25": 0.487
+   },
+   "prob_base": {
+    "h": 0.367,
+    "d": 0.282,
+    "a": 0.351
+   },
+   "prob_model": {
+    "h": 0.367,
+    "d": 0.282,
+    "a": 0.351,
+    "o25": 0.435,
+    "u25": 0.565
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.249,
+    "d": 0.266,
+    "a": 0.484
+   },
+   "fair": {
+    "h": 4.01,
+    "d": 3.76,
+    "a": 2.06,
+    "o25": 1.95,
+    "u25": 2.05
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 4.21,
+    "d": 3.95,
+    "a": 2.17,
+    "o25": 2.05,
+    "u25": 2.16
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.2495,
+     0.2661,
+     0.4843
+    ],
+    "first": [
+     0.2468,
+     0.2832,
+     0.4699
+    ],
+    "first_at": 1795968148728,
+    "at": 1796007755887,
+    "move": -0.0117,
+    "mt": 21,
+    "over": 0.5143
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E3",
+   "league": "League Two",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Gillingham",
+   "away": "Swindon",
+   "xg": {
+    "home": 1.67,
+    "away": 1.21
+   },
+   "xg_model": {
+    "home": 1.51,
+    "away": 1.31
+   },
+   "xg_base": {
+    "home": 1.51,
+    "away": 1.31
+   },
+   "prob": {
+    "h": 0.496,
+    "d": 0.251,
+    "a": 0.253,
+    "o25": 0.555,
+    "u25": 0.445
+   },
+   "prob_base": {
+    "h": 0.416,
+    "d": 0.256,
+    "a": 0.327
+   },
+   "prob_model": {
+    "h": 0.416,
+    "d": 0.256,
+    "a": 0.327,
+    "o25": 0.535,
+    "u25": 0.465
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.496,
+    "d": 0.251,
+    "a": 0.253
+   },
+   "fair": {
+    "h": 2.01,
+    "d": 3.98,
+    "a": 3.96,
+    "o25": 1.8,
+    "u25": 2.25
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 2.12,
+    "d": 4.18,
+    "a": 4.16,
+    "o25": 1.89,
+    "u25": 2.36
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.4963,
+     0.251,
+     0.2527
+    ],
+    "first": [
+     0.4771,
+     0.2633,
+     0.2596
+    ],
+    "first_at": 1795968148783,
+    "at": 1796007785791,
+    "move": 0.0261,
+    "mt": 46,
+    "over": 0.5556
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E3",
+   "league": "League Two",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Newport County",
+   "away": "Walsall",
+   "xg": {
+    "home": 1.43,
+    "away": 1.33
+   },
+   "xg_model": {
+    "home": 1.23,
+    "away": 1.35
+   },
+   "xg_base": {
+    "home": 1.23,
+    "away": 1.35
+   },
+   "prob": {
+    "h": 0.399,
+    "d": 0.278,
+    "a": 0.324,
+    "o25": 0.548,
+    "u25": 0.452
+   },
+   "prob_base": {
+    "h": 0.338,
+    "d": 0.271,
+    "a": 0.392
+   },
+   "prob_model": {
+    "h": 0.338,
+    "d": 0.271,
+    "a": 0.392,
+    "o25": 0.476,
+    "u25": 0.524
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.399,
+    "d": 0.278,
+    "a": 0.324
+   },
+   "fair": {
+    "h": 2.51,
+    "d": 3.6,
+    "a": 3.09,
+    "o25": 1.82,
+    "u25": 2.21
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 2.63,
+    "d": 3.78,
+    "a": 3.24,
+    "o25": 1.91,
+    "u25": 2.32
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.3987,
+     0.2776,
+     0.3237
+    ],
+    "first": [
+     0.3894,
+     0.2627,
+     0.3479
+    ],
+    "first_at": 1795968148728,
+    "at": 1796007755887,
+    "move": 0.0335,
+    "mt": 161,
+    "over": 0.5496
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E3",
+   "league": "League Two",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "York",
+   "away": "Shrewsbury",
+   "xg": {
+    "home": 1.77,
+    "away": 1.0
+   },
+   "xg_model": {
+    "home": 1.86,
+    "away": 0.92
+   },
+   "xg_base": {
+    "home": 1.86,
+    "away": 0.92
+   },
+   "prob": {
+    "h": 0.53,
+    "d": 0.255,
+    "a": 0.215,
+    "o25": 0.522,
+    "u25": 0.478
+   },
+   "prob_base": {
+    "h": 0.592,
+    "d": 0.228,
+    "a": 0.18
+   },
+   "prob_model": {
+    "h": 0.592,
+    "d": 0.228,
+    "a": 0.18,
+    "o25": 0.527,
+    "u25": 0.473
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.53,
+    "d": 0.255,
+    "a": 0.215
+   },
+   "fair": {
+    "h": 1.89,
+    "d": 3.93,
+    "a": 4.65,
+    "o25": 1.92,
+    "u25": 2.09
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 1.98,
+    "d": 4.13,
+    "a": 4.88,
+    "o25": 2.01,
+    "u25": 2.2
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.5304,
+     0.2545,
+     0.2151
+    ],
+    "first": [
+     0.5141,
+     0.2596,
+     0.2263
+    ],
+    "first_at": 1795968148728,
+    "at": 1796007755887,
+    "move": 0.0275,
+    "mt": 2,
+    "over": 0.5221
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E3",
+   "league": "League Two",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "home": "Oldham",
+   "away": "Bristol Rvs",
+   "xg": {
+    "home": 1.43,
+    "away": 1.2
+   },
+   "xg_model": {
+    "home": 1.38,
+    "away": 1.05
+   },
+   "xg_base": {
+    "home": 1.38,
+    "away": 1.05
+   },
+   "prob": {
+    "h": 0.41,
+    "d": 0.274,
+    "a": 0.316,
+    "o25": 0.515,
+    "u25": 0.485
+   },
+   "prob_base": {
+    "h": 0.439,
+    "d": 0.276,
+    "a": 0.284
+   },
+   "prob_model": {
+    "h": 0.439,
+    "d": 0.276,
+    "a": 0.284,
+    "o25": 0.438,
+    "u25": 0.562
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.41,
+    "d": 0.274,
+    "a": 0.316
+   },
+   "fair": {
+    "h": 2.44,
+    "d": 3.65,
+    "a": 3.16,
+    "o25": 1.94,
+    "u25": 2.06
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 2.56,
+    "d": 3.83,
+    "a": 3.32,
+    "o25": 2.04,
+    "u25": 2.16
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.4101,
+     0.2739,
+     0.3161
+    ],
+    "first": [
+     0.4137,
+     0.2742,
+     0.3122
+    ],
+    "first_at": 1795968148728,
+    "at": 1796007755887,
+    "move": -0.0075,
+    "mt": 49,
+    "over": 0.5162
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E2",
+   "league": "League One",
+   "date": "2026-12-01",
+   "time": "20:00",
+   "home": "Reading",
+   "away": "Doncaster",
+   "xg": {
+    "home": 2.01,
+    "away": 1.08
+   },
+   "xg_model": {
+    "home": 1.67,
+    "away": 1.15
+   },
+   "xg_base": {
+    "home": 1.67,
+    "away": 1.15
+   },
+   "prob": {
+    "h": 0.625,
+    "d": 0.202,
+    "a": 0.173,
+    "o25": 0.634,
+    "u25": 0.366
+   },
+   "prob_base": {
+    "h": 0.491,
+    "d": 0.248,
+    "a": 0.261
+   },
+   "prob_model": {
+    "h": 0.491,
+    "d": 0.248,
+    "a": 0.261,
+    "o25": 0.535,
+    "u25": 0.465
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.017
+   },
+   "prob_market": {
+    "h": 0.625,
+    "d": 0.202,
+    "a": 0.173
+   },
+   "fair": {
+    "h": 1.6,
+    "d": 4.96,
+    "a": 5.77,
+    "o25": 1.58,
+    "u25": 2.73
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 1.68,
+    "d": 5.2,
+    "a": 6.06,
+    "o25": 1.66,
+    "u25": 2.87
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.6248,
+     0.2018,
+     0.1734
     ],
     "first": [
      0.5721,
@@ -2501,10 +2501,10 @@
      0.2015
     ],
     "first_at": 1795968148783,
-    "at": 1795977151074,
-    "move": 0.0047,
-    "mt": 0,
-    "over": 0.6197
+    "at": 1796007785791,
+    "move": 0.0808,
+    "mt": 1264,
+    "over": 0.6355
    },
    "market_source": "betfair"
   }

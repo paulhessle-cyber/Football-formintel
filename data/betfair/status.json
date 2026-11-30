@@ -20,6 +20,7 @@
  "englishCompetitionsOnBetfair": [
   "English FA Cup",
   "English Football League Cup",
+  "English Isthmian Premier League",
   "English National League",
   "English Premier League",
   "English Sky Bet Championship",
@@ -30,11 +31,11 @@
  "days": 8,
  "marketsFollowed": 44,
  "awaitingResult": 0,
- "catalogueAt": "2026-11-29T18:32:30.842Z",
+ "catalogueAt": "2026-11-30T03:02:35.740Z",
  "delayedData": true,
- "betfairCalls": 3171,
+ "betfairCalls": 3223,
  "errors": 11,
  "lastError": "Unexpected token < in JSON at position 0",
  "lastErrorAt": "2026-11-17T08:59:53.959Z",
- "now": "2026-11-29T18:51:25.612Z"
+ "now": "2026-11-30T03:23:09.845Z"
 }
