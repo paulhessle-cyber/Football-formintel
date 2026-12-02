@@ -21,23 +21,20 @@
   "English FA Cup",
   "English Football League Cup",
   "English National League",
-  "English National League North",
   "English Premier League",
   "English Sky Bet Championship",
   "English Sky Bet League 1",
-  "English Sky Bet League 2",
-  "English U21 Premier League Cup",
-  "English U21 Pro Development League"
+  "English Sky Bet League 2"
  ],
  "firstDay": "2026-11-20",
- "days": 8,
+ "days": 9,
  "marketsFollowed": 2,
- "awaitingResult": 44,
- "catalogueAt": "2026-12-01T19:32:53.402Z",
+ "awaitingResult": 0,
+ "catalogueAt": "2026-12-02T02:02:56.988Z",
  "delayedData": true,
- "betfairCalls": 3668,
+ "betfairCalls": 3757,
  "errors": 11,
  "lastError": "Unexpected token < in JSON at position 0",
  "lastErrorAt": "2026-11-17T08:59:53.959Z",
- "now": "2026-12-01T19:53:24.856Z"
+ "now": "2026-12-02T02:24:12.786Z"
 }
