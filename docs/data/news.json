@@ -1,67 +1,67 @@
 {
- "generated": "2026-12-03T07:14+00:00",
+ "generated": "2026-12-03T12:51+00:00",
  "tagged": 25,
- "settled": 19,
+ "settled": 25,
  "matches": [
   {
    "date": "2026-12-01",
    "home": "Burton",
    "away": "Wigan",
    "tags": "Burton (Jason Sraha): injury - defender doubt - forced off at weekend - LiveScore 30/11",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "1-1",
+   "shift": -0.0088,
+   "move": -0.0291
   },
   {
    "date": "2026-12-01",
    "home": "Barnsley",
    "away": "Wycombe",
    "tags": "Barnsley (Arley Key): suspended - regular defender - red card at Wimbledon 28/11 - LiveScore 30/11",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "2-2",
+   "shift": -0.0201,
+   "move": 0.0114
   },
   {
    "date": "2026-12-01",
    "home": "Cambridge",
    "away": "Leicester",
    "tags": "Cambridge (Kelland Watts): doubt - first-choice CB - hamstring - Sports Mole 29/11 | Leicester (Will Smallbone): injury - key midfielder out - still out - Sports Mole 29/11",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "3-0",
+   "shift": 0.0089,
+   "move": -0.1163
   },
   {
    "date": "2026-12-01",
    "home": "Oxford",
    "away": "Sheffield Weds",
    "tags": "Oxford (Cameron Brannagan): suspended - captain key midfielder - fifth booking on Saturday - Sports Mole 29/11",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "2-1",
+   "shift": -0.0281,
+   "move": -0.0432
   },
   {
    "date": "2026-12-01",
    "home": "Huddersfield",
    "away": "Stevenage",
    "tags": "Stevenage (Carl Piergianni): suspended - first-choice CB - five yellow cards - LiveScore 30/11",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "1-0",
+   "shift": 0.0185,
+   "move": 0.0498
   },
   {
    "date": "2026-12-01",
    "home": "Blackpool",
    "away": "Luton",
    "tags": "Blackpool (Olly Casey): suspended - first-choice CB - suspension - Sports Mole 29/11 | Luton (Liam Walsh): injury - regular midfielder doubt - injured v Oxford 28/11 Donley to replace - Sports Mole 29/11",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "0-2",
+   "shift": -0.0084,
+   "move": 0.03
   },
   {
    "date": "2026-11-28",
@@ -262,7 +262,7 @@
   "note": "12 L1 + 11 L2 Tue fixtures - SM 3 L1 previews + LiveScore L1 roundup - no L2 previews - Sat 5 Dec fixtures not fetched"
  },
  "runs": 9,
- "moved_our_way_pct": 0.579,
- "capture": -0.43,
- "avg_shift_pts": 2.3
+ "moved_our_way_pct": 0.56,
+ "capture": -0.33,
+ "avg_shift_pts": 2.1
 }
