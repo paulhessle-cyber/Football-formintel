@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T03:37+00:00",
+ "generated": "2026-12-05T08:57+00:00",
  "tagged": 26,
  "settled": 25,
  "matches": [
@@ -265,13 +265,13 @@
   }
  ],
  "last_run": {
-  "run_utc": "2026-12-04T09:04",
-  "matches_checked": 11,
+  "run_utc": "2026-12-05T08:57",
+  "matches_checked": 10,
   "previews_found": 2,
-  "tags_added": 1,
-  "note": "FA Cup R2 weekend - 3 EFL + 8 NL Sat fixtures - SM preview Posh v Oxford only - no NL previews"
+  "tags_added": 0,
+  "note": "FA Cup R2 weekend - 3 EFL + 7 NL Sat fixtures from ESPN - no Tue league games - Posh v Oxford local previews only - no new significant news"
  },
- "runs": 10,
+ "runs": 11,
  "moved_our_way_pct": 0.56,
  "capture": -0.33,
  "avg_shift_pts": 2.1
