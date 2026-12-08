@@ -1,25 +1,25 @@
 {
  "version": "0.9",
- "generated": "2026-12-07T12:02+00:00",
- "model_fitted_to": "2026-12-04",
+ "generated": "2026-12-08T00:00+00:00",
+ "model_fitted_to": "2026-12-07",
  "min_edge": 0.05,
  "error": null,
  "weights": {
   "w_1x2": 0.0,
-  "w_ou25": 0.0
+  "w_ou25": 0.008
  },
  "betfair": {
   "error": null,
-  "fetched": 136,
+  "fetched": 137,
   "no_betfair_match": [],
-  "fixtures_from_betfair": 12
+  "fixtures_from_betfair": 13
  },
  "home_advantage": {
-  "E0": 1.203,
-  "E1": 1.225,
-  "E2": 1.195,
-  "E3": 1.201,
-  "EC": 1.223
+  "E0": 1.208,
+  "E1": 1.227,
+  "E2": 1.194,
+  "E3": 1.202,
+  "EC": 1.215
  },
  "fixtures": [
   {
@@ -30,52 +30,52 @@
    "home": "Boreham Wood",
    "away": "Sutton",
    "xg": {
-    "home": 2.39,
-    "away": 0.81
+    "home": 2.42,
+    "away": 0.83
    },
    "xg_model": {
-    "home": 2.23,
+    "home": 2.22,
     "away": 0.84
    },
    "xg_base": {
-    "home": 2.23,
+    "home": 2.22,
     "away": 0.84
    },
    "prob": {
-    "h": 0.742,
-    "d": 0.165,
-    "a": 0.093,
-    "o25": 0.635,
-    "u25": 0.365
+    "h": 0.744,
+    "d": 0.16,
+    "a": 0.096,
+    "o25": 0.651,
+    "u25": 0.349
    },
    "prob_base": {
-    "h": 0.687,
-    "d": 0.188,
-    "a": 0.125
+    "h": 0.684,
+    "d": 0.19,
+    "a": 0.126
    },
    "prob_model": {
-    "h": 0.687,
-    "d": 0.188,
-    "a": 0.125,
-    "o25": 0.593,
-    "u25": 0.407
+    "h": 0.684,
+    "d": 0.19,
+    "a": 0.126,
+    "o25": 0.592,
+    "u25": 0.408
    },
    "no_market": false,
    "weights": {
     "w_1x2": 0.0,
-    "w_ou25": 0.0
+    "w_ou25": 0.008
    },
    "prob_market": {
-    "h": 0.742,
-    "d": 0.165,
-    "a": 0.093
+    "h": 0.744,
+    "d": 0.16,
+    "a": 0.096
    },
    "fair": {
-    "h": 1.35,
-    "d": 6.05,
-    "a": 10.76,
-    "o25": 1.58,
-    "u25": 2.74
+    "h": 1.34,
+    "d": 6.26,
+    "a": 10.41,
+    "o25": 1.54,
+    "u25": 2.87
    },
    "odds": {
     "h": null,
@@ -99,11 +99,11 @@
     "u25": null
    },
    "min_odds": {
-    "h": 1.42,
-    "d": 6.36,
-    "a": 11.3,
-    "o25": 1.65,
-    "u25": 2.88
+    "h": 1.41,
+    "d": 6.57,
+    "a": 10.93,
+    "o25": 1.61,
+    "u25": 3.01
    },
    "edge": {
     "h": null,
@@ -118,9 +118,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.7419,
-     0.1652,
-     0.0929
+     0.7441,
+     0.1598,
+     0.0961
     ],
     "first": [
      0.7267,
@@ -128,10 +128,10 @@
      0.0999
     ],
     "first_at": 1796498023125,
-    "at": 1796643877380,
-    "move": 0.0222,
-    "mt": 272,
-    "over": 0.6348
+    "at": 1796687111340,
+    "move": 0.0212,
+    "mt": 880,
+    "over": 0.6515
    },
    "market_source": "betfair"
   },
@@ -144,7 +144,7 @@
    "away": "Carlisle",
    "xg": {
     "home": 1.02,
-    "away": 1.66
+    "away": 1.67
    },
    "xg_model": {
     "home": 1.02,
@@ -155,40 +155,40 @@
     "away": 1.29
    },
    "prob": {
-    "h": 0.204,
+    "h": 0.203,
     "d": 0.246,
     "a": 0.55,
-    "o25": 0.549,
-    "u25": 0.451
+    "o25": 0.552,
+    "u25": 0.448
    },
    "prob_base": {
-    "h": 0.291,
-    "d": 0.287,
-    "a": 0.422
+    "h": 0.289,
+    "d": 0.289,
+    "a": 0.423
    },
    "prob_model": {
-    "h": 0.291,
-    "d": 0.287,
-    "a": 0.422,
+    "h": 0.289,
+    "d": 0.289,
+    "a": 0.423,
     "o25": 0.406,
     "u25": 0.594
    },
    "no_market": false,
    "weights": {
     "w_1x2": 0.0,
-    "w_ou25": 0.0
+    "w_ou25": 0.008
    },
    "prob_market": {
-    "h": 0.204,
+    "h": 0.203,
     "d": 0.246,
     "a": 0.55
    },
    "fair": {
-    "h": 4.89,
-    "d": 4.07,
+    "h": 4.92,
+    "d": 4.06,
     "a": 1.82,
-    "o25": 1.82,
-    "u25": 2.22
+    "o25": 1.81,
+    "u25": 2.23
    },
    "odds": {
     "h": null,
@@ -212,11 +212,11 @@
     "u25": null
    },
    "min_odds": {
-    "h": 5.14,
-    "d": 4.27,
+    "h": 5.16,
+    "d": 4.26,
     "a": 1.91,
-    "o25": 1.91,
-    "u25": 2.33
+    "o25": 1.9,
+    "u25": 2.34
    },
    "edge": {
     "h": null,
@@ -231,9 +231,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.2044,
-     0.2457,
-     0.5498
+     0.2033,
+     0.2464,
+     0.5503
     ],
     "first": [
      0.2092,
@@ -241,10 +241,10 @@
      0.5378
     ],
     "first_at": 1796501623774,
-    "at": 1796643877380,
-    "move": -0.0168,
+    "at": 1796687111340,
+    "move": -0.0184,
     "mt": 32,
-    "over": 0.5495
+    "over": 0.5529
    },
    "market_source": "betfair"
   },
@@ -256,52 +256,52 @@
    "home": "Hartlepool",
    "away": "Forest Green",
    "xg": {
-    "home": 1.31,
-    "away": 1.62
+    "home": 1.37,
+    "away": 1.6
    },
    "xg_model": {
-    "home": 1.22,
-    "away": 1.48
+    "home": 1.25,
+    "away": 1.51
    },
    "xg_base": {
-    "home": 1.22,
-    "away": 1.48
+    "home": 1.25,
+    "away": 1.51
    },
    "prob": {
-    "h": 0.303,
-    "d": 0.249,
-    "a": 0.448,
-    "o25": 0.593,
-    "u25": 0.407
+    "h": 0.329,
+    "d": 0.247,
+    "a": 0.424,
+    "o25": 0.602,
+    "u25": 0.398
    },
    "prob_base": {
-    "h": 0.308,
-    "d": 0.263,
-    "a": 0.429
+    "h": 0.311,
+    "d": 0.261,
+    "a": 0.428
    },
    "prob_model": {
-    "h": 0.308,
-    "d": 0.263,
-    "a": 0.429,
-    "o25": 0.504,
-    "u25": 0.496
+    "h": 0.311,
+    "d": 0.261,
+    "a": 0.428,
+    "o25": 0.52,
+    "u25": 0.48
    },
    "no_market": false,
    "weights": {
     "w_1x2": 0.0,
-    "w_ou25": 0.0
+    "w_ou25": 0.008
    },
    "prob_market": {
-    "h": 0.303,
-    "d": 0.249,
-    "a": 0.448
+    "h": 0.329,
+    "d": 0.247,
+    "a": 0.424
    },
    "fair": {
-    "h": 3.3,
-    "d": 4.02,
-    "a": 2.23,
-    "o25": 1.69,
-    "u25": 2.46
+    "h": 3.04,
+    "d": 4.05,
+    "a": 2.36,
+    "o25": 1.66,
+    "u25": 2.51
    },
    "odds": {
     "h": null,
@@ -325,11 +325,11 @@
     "u25": null
    },
    "min_odds": {
-    "h": 3.47,
-    "d": 4.22,
-    "a": 2.34,
-    "o25": 1.77,
-    "u25": 2.58
+    "h": 3.19,
+    "d": 4.25,
+    "a": 2.48,
+    "o25": 1.74,
+    "u25": 2.64
    },
    "edge": {
     "h": null,
@@ -344,9 +344,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.3028,
-     0.2488,
-     0.4483
+     0.3291,
+     0.247,
+     0.424
     ],
     "first": [
      0.2976,
@@ -354,10 +354,10 @@
      0.4534
     ],
     "first_at": 1796501623774,
-    "at": 1796643877380,
-    "move": 0.0103,
-    "mt": 8,
-    "over": 0.5934
+    "at": 1796687111340,
+    "move": 0.0609,
+    "mt": 923,
+    "over": 0.6027
    },
    "market_source": "betfair"
   },
@@ -369,52 +369,52 @@
    "home": "Eastleigh",
    "away": "Hornchurch",
    "xg": {
-    "home": 1.44,
-    "away": 1.32
+    "home": 1.54,
+    "away": 1.28
    },
    "xg_model": {
-    "home": 1.57,
-    "away": 1.14
+    "home": 1.6,
+    "away": 1.19
    },
    "xg_base": {
-    "home": 1.57,
-    "away": 1.14
+    "home": 1.6,
+    "away": 1.19
    },
    "prob": {
-    "h": 0.369,
-    "d": 0.275,
-    "a": 0.356,
-    "o25": 0.531,
-    "u25": 0.469
+    "h": 0.419,
+    "d": 0.263,
+    "a": 0.318,
+    "o25": 0.541,
+    "u25": 0.459
    },
    "prob_base": {
-    "h": 0.469,
-    "d": 0.258,
-    "a": 0.274
+    "h": 0.464,
+    "d": 0.255,
+    "a": 0.281
    },
    "prob_model": {
-    "h": 0.469,
-    "d": 0.258,
-    "a": 0.274,
-    "o25": 0.509,
-    "u25": 0.491
+    "h": 0.464,
+    "d": 0.255,
+    "a": 0.281,
+    "o25": 0.53,
+    "u25": 0.47
    },
    "no_market": false,
    "weights": {
     "w_1x2": 0.0,
-    "w_ou25": 0.0
+    "w_ou25": 0.008
    },
    "prob_market": {
-    "h": 0.369,
-    "d": 0.275,
-    "a": 0.356
+    "h": 0.419,
+    "d": 0.263,
+    "a": 0.318
    },
    "fair": {
-    "h": 2.71,
-    "d": 3.63,
-    "a": 2.81,
-    "o25": 1.88,
-    "u25": 2.13
+    "h": 2.39,
+    "d": 3.8,
+    "a": 3.14,
+    "o25": 1.85,
+    "u25": 2.18
    },
    "odds": {
     "h": null,
@@ -438,11 +438,11 @@
     "u25": null
    },
    "min_odds": {
-    "h": 2.85,
-    "d": 3.81,
-    "a": 2.95,
-    "o25": 1.98,
-    "u25": 2.24
+    "h": 2.51,
+    "d": 3.99,
+    "a": 3.3,
+    "o25": 1.94,
+    "u25": 2.29
    },
    "edge": {
     "h": null,
@@ -457,9 +457,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.3688,
-     0.2754,
-     0.3558
+     0.4186,
+     0.263,
+     0.3184
     ],
     "first": [
      0.3649,
@@ -467,10 +467,10 @@
      0.3587
     ],
     "first_at": 1796629445902,
-    "at": 1796643877380,
-    "move": 0.0068,
-    "mt": 3,
-    "over": 0.5308
+    "at": 1796687111340,
+    "move": 0.094,
+    "mt": 806,
+    "over": 0.5411
    },
    "market_source": "betfair"
   },
@@ -482,52 +482,52 @@
    "home": "Harrogate",
    "away": "Woking",
    "xg": {
-    "home": 1.98,
+    "home": 1.99,
     "away": 1.06
    },
    "xg_model": {
-    "home": 1.76,
-    "away": 1.13
+    "home": 1.75,
+    "away": 1.12
    },
    "xg_base": {
-    "home": 1.76,
-    "away": 1.13
+    "home": 1.75,
+    "away": 1.12
    },
    "prob": {
-    "h": 0.608,
-    "d": 0.216,
-    "a": 0.176,
-    "o25": 0.604,
-    "u25": 0.396
+    "h": 0.61,
+    "d": 0.217,
+    "a": 0.173,
+    "o25": 0.608,
+    "u25": 0.392
    },
    "prob_base": {
-    "h": 0.518,
-    "d": 0.241,
-    "a": 0.241
+    "h": 0.517,
+    "d": 0.243,
+    "a": 0.239
    },
    "prob_model": {
-    "h": 0.518,
-    "d": 0.241,
-    "a": 0.241,
-    "o25": 0.553,
-    "u25": 0.447
+    "h": 0.517,
+    "d": 0.243,
+    "a": 0.239,
+    "o25": 0.546,
+    "u25": 0.454
    },
    "no_market": false,
    "weights": {
     "w_1x2": 0.0,
-    "w_ou25": 0.0
+    "w_ou25": 0.008
    },
    "prob_market": {
-    "h": 0.608,
-    "d": 0.216,
-    "a": 0.176
+    "h": 0.61,
+    "d": 0.217,
+    "a": 0.173
    },
    "fair": {
     "h": 1.64,
-    "d": 4.63,
-    "a": 5.69,
-    "o25": 1.66,
-    "u25": 2.53
+    "d": 4.61,
+    "a": 5.79,
+    "o25": 1.64,
+    "u25": 2.55
    },
    "odds": {
     "h": null,
@@ -551,11 +551,11 @@
     "u25": null
    },
    "min_odds": {
-    "h": 1.73,
-    "d": 4.86,
-    "a": 5.98,
-    "o25": 1.74,
-    "u25": 2.65
+    "h": 1.72,
+    "d": 4.84,
+    "a": 6.08,
+    "o25": 1.73,
+    "u25": 2.68
    },
    "edge": {
     "h": null,
@@ -570,9 +570,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.6083,
-     0.2161,
-     0.1756
+     0.6104,
+     0.2169,
+     0.1727
     ],
     "first": [
      0.606,
@@ -580,10 +580,10 @@
      0.1807
     ],
     "first_at": 1796501623774,
-    "at": 1796643877380,
-    "move": 0.0074,
-    "mt": 17,
-    "over": 0.6041
+    "at": 1796687111340,
+    "move": 0.0124,
+    "mt": 52,
+    "over": 0.6085
    },
    "market_source": "betfair"
   },
@@ -599,46 +599,46 @@
     "away": 1.53
    },
    "xg_model": {
-    "home": 1.56,
-    "away": 1.4
+    "home": 1.54,
+    "away": 1.42
    },
    "xg_base": {
-    "home": 1.56,
-    "away": 1.4
+    "home": 1.54,
+    "away": 1.42
    },
    "prob": {
-    "h": 0.325,
-    "d": 0.261,
-    "a": 0.414,
-    "o25": 0.566,
-    "u25": 0.434
+    "h": 0.33,
+    "d": 0.257,
+    "a": 0.412,
+    "o25": 0.565,
+    "u25": 0.435
    },
    "prob_base": {
-    "h": 0.41,
-    "d": 0.251,
-    "a": 0.339
+    "h": 0.4,
+    "d": 0.252,
+    "a": 0.348
    },
    "prob_model": {
-    "h": 0.41,
-    "d": 0.251,
-    "a": 0.339,
-    "o25": 0.566,
-    "u25": 0.434
+    "h": 0.4,
+    "d": 0.252,
+    "a": 0.348,
+    "o25": 0.568,
+    "u25": 0.432
    },
    "no_market": false,
    "weights": {
     "w_1x2": 0.0,
-    "w_ou25": 0.0
+    "w_ou25": 0.008
    },
    "prob_market": {
-    "h": 0.325,
-    "d": 0.261,
-    "a": 0.414
+    "h": 0.33,
+    "d": 0.257,
+    "a": 0.412
    },
    "fair": {
-    "h": 3.08,
-    "d": 3.83,
-    "a": 2.41,
+    "h": 3.03,
+    "d": 3.89,
+    "a": 2.43,
     "o25": 1.77,
     "u25": 2.3
    },
@@ -664,11 +664,11 @@
     "u25": null
    },
    "min_odds": {
-    "h": 3.23,
-    "d": 4.02,
-    "a": 2.53,
+    "h": 3.18,
+    "d": 4.08,
+    "a": 2.55,
     "o25": 1.86,
-    "u25": 2.42
+    "u25": 2.41
    },
    "edge": {
     "h": null,
@@ -683,9 +683,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.3247,
-     0.2609,
-     0.4144
+     0.3303,
+     0.2574,
+     0.4124
     ],
     "first": [
      0.3381,
@@ -693,10 +693,10 @@
      0.4157
     ],
     "first_at": 1796501623774,
-    "at": 1796643877380,
-    "move": -0.0121,
-    "mt": 294,
-    "over": 0.566
+    "at": 1796687111340,
+    "move": -0.0045,
+    "mt": 316,
+    "over": 0.5651
    },
    "market_source": "betfair"
   },
@@ -708,52 +708,52 @@
    "home": "Southend",
    "away": "Boston Utd",
    "xg": {
-    "home": 2.29,
-    "away": 1.1
+    "home": 2.35,
+    "away": 1.05
    },
    "xg_model": {
-    "home": 2.23,
-    "away": 1.05
+    "home": 2.19,
+    "away": 1.04
    },
    "xg_base": {
-    "home": 2.23,
-    "away": 1.05
+    "home": 2.19,
+    "away": 1.04
    },
    "prob": {
-    "h": 0.636,
-    "d": 0.195,
-    "a": 0.169,
-    "o25": 0.673,
-    "u25": 0.327
+    "h": 0.674,
+    "d": 0.178,
+    "a": 0.148,
+    "o25": 0.683,
+    "u25": 0.317
    },
    "prob_base": {
-    "h": 0.638,
-    "d": 0.198,
-    "a": 0.164
+    "h": 0.633,
+    "d": 0.202,
+    "a": 0.165
    },
    "prob_model": {
-    "h": 0.638,
-    "d": 0.198,
-    "a": 0.164,
-    "o25": 0.637,
-    "u25": 0.363
+    "h": 0.633,
+    "d": 0.202,
+    "a": 0.165,
+    "o25": 0.626,
+    "u25": 0.374
    },
    "no_market": false,
    "weights": {
     "w_1x2": 0.0,
-    "w_ou25": 0.0
+    "w_ou25": 0.008
    },
    "prob_market": {
-    "h": 0.636,
-    "d": 0.195,
-    "a": 0.169
+    "h": 0.674,
+    "d": 0.178,
+    "a": 0.148
    },
    "fair": {
-    "h": 1.57,
-    "d": 5.12,
-    "a": 5.91,
-    "o25": 1.49,
-    "u25": 3.06
+    "h": 1.48,
+    "d": 5.61,
+    "a": 6.78,
+    "o25": 1.46,
+    "u25": 3.15
    },
    "odds": {
     "h": null,
@@ -777,11 +777,11 @@
     "u25": null
    },
    "min_odds": {
-    "h": 1.65,
-    "d": 5.38,
-    "a": 6.21,
-    "o25": 1.56,
-    "u25": 3.21
+    "h": 1.56,
+    "d": 5.89,
+    "a": 7.11,
+    "o25": 1.54,
+    "u25": 3.31
    },
    "edge": {
     "h": null,
@@ -796,9 +796,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.6356,
-     0.1952,
-     0.1692
+     0.674,
+     0.1784,
+     0.1476
     ],
     "first": [
      0.6455,
@@ -806,10 +806,10 @@
      0.1641
     ],
     "first_at": 1796501623774,
-    "at": 1796643877380,
-    "move": -0.015,
-    "mt": 23,
-    "over": 0.6734
+    "at": 1796687111340,
+    "move": 0.045,
+    "mt": 62,
+    "over": 0.6834
    },
    "market_source": "betfair"
   },
@@ -821,50 +821,50 @@
    "home": "Solihull",
    "away": "Worthing",
    "xg": {
-    "home": 1.78,
-    "away": 1.69
+    "home": 1.75,
+    "away": 1.7
    },
    "xg_model": {
-    "home": 1.8,
-    "away": 1.96
+    "home": 1.76,
+    "away": 1.95
    },
    "xg_base": {
-    "home": 1.8,
-    "away": 1.96
+    "home": 1.76,
+    "away": 1.95
    },
    "prob": {
-    "h": 0.409,
-    "d": 0.244,
-    "a": 0.347,
-    "o25": 0.631,
-    "u25": 0.369
+    "h": 0.405,
+    "d": 0.241,
+    "a": 0.354,
+    "o25": 0.632,
+    "u25": 0.368
    },
    "prob_base": {
-    "h": 0.358,
-    "d": 0.218,
-    "a": 0.424
+    "h": 0.351,
+    "d": 0.22,
+    "a": 0.429
    },
    "prob_model": {
-    "h": 0.358,
-    "d": 0.218,
-    "a": 0.424,
-    "o25": 0.725,
-    "u25": 0.275
+    "h": 0.351,
+    "d": 0.22,
+    "a": 0.429,
+    "o25": 0.717,
+    "u25": 0.283
    },
    "no_market": false,
    "weights": {
     "w_1x2": 0.0,
-    "w_ou25": 0.0
+    "w_ou25": 0.008
    },
    "prob_market": {
-    "h": 0.409,
-    "d": 0.244,
-    "a": 0.347
+    "h": 0.405,
+    "d": 0.241,
+    "a": 0.354
    },
    "fair": {
-    "h": 2.44,
-    "d": 4.1,
-    "a": 2.88,
+    "h": 2.47,
+    "d": 4.15,
+    "a": 2.82,
     "o25": 1.58,
     "u25": 2.71
    },
@@ -890,9 +890,9 @@
     "u25": null
    },
    "min_odds": {
-    "h": 2.56,
-    "d": 4.31,
-    "a": 3.03,
+    "h": 2.59,
+    "d": 4.36,
+    "a": 2.97,
     "o25": 1.66,
     "u25": 2.85
    },
@@ -909,9 +909,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.4094,
-     0.2439,
-     0.3468
+     0.4049,
+     0.241,
+     0.3541
     ],
     "first": [
      0.3948,
@@ -919,10 +919,10 @@
      0.3336
     ],
     "first_at": 1796629445902,
-    "at": 1796643877380,
-    "move": 0.0014,
-    "mt": 20,
-    "over": 0.6314
+    "at": 1796687111340,
+    "move": -0.0104,
+    "mt": 41,
+    "over": 0.6309
    },
    "market_source": "betfair"
   },
@@ -934,52 +934,52 @@
    "home": "Scunthorpe",
    "away": "Fylde",
    "xg": {
-    "home": 1.74,
-    "away": 1.75
+    "home": 1.72,
+    "away": 1.73
    },
    "xg_model": {
-    "home": 1.86,
+    "home": 1.85,
     "away": 1.42
    },
    "xg_base": {
-    "home": 1.86,
+    "home": 1.85,
     "away": 1.42
    },
    "prob": {
-    "h": 0.355,
+    "h": 0.356,
     "d": 0.224,
-    "a": 0.421,
-    "o25": 0.713,
-    "u25": 0.287
+    "a": 0.419,
+    "o25": 0.701,
+    "u25": 0.299
    },
    "prob_base": {
-    "h": 0.476,
-    "d": 0.231,
-    "a": 0.292
+    "h": 0.473,
+    "d": 0.233,
+    "a": 0.294
    },
    "prob_model": {
-    "h": 0.476,
-    "d": 0.231,
-    "a": 0.292,
-    "o25": 0.636,
-    "u25": 0.364
+    "h": 0.473,
+    "d": 0.233,
+    "a": 0.294,
+    "o25": 0.635,
+    "u25": 0.365
    },
    "no_market": false,
    "weights": {
     "w_1x2": 0.0,
-    "w_ou25": 0.0
+    "w_ou25": 0.008
    },
    "prob_market": {
-    "h": 0.355,
+    "h": 0.356,
     "d": 0.224,
-    "a": 0.421
+    "a": 0.419
    },
    "fair": {
-    "h": 2.82,
-    "d": 4.47,
-    "a": 2.37,
-    "o25": 1.4,
-    "u25": 3.49
+    "h": 2.81,
+    "d": 4.46,
+    "a": 2.39,
+    "o25": 1.43,
+    "u25": 3.34
    },
    "odds": {
     "h": null,
@@ -1003,11 +1003,11 @@
     "u25": null
    },
    "min_odds": {
-    "h": 2.96,
-    "d": 4.69,
-    "a": 2.49,
-    "o25": 1.47,
-    "u25": 3.66
+    "h": 2.95,
+    "d": 4.68,
+    "a": 2.5,
+    "o25": 1.5,
+    "u25": 3.51
    },
    "edge": {
     "h": null,
@@ -1022,9 +1022,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.355,
-     0.2239,
-     0.4211
+     0.3565,
+     0.2243,
+     0.4193
     ],
     "first": [
      0.3552,
@@ -1032,10 +1032,10 @@
      0.422
     ],
     "first_at": 1796588039464,
-    "at": 1796643877380,
-    "move": 0.0007,
+    "at": 1796687111340,
+    "move": 0.004,
     "mt": 0,
-    "over": 0.7132
+    "over": 0.7015
    },
    "market_source": "betfair"
   },
@@ -1047,52 +1047,52 @@
    "home": "Gateshead",
    "away": "Halifax",
    "xg": {
-    "home": 1.08,
-    "away": 2.0
+    "home": 1.09,
+    "away": 2.01
    },
    "xg_model": {
     "home": 1.16,
-    "away": 1.87
+    "away": 1.89
    },
    "xg_base": {
     "home": 1.16,
-    "away": 1.87
+    "away": 1.89
    },
    "prob": {
-    "h": 0.179,
+    "h": 0.182,
     "d": 0.219,
-    "a": 0.602,
-    "o25": 0.6,
-    "u25": 0.4
+    "a": 0.6,
+    "o25": 0.602,
+    "u25": 0.398
    },
    "prob_base": {
-    "h": 0.231,
-    "d": 0.232,
-    "a": 0.537
+    "h": 0.229,
+    "d": 0.231,
+    "a": 0.54
    },
    "prob_model": {
-    "h": 0.231,
-    "d": 0.232,
-    "a": 0.537,
-    "o25": 0.582,
-    "u25": 0.418
+    "h": 0.229,
+    "d": 0.231,
+    "a": 0.54,
+    "o25": 0.588,
+    "u25": 0.412
    },
    "no_market": false,
    "weights": {
     "w_1x2": 0.0,
-    "w_ou25": 0.0
+    "w_ou25": 0.008
    },
    "prob_market": {
-    "h": 0.179,
+    "h": 0.182,
     "d": 0.219,
-    "a": 0.602
+    "a": 0.6
    },
    "fair": {
-    "h": 5.58,
+    "h": 5.51,
     "d": 4.57,
-    "a": 1.66,
-    "o25": 1.67,
-    "u25": 2.5
+    "a": 1.67,
+    "o25": 1.66,
+    "u25": 2.51
    },
    "odds": {
     "h": null,
@@ -1116,11 +1116,11 @@
     "u25": null
    },
    "min_odds": {
-    "h": 5.86,
+    "h": 5.78,
     "d": 4.8,
-    "a": 1.74,
+    "a": 1.75,
     "o25": 1.75,
-    "u25": 2.62
+    "u25": 2.64
    },
    "edge": {
     "h": null,
@@ -1135,9 +1135,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.1791,
-     0.2187,
-     0.6022
+     0.1816,
+     0.2186,
+     0.5998
     ],
     "first": [
      0.1801,
@@ -1145,10 +1145,10 @@
      0.6
     ],
     "first_at": 1796588039464,
-    "at": 1796643877380,
-    "move": -0.0032,
-    "mt": 8,
-    "over": 0.6
+    "at": 1796687111340,
+    "move": 0.0017,
+    "mt": 14,
+    "over": 0.6017
    },
    "market_source": "betfair"
   },
@@ -1160,50 +1160,50 @@
    "home": "Barrow",
    "away": "Tamworth",
    "xg": {
-    "home": 1.88,
+    "home": 1.87,
     "away": 1.19
    },
    "xg_model": {
-    "home": 1.78,
-    "away": 1.22
+    "home": 1.76,
+    "away": 1.2
    },
    "xg_base": {
-    "home": 1.78,
-    "away": 1.22
+    "home": 1.76,
+    "away": 1.2
    },
    "prob": {
-    "h": 0.538,
+    "h": 0.539,
     "d": 0.234,
-    "a": 0.228,
-    "o25": 0.603,
-    "u25": 0.397
+    "a": 0.227,
+    "o25": 0.602,
+    "u25": 0.398
    },
    "prob_base": {
-    "h": 0.503,
-    "d": 0.239,
+    "h": 0.5,
+    "d": 0.242,
     "a": 0.258
    },
    "prob_model": {
-    "h": 0.503,
-    "d": 0.239,
+    "h": 0.5,
+    "d": 0.242,
     "a": 0.258,
-    "o25": 0.576,
-    "u25": 0.424
+    "o25": 0.568,
+    "u25": 0.432
    },
    "no_market": false,
    "weights": {
     "w_1x2": 0.0,
-    "w_ou25": 0.0
+    "w_ou25": 0.008
    },
    "prob_market": {
-    "h": 0.538,
+    "h": 0.539,
     "d": 0.234,
-    "a": 0.228
+    "a": 0.227
    },
    "fair": {
-    "h": 1.86,
+    "h": 1.85,
     "d": 4.27,
-    "a": 4.39,
+    "a": 4.41,
     "o25": 1.66,
     "u25": 2.52
    },
@@ -1231,7 +1231,7 @@
    "min_odds": {
     "h": 1.95,
     "d": 4.48,
-    "a": 4.61,
+    "a": 4.63,
     "o25": 1.74,
     "u25": 2.64
    },
@@ -1248,9 +1248,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.5381,
-     0.2343,
-     0.2276
+     0.5391,
+     0.2342,
+     0.2266
     ],
     "first": [
      0.539,
@@ -1258,9 +1258,9 @@
      0.2272
     ],
     "first_at": 1796588039464,
-    "at": 1796643877380,
-    "move": -0.0013,
-    "mt": 0,
+    "at": 1796687111340,
+    "move": 0.0007,
+    "mt": 20,
     "over": 0.6027
    },
    "market_source": "betfair"
@@ -1273,52 +1273,52 @@
    "home": "Yeovil",
    "away": "Wealdstone",
    "xg": {
-    "home": 1.81,
-    "away": 1.3
+    "home": 1.94,
+    "away": 1.23
    },
    "xg_model": {
-    "home": 1.75,
-    "away": 1.31
+    "home": 1.72,
+    "away": 1.34
    },
    "xg_base": {
-    "home": 1.75,
-    "away": 1.31
+    "home": 1.72,
+    "away": 1.34
    },
    "prob": {
-    "h": 0.495,
-    "d": 0.236,
-    "a": 0.27,
-    "o25": 0.608,
-    "u25": 0.392
+    "h": 0.566,
+    "d": 0.216,
+    "a": 0.218,
+    "o25": 0.627,
+    "u25": 0.373
    },
    "prob_base": {
-    "h": 0.475,
-    "d": 0.24,
-    "a": 0.284
+    "h": 0.461,
+    "d": 0.243,
+    "a": 0.295
    },
    "prob_model": {
-    "h": 0.475,
-    "d": 0.24,
-    "a": 0.284,
+    "h": 0.461,
+    "d": 0.243,
+    "a": 0.295,
     "o25": 0.589,
     "u25": 0.411
    },
    "no_market": false,
    "weights": {
     "w_1x2": 0.0,
-    "w_ou25": 0.0
+    "w_ou25": 0.008
    },
    "prob_market": {
-    "h": 0.495,
-    "d": 0.236,
-    "a": 0.27
+    "h": 0.566,
+    "d": 0.216,
+    "a": 0.218
    },
    "fair": {
-    "h": 2.02,
-    "d": 4.24,
-    "a": 3.71,
-    "o25": 1.65,
-    "u25": 2.55
+    "h": 1.77,
+    "d": 4.64,
+    "a": 4.58,
+    "o25": 1.59,
+    "u25": 2.68
    },
    "odds": {
     "h": null,
@@ -1342,11 +1342,11 @@
     "u25": null
    },
    "min_odds": {
-    "h": 2.12,
-    "d": 4.45,
-    "a": 3.89,
-    "o25": 1.73,
-    "u25": 2.68
+    "h": 1.85,
+    "d": 4.87,
+    "a": 4.81,
+    "o25": 1.67,
+    "u25": 2.82
    },
    "edge": {
     "h": null,
@@ -1361,9 +1361,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.4946,
-     0.2357,
-     0.2696
+     0.5662,
+     0.2156,
+     0.2182
     ],
     "first": [
      0.4852,
@@ -1371,10 +1371,123 @@
      0.2637
     ],
     "first_at": 1796588039464,
-    "at": 1796643877380,
+    "at": 1796687111340,
+    "move": 0.1265,
+    "mt": 1694,
+    "over": 0.6274
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E2",
+   "league": "League One",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "home": "Leicester",
+   "away": "Sheffield Weds",
+   "xg": {
+    "home": 1.99,
+    "away": 1.16
+   },
+   "xg_model": {
+    "home": 1.83,
+    "away": 1.08
+   },
+   "xg_base": {
+    "home": 1.83,
+    "away": 1.08
+   },
+   "prob": {
+    "h": 0.564,
+    "d": 0.227,
+    "a": 0.208,
+    "o25": 0.641,
+    "u25": 0.359
+   },
+   "prob_base": {
+    "h": 0.545,
+    "d": 0.236,
+    "a": 0.219
+   },
+   "prob_model": {
+    "h": 0.545,
+    "d": 0.236,
+    "a": 0.219,
+    "o25": 0.557,
+    "u25": 0.443
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.008
+   },
+   "prob_market": {
+    "h": 0.564,
+    "d": 0.227,
+    "a": 0.208
+   },
+   "fair": {
+    "h": 1.77,
+    "d": 4.4,
+    "a": 4.8,
+    "o25": 1.56,
+    "u25": 2.78
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 1.86,
+    "d": 4.62,
+    "a": 5.04,
+    "o25": 1.64,
+    "u25": 2.92
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.5641,
+     0.2274,
+     0.2085
+    ],
+    "first": [
+     0.5658,
+     0.2206,
+     0.2137
+    ],
+    "first_at": 1796674450207,
+    "at": 1796687081321,
     "move": 0.0035,
-    "mt": 4,
-    "over": 0.6075
+    "mt": 2824,
+    "over": 0.6413
    },
    "market_source": "betfair"
   }
@@ -1384,7 +1497,7 @@
    "team": "Huddersfield",
    "div": "E2",
    "attack": 0.214,
-   "defence": 0.163,
+   "defence": 0.164,
    "overall": 0.378
   },
   {
@@ -1397,51 +1510,51 @@
   {
    "team": "Leicester",
    "div": "E2",
-   "attack": 0.209,
+   "attack": 0.207,
    "defence": 0.13,
-   "overall": 0.34
+   "overall": 0.336
   },
   {
    "team": "Oxford",
    "div": "E2",
-   "attack": 0.128,
-   "defence": 0.15,
-   "overall": 0.278
+   "attack": 0.122,
+   "defence": 0.154,
+   "overall": 0.276
   },
   {
    "team": "Luton",
    "div": "E2",
-   "attack": 0.162,
-   "defence": 0.093,
-   "overall": 0.255
+   "attack": 0.161,
+   "defence": 0.095,
+   "overall": 0.256
   },
   {
    "team": "Bradford",
    "div": "E2",
    "attack": -0.087,
-   "defence": 0.262,
-   "overall": 0.175
+   "defence": 0.263,
+   "overall": 0.176
   },
   {
    "team": "Wycombe",
    "div": "E2",
    "attack": 0.135,
-   "defence": 0.013,
-   "overall": 0.149
+   "defence": 0.014,
+   "overall": 0.15
   },
   {
    "team": "York",
    "div": "E3",
    "attack": 0.11,
-   "defence": 0.02,
+   "defence": 0.021,
    "overall": 0.13
   },
   {
    "team": "Barnet",
    "div": "E3",
    "attack": 0.079,
-   "defence": 0.038,
-   "overall": 0.116
+   "defence": 0.039,
+   "overall": 0.118
   },
   {
    "team": "Plymouth",
@@ -1454,442 +1567,442 @@
    "team": "Grimsby",
    "div": "E3",
    "attack": 0.076,
-   "defence": 0.022,
-   "overall": 0.098
+   "defence": 0.023,
+   "overall": 0.1
   },
   {
    "team": "Stevenage",
    "div": "E2",
    "attack": -0.166,
-   "defence": 0.256,
+   "defence": 0.257,
    "overall": 0.091
   },
   {
    "team": "Cambridge",
    "div": "E2",
    "attack": -0.072,
-   "defence": 0.154,
-   "overall": 0.082
+   "defence": 0.155,
+   "overall": 0.083
   },
   {
    "team": "Reading",
    "div": "E2",
    "attack": 0.093,
-   "defence": -0.014,
-   "overall": 0.079
+   "defence": -0.013,
+   "overall": 0.08
   },
   {
    "team": "Notts County",
    "div": "E2",
-   "attack": -0.044,
-   "defence": 0.113,
-   "overall": 0.069
+   "attack": -0.045,
+   "defence": 0.114,
+   "overall": 0.07
   },
   {
    "team": "Mansfield",
    "div": "E2",
-   "attack": -0.014,
+   "attack": -0.013,
    "defence": 0.082,
-   "overall": 0.068
+   "overall": 0.069
   },
   {
    "team": "Milton Keynes Dons",
    "div": "E2",
    "attack": 0.054,
-   "defence": -0.004,
-   "overall": 0.05
+   "defence": -0.003,
+   "overall": 0.051
   },
   {
    "team": "Chesterfield",
    "div": "E3",
    "attack": 0.028,
-   "defence": 0.018,
-   "overall": 0.046
+   "defence": 0.02,
+   "overall": 0.048
   },
   {
    "team": "Sheffield Weds",
    "div": "E2",
-   "attack": 0.013,
-   "defence": -0.02,
-   "overall": -0.007
+   "attack": 0.011,
+   "defence": -0.021,
+   "overall": -0.01
   },
   {
    "team": "Boreham Wood",
    "div": "EC",
    "attack": 0.072,
-   "defence": -0.112,
-   "overall": -0.04
+   "defence": -0.113,
+   "overall": -0.041
   },
   {
    "team": "Leyton Orient",
    "div": "E2",
-   "attack": 0.0,
-   "defence": -0.05,
-   "overall": -0.05
-  },
-  {
-   "team": "Salford",
-   "div": "E3",
-   "attack": -0.033,
-   "defence": -0.028,
-   "overall": -0.06
+   "attack": 0.001,
+   "defence": -0.049,
+   "overall": -0.049
   },
   {
    "team": "Barnsley",
    "div": "E2",
    "attack": 0.07,
    "defence": -0.135,
-   "overall": -0.066
+   "overall": -0.065
   },
   {
    "team": "Fleetwood Town",
    "div": "E3",
    "attack": -0.134,
-   "defence": 0.054,
-   "overall": -0.08
+   "defence": 0.056,
+   "overall": -0.078
+  },
+  {
+   "team": "Salford",
+   "div": "E3",
+   "attack": -0.04,
+   "defence": -0.039,
+   "overall": -0.078
   },
   {
    "team": "Doncaster",
    "div": "E2",
    "attack": -0.049,
-   "defence": -0.047,
-   "overall": -0.096
+   "defence": -0.046,
+   "overall": -0.095
   },
   {
    "team": "Port Vale",
    "div": "E3",
    "attack": -0.183,
-   "defence": 0.078,
-   "overall": -0.105
+   "defence": 0.079,
+   "overall": -0.104
   },
   {
    "team": "Walsall",
    "div": "E3",
-   "attack": -0.051,
-   "defence": -0.061,
-   "overall": -0.113
+   "attack": -0.052,
+   "defence": -0.062,
+   "overall": -0.114
   },
   {
    "team": "Burton",
    "div": "E2",
-   "attack": -0.116,
+   "attack": -0.115,
    "defence": -0.009,
-   "overall": -0.125
+   "overall": -0.124
   },
   {
    "team": "Southend",
    "div": "EC",
-   "attack": 0.0,
-   "defence": -0.15,
-   "overall": -0.149
+   "attack": -0.005,
+   "defence": -0.149,
+   "overall": -0.154
   },
   {
    "team": "Peterboro",
    "div": "E2",
-   "attack": 0.01,
-   "defence": -0.168,
-   "overall": -0.158
+   "attack": 0.004,
+   "defence": -0.164,
+   "overall": -0.16
   },
   {
    "team": "Blackpool",
    "div": "E2",
-   "attack": -0.046,
+   "attack": -0.047,
    "defence": -0.118,
-   "overall": -0.165
+   "overall": -0.164
   },
   {
    "team": "Carlisle",
    "div": "EC",
-   "attack": -0.014,
+   "attack": -0.013,
    "defence": -0.158,
-   "overall": -0.172
+   "overall": -0.171
   },
   {
    "team": "Wigan",
    "div": "E2",
    "attack": -0.227,
-   "defence": 0.038,
+   "defence": 0.039,
    "overall": -0.188
   },
   {
    "team": "Exeter",
    "div": "E3",
    "attack": -0.255,
-   "defence": 0.049,
-   "overall": -0.206
+   "defence": 0.051,
+   "overall": -0.205
   },
   {
    "team": "Accrington",
    "div": "E3",
-   "attack": -0.135,
-   "defence": -0.093,
-   "overall": -0.228
+   "attack": -0.136,
+   "defence": -0.091,
+   "overall": -0.227
   },
   {
    "team": "Oldham",
    "div": "E3",
    "attack": -0.208,
-   "defence": -0.024,
-   "overall": -0.232
+   "defence": -0.023,
+   "overall": -0.231
   },
   {
    "team": "Colchester",
    "div": "E3",
    "attack": -0.151,
-   "defence": -0.088,
-   "overall": -0.239
+   "defence": -0.086,
+   "overall": -0.237
   },
   {
    "team": "Harrogate",
    "div": "EC",
    "attack": -0.106,
-   "defence": -0.162,
-   "overall": -0.268
+   "defence": -0.152,
+   "overall": -0.258
   },
   {
    "team": "Bristol Rvs",
    "div": "E3",
    "attack": -0.178,
-   "defence": -0.098,
-   "overall": -0.276
+   "defence": -0.097,
+   "overall": -0.275
   },
   {
    "team": "Rotherham",
    "div": "E3",
-   "attack": -0.16,
-   "defence": -0.134,
-   "overall": -0.295
+   "attack": -0.161,
+   "defence": -0.133,
+   "overall": -0.294
+  },
+  {
+   "team": "Tranmere",
+   "div": "E3",
+   "attack": -0.127,
+   "defence": -0.172,
+   "overall": -0.299
   },
   {
    "team": "Rochdale",
    "div": "E3",
    "attack": -0.141,
-   "defence": -0.16,
-   "overall": -0.301
-  },
-  {
-   "team": "Tranmere",
-   "div": "E3",
-   "attack": -0.139,
-   "defence": -0.181,
-   "overall": -0.32
+   "defence": -0.159,
+   "overall": -0.3
   },
   {
    "team": "Crewe",
    "div": "E3",
    "attack": -0.208,
-   "defence": -0.115,
-   "overall": -0.323
+   "defence": -0.114,
+   "overall": -0.322
   },
   {
    "team": "AFC Wimbledon",
    "div": "E2",
    "attack": -0.262,
-   "defence": -0.066,
+   "defence": -0.065,
    "overall": -0.327
   },
   {
    "team": "Northampton",
    "div": "E3",
    "attack": -0.261,
-   "defence": -0.072,
-   "overall": -0.333
+   "defence": -0.07,
+   "overall": -0.332
   },
   {
    "team": "Forest Green",
    "div": "EC",
-   "attack": -0.132,
-   "defence": -0.224,
-   "overall": -0.356
+   "attack": -0.106,
+   "defence": -0.229,
+   "overall": -0.334
   },
   {
    "team": "Gillingham",
    "div": "E3",
-   "attack": -0.182,
-   "defence": -0.174,
-   "overall": -0.356
+   "attack": -0.183,
+   "defence": -0.172,
+   "overall": -0.355
   },
   {
    "team": "Halifax",
    "div": "EC",
    "attack": -0.128,
-   "defence": -0.239,
+   "defence": -0.24,
    "overall": -0.367
   },
   {
    "team": "Bromley",
    "div": "E2",
    "attack": -0.12,
-   "defence": -0.249,
-   "overall": -0.369
+   "defence": -0.248,
+   "overall": -0.368
   },
   {
    "team": "Swindon",
    "div": "E3",
    "attack": -0.148,
-   "defence": -0.222,
-   "overall": -0.37
+   "defence": -0.221,
+   "overall": -0.369
   },
   {
    "team": "Crawley Town",
    "div": "E3",
-   "attack": -0.146,
-   "defence": -0.227,
-   "overall": -0.373
+   "attack": -0.144,
+   "defence": -0.225,
+   "overall": -0.369
   },
   {
    "team": "Shrewsbury",
    "div": "E3",
    "attack": -0.241,
-   "defence": -0.16,
-   "overall": -0.401
+   "defence": -0.158,
+   "overall": -0.399
   },
   {
    "team": "Newport County",
    "div": "E3",
    "attack": -0.227,
-   "defence": -0.191,
-   "overall": -0.417
+   "defence": -0.189,
+   "overall": -0.416
   },
   {
    "team": "Worthing",
    "div": "EC",
-   "attack": 0.009,
-   "defence": -0.502,
-   "overall": -0.493
+   "attack": -0.004,
+   "defence": -0.477,
+   "overall": -0.482
   },
   {
    "team": "Barrow",
    "div": "EC",
    "attack": -0.26,
-   "defence": -0.235,
+   "defence": -0.234,
    "overall": -0.495
   },
   {
    "team": "Woking",
    "div": "EC",
-   "attack": -0.234,
-   "defence": -0.274,
-   "overall": -0.508
+   "attack": -0.238,
+   "defence": -0.271,
+   "overall": -0.509
   },
   {
    "team": "Dag and Red",
    "div": "EC",
-   "attack": -0.291,
-   "defence": -0.238,
+   "attack": -0.29,
+   "defence": -0.239,
    "overall": -0.529
   },
   {
    "team": "Cheltenham",
    "div": "E3",
    "attack": -0.27,
-   "defence": -0.305,
-   "overall": -0.575
+   "defence": -0.303,
+   "overall": -0.573
   },
   {
    "team": "Kidderminster",
    "div": "EC",
-   "attack": -0.536,
-   "defence": -0.068,
+   "attack": -0.534,
+   "defence": -0.07,
    "overall": -0.604
   },
   {
    "team": "Scunthorpe",
    "div": "EC",
    "attack": -0.24,
-   "defence": -0.377,
+   "defence": -0.378,
    "overall": -0.617
   },
   {
    "team": "Tamworth",
    "div": "EC",
-   "attack": -0.236,
-   "defence": -0.438,
-   "overall": -0.674
+   "attack": -0.247,
+   "defence": -0.432,
+   "overall": -0.679
   },
   {
    "team": "Fylde",
    "div": "EC",
-   "attack": -0.223,
-   "defence": -0.461,
+   "attack": -0.222,
+   "defence": -0.462,
    "overall": -0.684
   },
   {
    "team": "Maidenhead",
    "div": "EC",
-   "attack": -0.336,
-   "defence": -0.355,
-   "overall": -0.691
-  },
-  {
-   "team": "Yeovil",
-   "div": "EC",
    "attack": -0.335,
-   "defence": -0.366,
-   "overall": -0.701
+   "defence": -0.355,
+   "overall": -0.69
   },
   {
    "team": "Boston Utd",
    "div": "EC",
-   "attack": -0.298,
-   "defence": -0.404,
-   "overall": -0.702
+   "attack": -0.311,
+   "defence": -0.396,
+   "overall": -0.708
   },
   {
    "team": "Altrincham",
    "div": "EC",
-   "attack": -0.342,
-   "defence": -0.378,
-   "overall": -0.719
-  },
-  {
-   "team": "Dorking",
-   "div": "EC",
-   "attack": -0.303,
-   "defence": -0.422,
-   "overall": -0.726
+   "attack": -0.348,
+   "defence": -0.367,
+   "overall": -0.715
   },
   {
    "team": "Hartlepool",
    "div": "EC",
-   "attack": -0.428,
-   "defence": -0.325,
-   "overall": -0.752
+   "attack": -0.399,
+   "defence": -0.318,
+   "overall": -0.717
+  },
+  {
+   "team": "Dorking",
+   "div": "EC",
+   "attack": -0.3,
+   "defence": -0.421,
+   "overall": -0.721
+  },
+  {
+   "team": "Yeovil",
+   "div": "EC",
+   "attack": -0.342,
+   "defence": -0.391,
+   "overall": -0.733
   },
   {
    "team": "Solihull",
    "div": "EC",
-   "attack": -0.314,
-   "defence": -0.468,
+   "attack": -0.306,
+   "defence": -0.476,
    "overall": -0.782
   },
   {
    "team": "Wealdstone",
    "div": "EC",
-   "attack": -0.296,
-   "defence": -0.495,
-   "overall": -0.791
-  },
-  {
-   "team": "Aldershot",
-   "div": "EC",
-   "attack": -0.333,
-   "defence": -0.478,
-   "overall": -0.811
+   "attack": -0.3,
+   "defence": -0.49,
+   "overall": -0.79
   },
   {
    "team": "Sutton",
    "div": "EC",
-   "attack": -0.481,
+   "attack": -0.48,
    "defence": -0.333,
-   "overall": -0.814
+   "overall": -0.813
+  },
+  {
+   "team": "Aldershot",
+   "div": "EC",
+   "attack": -0.33,
+   "defence": -0.502,
+   "overall": -0.831
   },
   {
    "team": "Oxford City",
    "div": "EC",
-   "attack": -0.419,
-   "defence": -0.448,
-   "overall": -0.867
+   "attack": -0.417,
+   "defence": -0.446,
+   "overall": -0.863
   },
   {
    "team": "Morecambe",
@@ -1901,49 +2014,49 @@
   {
    "team": "Eastleigh",
    "div": "EC",
-   "attack": -0.436,
-   "defence": -0.505,
-   "overall": -0.94
-  },
-  {
-   "team": "Gateshead",
-   "div": "EC",
-   "attack": -0.493,
-   "defence": -0.555,
-   "overall": -1.048
+   "attack": -0.427,
+   "defence": -0.51,
+   "overall": -0.937
   },
   {
    "team": "Hornchurch",
    "div": "EC",
-   "attack": -0.569,
-   "defence": -0.488,
-   "overall": -1.057
+   "attack": -0.531,
+   "defence": -0.505,
+   "overall": -1.036
+  },
+  {
+   "team": "Gateshead",
+   "div": "EC",
+   "attack": -0.482,
+   "defence": -0.566,
+   "overall": -1.048
   },
   {
    "team": "Truro",
    "div": "EC",
    "attack": -0.715,
    "defence": -0.346,
-   "overall": -1.061
+   "overall": -1.062
   },
   {
    "team": "Braintree Town",
    "div": "EC",
-   "attack": -0.692,
-   "defence": -0.414,
-   "overall": -1.107
+   "attack": -0.691,
+   "defence": -0.415,
+   "overall": -1.106
   },
   {
    "team": "Ebbsfleet",
    "div": "EC",
-   "attack": -0.624,
-   "defence": -0.573,
-   "overall": -1.198
+   "attack": -0.623,
+   "defence": -0.574,
+   "overall": -1.197
   },
   {
    "team": "Brackley Town",
    "div": "EC",
-   "attack": -0.733,
+   "attack": -0.732,
    "defence": -0.481,
    "overall": -1.213
   }

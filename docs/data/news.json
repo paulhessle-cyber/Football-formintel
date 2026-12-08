@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-07T12:02+00:00",
+ "generated": "2026-12-08T00:00+00:00",
  "tagged": 26,
- "settled": 25,
+ "settled": 26,
  "matches": [
   {
    "date": "2026-12-05",
    "home": "Walsall",
    "away": "Crawley Town",
    "tags": "Walsall (Declan Skura): doubt - regular defender - injury missed Newport midweek touch and go - Football Lowdown 03/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "0-2",
+   "shift": -0.0067,
+   "move": -0.0588
   },
   {
    "date": "2026-12-01",
@@ -272,7 +272,7 @@
   "note": "FA Cup R2 weekend - 3 EFL + 7 NL Sat fixtures from ESPN - no Tue league games - Posh v Oxford local previews only - no new significant news"
  },
  "runs": 11,
- "moved_our_way_pct": 0.56,
- "capture": -0.33,
+ "moved_our_way_pct": 0.577,
+ "capture": -0.3,
  "avg_shift_pts": 2.1
 }

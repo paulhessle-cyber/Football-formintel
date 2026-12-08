@@ -31,14 +31,14 @@
   "English WSL"
  ],
  "firstDay": "2026-11-20",
- "days": 12,
- "marketsFollowed": 24,
+ "days": 13,
+ "marketsFollowed": 26,
  "awaitingResult": 0,
- "catalogueAt": "2026-12-07T11:44:07.329Z",
+ "catalogueAt": "2026-12-07T23:44:11.277Z",
  "delayedData": true,
- "betfairCalls": 551,
- "errors": 1,
+ "betfairCalls": 609,
+ "errors": 2,
  "lastError": "Betfair request timed out",
- "lastErrorAt": "2026-12-04T15:55:41.925Z",
- "now": "2026-12-07T12:03:06.640Z"
+ "lastErrorAt": "2026-12-07T15:44:53.462Z",
+ "now": "2026-12-08T00:00:22.629Z"
 }
