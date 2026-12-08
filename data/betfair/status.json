@@ -33,11 +33,11 @@
  "days": 13,
  "marketsFollowed": 26,
  "awaitingResult": 0,
- "catalogueAt": "2026-12-08T07:14:14.610Z",
+ "catalogueAt": "2026-12-08T08:44:15.152Z",
  "delayedData": true,
- "betfairCalls": 655,
+ "betfairCalls": 664,
  "errors": 2,
  "lastError": "Betfair request timed out",
  "lastErrorAt": "2026-12-07T15:44:53.462Z",
- "now": "2026-12-08T07:39:25.163Z"
+ "now": "2026-12-08T08:57:53.261Z"
 }
