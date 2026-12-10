@@ -26,18 +26,17 @@
   "English Sky Bet Championship",
   "English Sky Bet League 1",
   "English Sky Bet League 2",
-  "English U21 Premier League Cup",
   "English WSL"
  ],
  "firstDay": "2026-11-20",
  "days": 14,
  "marketsFollowed": 48,
  "awaitingResult": 0,
- "catalogueAt": "2026-12-10T01:04:25.310Z",
+ "catalogueAt": "2026-12-10T10:04:31.245Z",
  "delayedData": true,
- "betfairCalls": 187,
+ "betfairCalls": 242,
  "errors": 0,
  "lastError": null,
  "lastErrorAt": null,
- "now": "2026-12-10T01:05:31.721Z"
+ "now": "2026-12-10T10:21:26.930Z"
 }
