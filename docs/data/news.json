@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-11T03:48+00:00",
- "tagged": 26,
+ "generated": "2026-12-11T08:58+00:00",
+ "tagged": 27,
  "settled": 26,
  "matches": [
+  {
+   "date": "2026-12-12",
+   "home": "Mansfield",
+   "away": "Wycombe",
+   "tags": "Mansfield (Elliott Hewitt): injury - regular defender out - hamstring forced off v Colchester out 3-4 weeks - Chad 10/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
   {
    "date": "2026-12-05",
    "home": "Walsall",
@@ -265,13 +275,13 @@
   }
  ],
  "last_run": {
-  "run_utc": "2026-12-08T08:57",
-  "matches_checked": 24,
-  "previews_found": 0,
-  "tags_added": 0,
-  "note": "12 NL Tue-Wed + Leicester v Sheff Weds Thu + 11 L1 Sat from ESPN - no current previews found - L2 Sat fixtures not listed"
+  "run_utc": "2026-12-11T08:57",
+  "matches_checked": 27,
+  "previews_found": 3,
+  "tags_added": 1,
+  "note": "23 Sat + 4 Tue EFL fixtures - no SM previews yet - Squawka injury lists + Chad - NL fixtures none found"
  },
- "runs": 12,
+ "runs": 13,
  "moved_our_way_pct": 0.577,
  "capture": -0.3,
  "avg_shift_pts": 2.1
