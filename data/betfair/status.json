@@ -19,29 +19,24 @@
  "missing": [],
  "englishCompetitionsOnBetfair": [
   "English FA Cup",
-  "English FA Trophy",
   "English Football League Cup",
   "English National League",
-  "English National League North",
-  "English National League South",
   "English Premier League",
   "English Premier League 2 - Div 1",
   "English Sky Bet Championship",
   "English Sky Bet League 1",
   "English Sky Bet League 2",
-  "English U21 Premier League Cup",
-  "English WSL",
-  "English Women's FA Cup"
+  "English WSL"
  ],
  "firstDay": "2026-11-20",
- "days": 14,
- "marketsFollowed": 0,
- "awaitingResult": 1,
- "catalogueAt": "2026-12-12T17:05:01.779Z",
+ "days": 15,
+ "marketsFollowed": 4,
+ "awaitingResult": 0,
+ "catalogueAt": "2026-12-12T22:05:03.594Z",
  "delayedData": true,
- "betfairCalls": 819,
+ "betfairCalls": 836,
  "errors": 0,
  "lastError": null,
  "lastErrorAt": null,
- "now": "2026-12-12T17:18:24.230Z"
+ "now": "2026-12-12T22:08:38.092Z"
 }

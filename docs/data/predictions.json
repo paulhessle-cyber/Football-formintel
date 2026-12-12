@@ -1,6 +1,6 @@
 {
  "version": "0.9",
- "generated": "2026-12-12T17:18+00:00",
+ "generated": "2026-12-12T22:08+00:00",
  "model_fitted_to": "2026-12-10",
  "min_edge": 0.05,
  "error": null,
@@ -10,9 +10,9 @@
  },
  "betfair": {
   "error": null,
-  "fetched": 124,
+  "fetched": 126,
   "no_betfair_match": [],
-  "fixtures_from_betfair": 0
+  "fixtures_from_betfair": 2
  },
  "home_advantage": {
   "E0": 1.208,
@@ -2853,6 +2853,232 @@
     "over": 0.4065
    },
    "market_source": "bookmakers"
+  },
+  {
+   "div": "E2",
+   "league": "League One",
+   "date": "2026-12-15",
+   "time": "19:45",
+   "home": "Peterboro",
+   "away": "Notts County",
+   "xg": {
+    "home": 1.47,
+    "away": 1.25
+   },
+   "xg_model": {
+    "home": 1.3,
+    "away": 1.38
+   },
+   "xg_base": {
+    "home": 1.3,
+    "away": 1.38
+   },
+   "prob": {
+    "h": 0.446,
+    "d": 0.251,
+    "a": 0.303,
+    "o25": 0.519,
+    "u25": 0.481
+   },
+   "prob_base": {
+    "h": 0.349,
+    "d": 0.267,
+    "a": 0.383
+   },
+   "prob_model": {
+    "h": 0.349,
+    "d": 0.267,
+    "a": 0.383,
+    "o25": 0.501,
+    "u25": 0.499
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.008
+   },
+   "prob_market": {
+    "h": 0.446,
+    "d": 0.251,
+    "a": 0.303
+   },
+   "fair": {
+    "h": 2.24,
+    "d": 3.99,
+    "a": 3.3,
+    "o25": 1.93,
+    "u25": 2.08
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 2.35,
+    "d": 4.19,
+    "a": 3.46,
+    "o25": 2.02,
+    "u25": 2.18
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.446,
+     0.2508,
+     0.3032
+    ],
+    "first": [
+     0.4245,
+     0.2576,
+     0.3179
+    ],
+    "first_at": 1797105902851,
+    "at": 1797113133645,
+    "move": 0.0362,
+    "mt": 157,
+    "over": 0.5187
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "E2",
+   "league": "League One",
+   "date": "2026-12-15",
+   "time": "19:45",
+   "home": "Doncaster",
+   "away": "Oxford",
+   "xg": {
+    "home": 1.33,
+    "away": 1.53
+   },
+   "xg_model": {
+    "home": 1.19,
+    "away": 1.44
+   },
+   "xg_base": {
+    "home": 1.19,
+    "away": 1.44
+   },
+   "prob": {
+    "h": 0.329,
+    "d": 0.259,
+    "a": 0.412,
+    "o25": 0.576,
+    "u25": 0.424
+   },
+   "prob_base": {
+    "h": 0.309,
+    "d": 0.268,
+    "a": 0.424
+   },
+   "prob_model": {
+    "h": 0.309,
+    "d": 0.268,
+    "a": 0.424,
+    "o25": 0.49,
+    "u25": 0.51
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.008
+   },
+   "prob_market": {
+    "h": 0.33,
+    "d": 0.259,
+    "a": 0.412
+   },
+   "fair": {
+    "h": 3.04,
+    "d": 3.87,
+    "a": 2.43,
+    "o25": 1.74,
+    "u25": 2.36
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 3.19,
+    "d": 4.06,
+    "a": 2.55,
+    "o25": 1.82,
+    "u25": 2.48
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.3295,
+     0.2586,
+     0.412
+    ],
+    "first": [
+     0.3313,
+     0.2592,
+     0.4095
+    ],
+    "first_at": 1797105902851,
+    "at": 1797113133645,
+    "move": -0.0043,
+    "mt": 22,
+    "over": 0.577
+   },
+   "market_source": "betfair"
   }
  ],
  "ratings": [
