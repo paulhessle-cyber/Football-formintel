@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T03:42+00:00",
+ "generated": "2026-12-12T09:03+00:00",
  "tagged": 27,
  "settled": 26,
  "matches": [
@@ -275,13 +275,13 @@
   }
  ],
  "last_run": {
-  "run_utc": "2026-12-11T08:57",
-  "matches_checked": 27,
-  "previews_found": 3,
+  "run_utc": "2026-12-12T09:02",
+  "matches_checked": 24,
+  "previews_found": 4,
   "tags_added": 1,
-  "note": "23 Sat + 4 Tue EFL fixtures - no SM previews yet - Squawka injury lists + Chad - NL fixtures none found"
+  "note": "23 Sat EFL fixtures + Colchester v Port Vale Tue - SM preview Mansfield v Wycombe only - LWOS Oxford + Squawka - NL no fixtures found (FA Trophy wknd)"
  },
- "runs": 13,
+ "runs": 14,
  "moved_our_way_pct": 0.577,
  "capture": -0.3,
  "avg_shift_pts": 2.1
