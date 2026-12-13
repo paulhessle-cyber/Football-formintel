@@ -6,7 +6,7 @@
  *
  * For every English League One, League Two and National League match it
  * looks at the Betfair Exchange Match Odds and Over/Under 2.5 Goals markets:
- *   every 30 minutes from 3 days before kick-off,
+ *   every 2 hours from 7 days before kick-off, every 30 minutes from 3 days,
  *   every 10 minutes in the last 6 hours,
  *   every 2 minutes in the last hour (team sheets come out about then),
  * and keeps the best back and lay price for each outcome at each look, plus
@@ -14,7 +14,7 @@
  * Betfair closing price. Afterwards it records the result (who won the
  * Match Odds market and whether Over 2.5 won).
  *
- *   GET /football?days=14        matches kicking off in the last 14 days and the next 3
+ *   GET /football?days=14        matches kicking off in the last 14 days and the next 7
  *   GET /football?status=1       what it's doing and what Betfair is sending
  *
  * One file per kick-off day in football-data/ next to server.js (or
@@ -37,7 +37,7 @@ const LEAGUES = [
   { div: 'EC', re: /\bnational\s+league\b/i },
 ];
 const MARKET_TYPES = ['MATCH_ODDS', 'OVER_UNDER_25'];
-const AHEAD_MS = 3 * 86400000;                       // follow matches from this long before kick-off
+const AHEAD_MS = 7 * 86400000;                       // follow matches from this long before kick-off
 const TICK_MS = 30000;
 const CATALOGUE_MS = 30 * 60000;
 const COMPETITIONS_MS = 12 * 3600000;
@@ -50,7 +50,8 @@ const MAX_DAYS_SERVED = 400;
 function gapFor(msToKo) {                            // how often to look, by time to kick-off
   if (msToKo <= 60 * 60000) return 2 * 60000;
   if (msToKo <= 6 * 3600000) return 10 * 60000;
-  return 30 * 60000;
+  if (msToKo <= 3 * 86400000) return 30 * 60000;
+  return 2 * 3600000;                                // 3-7 days out: quiet markets, every 2 hours
 }
 
 let rpc = null, dir = '', started = false, timer = null, kick = null, busy = false;
@@ -290,7 +291,7 @@ function settle(M, b) {
 // ── housekeeping ─────────────────────────────────────────────────────────────
 function housekeeping(t) {
   const today = ukDate(t), keep = {};
-  for (let i = -2; i <= 4; i++) keep[addDays(today, i)] = 1;
+  for (let i = -2; i <= 8; i++) keep[addDays(today, i)] = 1;
   Object.keys(days).forEach((d) => { if (!keep[d] && !dirty.has(d)) delete days[d]; });
   if (t - lastPrune < 6 * 3600000) return;
   lastPrune = t;
@@ -402,7 +403,7 @@ async function handle(q, headers) {
     if (one(q.status)) return send(JSON.stringify(status()), headers);
     const today = ukDate(now());
     const n = Math.max(1, Math.min(MAX_DAYS_SERVED, parseInt(one(q.days), 10) || 14));
-    const first = addDays(today, -(n - 1)), last = addDays(today, 3);
+    const first = addDays(today, -(n - 1)), last = addDays(today, 7);
     const dates = fileDates().filter((d) => d >= first && d <= last);
     const key = dates.join(',') + '|' + /\bgzip\b/.test(String((headers && headers['accept-encoding']) || ''));
     if (respCache && respCache.key === key && now() - respCache.at < 60000) return respCache.out;

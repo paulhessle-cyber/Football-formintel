@@ -24,7 +24,7 @@ Markets: 1X2, Over/Under 2.5, Asian handicap (fair price at the market line).
 
 ## Betfair prices (odds proxy on the droplet)
 
-`server/football.js` is an add-on for the FormIntel odds proxy (`odds.formintel.co.uk`). It shares the proxy's Betfair login (a delayed key is fine) and records Match Odds and Over/Under 2.5 prices for every League One, League Two and National League match: every 30 min from 3 days out, every 10 min in the last 6 hours, every 2 min in the last hour. `GET /football?status=1` shows what it's doing.
+`server/football.js` is an add-on for the FormIntel odds proxy (`odds.formintel.co.uk`). It shares the proxy's Betfair login (a delayed key is fine) and records Match Odds and Over/Under 2.5 prices for every League One, League Two and National League match: every 2 hours from 7 days out, every 30 min from 3 days, every 10 min in the last 6 hours, every 2 min in the last hour. `GET /football?status=1` shows what it's doing.
 
 Install once, on the droplet, from the proxy's folder:
 
