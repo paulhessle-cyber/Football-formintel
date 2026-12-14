@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T09:59+00:00",
+ "generated": "test",
  "tagged": 27,
  "settled": 26,
  "matches": [
@@ -20,8 +20,8 @@
    "tags": "Walsall (Declan Skura): doubt - regular defender - injury missed Newport midweek touch and go - Football Lowdown 03/12",
    "status": "settled",
    "result": "0-2",
-   "shift": -0.0067,
-   "move": -0.0588
+   "shift": -0.006,
+   "move": -0.0579
   },
   {
    "date": "2026-12-01",
@@ -30,8 +30,8 @@
    "tags": "Burton (Jason Sraha): injury - defender doubt - forced off at weekend - LiveScore 30/11",
    "status": "settled",
    "result": "1-1",
-   "shift": -0.0088,
-   "move": -0.0291
+   "shift": -0.009,
+   "move": -0.0231
   },
   {
    "date": "2026-12-01",
@@ -40,8 +40,8 @@
    "tags": "Barnsley (Arley Key): suspended - regular defender - red card at Wimbledon 28/11 - LiveScore 30/11",
    "status": "settled",
    "result": "2-2",
-   "shift": -0.0201,
-   "move": 0.0114
+   "shift": -0.02,
+   "move": 0.0121
   },
   {
    "date": "2026-12-01",
@@ -50,8 +50,8 @@
    "tags": "Cambridge (Kelland Watts): doubt - first-choice CB - hamstring - Sports Mole 29/11 | Leicester (Will Smallbone): injury - key midfielder out - still out - Sports Mole 29/11",
    "status": "settled",
    "result": "3-0",
-   "shift": 0.0089,
-   "move": -0.1163
+   "shift": 0.009,
+   "move": -0.1183
   },
   {
    "date": "2026-12-01",
@@ -60,8 +60,8 @@
    "tags": "Oxford (Cameron Brannagan): suspended - captain key midfielder - fifth booking on Saturday - Sports Mole 29/11",
    "status": "settled",
    "result": "2-1",
-   "shift": -0.0281,
-   "move": -0.0432
+   "shift": -0.029,
+   "move": -0.0242
   },
   {
    "date": "2026-12-01",
@@ -70,8 +70,8 @@
    "tags": "Stevenage (Carl Piergianni): suspended - first-choice CB - five yellow cards - LiveScore 30/11",
    "status": "settled",
    "result": "1-0",
-   "shift": 0.0185,
-   "move": 0.0498
+   "shift": 0.019,
+   "move": 0.0539
   },
   {
    "date": "2026-12-01",
@@ -80,8 +80,8 @@
    "tags": "Blackpool (Olly Casey): suspended - first-choice CB - suspension - Sports Mole 29/11 | Luton (Liam Walsh): injury - regular midfielder doubt - injured v Oxford 28/11 Donley to replace - Sports Mole 29/11",
    "status": "settled",
    "result": "0-2",
-   "shift": -0.0084,
-   "move": 0.03
+   "shift": -0.008,
+   "move": 0.0416
   },
   {
    "date": "2026-11-28",
@@ -90,8 +90,8 @@
    "tags": "Burton (Joe Lewis): injury - first-choice defender out - forced off v Luton expected to miss - Sports Mole 26/11",
    "status": "settled",
    "result": "0-3",
-   "shift": 0.0185,
-   "move": -0.0106
+   "shift": 0.019,
+   "move": -0.0201
   },
   {
    "date": "2026-11-28",
@@ -100,8 +100,8 @@
    "tags": "Bradford (Ibou Touray): suspended - regular defender - yellow card accumulation - Sports Mole 26/11",
    "status": "settled",
    "result": "2-2",
-   "shift": 0.0119,
-   "move": -0.0471
+   "shift": 0.012,
+   "move": -0.0693
   },
   {
    "date": "2026-11-28",
@@ -110,8 +110,8 @@
    "tags": "Luton (Jordan Clark): injury - regular attacking midfielder out - forced off v Burton expected to miss - Sports Mole 26/11",
    "status": "settled",
    "result": "2-2",
-   "shift": -0.0185,
-   "move": -0.0183
+   "shift": -0.018,
+   "move": -0.0204
   },
   {
    "date": "2026-11-28",
@@ -120,8 +120,8 @@
    "tags": "Leicester (Will Smallbone): injury - key midfielder out - still out after Huddersfield injury 21/11 - Sports Mole 26/11",
    "status": "settled",
    "result": "1-0",
-   "shift": -0.0185,
-   "move": 0.0047
+   "shift": -0.019,
+   "move": -0.0078
   },
   {
    "date": "2026-11-28",
@@ -130,8 +130,8 @@
    "tags": "Swindon: manager sacked - caretakers in charge - Holloway sacked 23/11 Gunning and Mildenhall interim - LiveScore 26/11",
    "status": "settled",
    "result": "0-2",
-   "shift": -0.0092,
-   "move": -0.0992
+   "shift": -0.009,
+   "move": -0.1013
   },
   {
    "date": "2026-11-28",
@@ -140,8 +140,8 @@
    "tags": "Cambridge (Kelland Watts): doubt - first-choice CB - forced off v Stockport - Sports Mole 26/11",
    "status": "settled",
    "result": "1-2",
-   "shift": 0.0094,
-   "move": 0.0744
+   "shift": 0.009,
+   "move": 0.0503
   },
   {
    "date": "2026-11-24",
@@ -150,8 +150,8 @@
    "tags": "Blackpool (Dale Taylor): injury - forward doubt - forced off v Wigan 21/11 - Sports Mole 22/11 | Leicester (Will Smallbone): injury - key midfielder out - injured v Huddersfield 21/11 Page replaces - Sports Mole 22/11",
    "status": "settled",
    "result": "1-1",
-   "shift": 0.0067,
-   "move": -0.0384
+   "shift": 0.007,
+   "move": -0.0354
   },
   {
    "date": "2026-11-24",
@@ -160,8 +160,8 @@
    "tags": "Wycombe (Dan Casey): suspended - first-choice CB - sent off at Oxford 21/11 - Sports Mole 22/11 | Wycombe (Luke Leahy): suspended - regular defender - sent off at Oxford 21/11 - Sports Mole 22/11",
    "status": "settled",
    "result": "1-1",
-   "shift": 0.0321,
-   "move": -0.1076
+   "shift": 0.032,
+   "move": -0.1152
   },
   {
    "date": "2026-11-24",
@@ -170,8 +170,8 @@
    "tags": "Port Vale (Onel Hernandez): suspended - key creative winger - red card at Barnet 21/11 - OneValeFan 23/11",
    "status": "settled",
    "result": "1-1",
-   "shift": -0.0176,
-   "move": -0.0372
+   "shift": -0.018,
+   "move": -0.0263
   },
   {
    "date": "2026-11-21",
@@ -180,8 +180,8 @@
    "tags": "Wycombe (Danny Ings): injury - main striker out - hamstring in FA Cup v Accrington - Sports Mole 19/11",
    "status": "settled",
    "result": "4-3",
-   "shift": 0.0345,
-   "move": 0.0652
+   "shift": 0.035,
+   "move": 0.0664
   },
   {
    "date": "2026-11-21",
@@ -190,8 +190,8 @@
    "tags": "AFC Wimbledon (Jayden Stockley): suspended - key forward - red card v Blackpool one-match ban - Sports Mole 19/11",
    "status": "settled",
    "result": "4-1",
-   "shift": 0.0229,
-   "move": 0.0314
+   "shift": 0.023,
+   "move": 0.0516
   },
   {
    "date": "2026-11-21",
@@ -200,8 +200,8 @@
    "tags": "Peterboro (Tom O'Connor): injury - first-choice defender out - hamstring at Luton out up to 6 weeks - Sports Mole 19/11",
    "status": "settled",
    "result": "0-2",
-   "shift": 0.0212,
-   "move": -0.0669
+   "shift": 0.021,
+   "move": -0.054
   },
   {
    "date": "2026-11-21",
@@ -210,8 +210,8 @@
    "tags": "Blackpool: manager sacked - interim in charge - Evatt sacked 19/11 Thompson interim - Sports Mole 19/11 | Blackpool (Bailey Peacock-Farrell): doubt - first-choice GK - sickness bug missed last game - Sports Mole 19/11",
    "status": "settled",
    "result": "1-2",
-   "shift": -0.0219,
-   "move": -0.0517
+   "shift": -0.022,
+   "move": -0.0663
   },
   {
    "date": "2026-11-21",
@@ -220,8 +220,8 @@
    "tags": "Reading (Jack Marriott): return - top scorer back - back from injury expected to start - Sports Mole 19/11",
    "status": "settled",
    "result": "0-1",
-   "shift": 0.021,
-   "move": 0.0041
+   "shift": 0.02,
+   "move": -0.0171
   },
   {
    "date": "2026-11-20",
@@ -230,8 +230,8 @@
    "tags": "Barnsley (Cameron McGeehan): suspended - captain and top scorer - five yellow cards ban - Sports Mole 19/11",
    "status": "settled",
    "result": "1-2",
-   "shift": -0.0525,
-   "move": -0.0299
+   "shift": -0.052,
+   "move": -0.0311
   },
   {
    "date": "2026-10-17",
@@ -241,7 +241,7 @@
    "status": "settled",
    "result": "0-2",
    "shift": -0.021,
-   "move": 0.0983
+   "move": 0.0986
   },
   {
    "date": "2026-10-17",
@@ -251,7 +251,7 @@
    "status": "settled",
    "result": "1-0",
    "shift": 0.07,
-   "move": -0.1195
+   "move": -0.1053
   },
   {
    "date": "2026-10-17",
@@ -261,7 +261,7 @@
    "status": "settled",
    "result": "2-1",
    "shift": 0.008,
-   "move": 0.034
+   "move": -0.0079
   },
   {
    "date": "2026-10-17",
@@ -271,7 +271,7 @@
    "status": "settled",
    "result": "2-1",
    "shift": -0.019,
-   "move": -0.0852
+   "move": -0.0753
   }
  ],
  "last_run": {
@@ -282,7 +282,7 @@
   "note": "23 Sat EFL fixtures + Colchester v Port Vale Tue - SM preview Mansfield v Wycombe only - LWOS Oxford + Squawka - NL no fixtures found (FA Trophy wknd)"
  },
  "runs": 14,
- "moved_our_way_pct": 0.577,
- "capture": -0.3,
+ "moved_our_way_pct": 0.538,
+ "capture": -0.32,
  "avg_shift_pts": 2.1
 }

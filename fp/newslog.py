@@ -15,8 +15,10 @@ information the market hasn't priced, `move` follows `shift`:
                      (1.0 = all of it, 0 = none: already priced in or wrong,
                      below 0 = it moved the other way)
 
-A snapshot is taken the first time a match appears with tags and is not
-changed afterwards.
+shift = how far the tags moved our view (our price vs the market price shown
+when tagged). move = bookmakers' average pre-match price -> closing price
+(Betfair's close where recorded). Early Betfair prices are not used as the
+start: in these quiet markets they are too thin to be a fair baseline.
 """
 import json
 
@@ -75,35 +77,38 @@ def settle(results: pd.DataFrame, bf_index=None) -> pd.DataFrame:
         ["date_s", "div", "home", "away"])
     today = pd.Timestamp.now().normalize()
 
-    for i, b in log[log["status"] == "open"].iterrows():
+    from . import betfair
+    sup = lambda p: float(p[0]) - float(p[2])           # home% minus away%
+    # Every row is (re)measured each run, so changes to the method apply to old tags too.
+    for i, b in log[log["status"] != "void"].iterrows():
         key = (b["date"], b["div"], b["home"], b["away"])
         if key not in done.index:
-            if pd.Timestamp(b["date"]) < today - pd.Timedelta(days=10):
+            if b["status"] == "open" and pd.Timestamp(b["date"]) < today - pd.Timedelta(days=10):
                 log.loc[i, "status"] = "void"
             continue
         m = done.loc[key]
-        from . import betfair
-        bf = bf_index.find(b["div"], b["date"], b["home"], b["away"]) if bf_index is not None else None
-        bf_close = betfair.close_probs(bf, "mo")
-        bf_start = (pd.notna(b.get("bf_h")) and pd.notna(b.get("bf_a"))) if "bf_h" in b else False
-        if bf_close and bf_start:
-            close = np.array(bf_close, float)           # Betfair at tagging -> Betfair close
-            mkt_h, mkt_a = float(b["bf_h"]), float(b["bf_a"])
-            log.loc[i, "measured_on"] = "betfair"
-        else:
-            close = blend.devig_rows([[m.get("bfec_h"), m.get("bfec_d"), m.get("bfec_a")]])[0]
-            if not np.all(np.isfinite(close)):
-                close = blend.devig_rows([[m.get("avgc_h"), m.get("avgc_d"), m.get("avgc_a")]])[0]
-            mkt_h, mkt_a = float(b["mkt_h"]), float(b["mkt_a"])
-            log.loc[i, "measured_on"] = "snapshot"
         log.loc[i, "result"] = f"{int(m['hg'])}-{int(m['ag'])}"
         log.loc[i, "status"] = "settled"
-        if np.all(np.isfinite(close)):
+        # Start: the bookmakers' average pre-match price (football-data collects it on
+        # Friday afternoon / Tuesday, close to when tags are added). Early Betfair prices
+        # in these quiet markets are too thin to measure from.
+        start = blend.devig_rows([[m.get("avg_h"), m.get("avg_d"), m.get("avg_a")]])[0]
+        # End: the closing price - Betfair's as recorded by the proxy, else football-data's.
+        bf = bf_index.find(b["div"], b["date"], b["home"], b["away"]) if bf_index is not None else None
+        close, src = betfair.close_probs(bf, "mo"), "betfair close"
+        if not close:
+            close, src = blend.devig_rows([[m.get("bfec_h"), m.get("bfec_d"), m.get("bfec_a")]])[0], "betfair close (file)"
+            if not np.all(np.isfinite(close)):
+                close, src = blend.devig_rows([[m.get("avgc_h"), m.get("avgc_d"), m.get("avgc_a")]])[0], "bookmaker close"
+        close = np.array(close, float)
+        if np.all(np.isfinite(start)) and np.all(np.isfinite(close)):
             log.loc[i, ["close_h", "close_d", "close_a"]] = np.round(close, 4)
-            sup = lambda h, a: float(h) - float(a)          # home% minus away%
-            base = sup(mkt_h, mkt_a)
-            log.loc[i, "shift"] = round(sup(b["our_h"], b["our_a"]) - base, 4)
-            log.loc[i, "move"] = round(sup(close[0], close[2]) - base, 4)
+            log.loc[i, "shift"] = round(sup([b["our_h"], 0, b["our_a"]]) - sup([b["mkt_h"], 0, b["mkt_a"]]), 4)
+            log.loc[i, "move"] = round(sup(close) - sup(start), 4)
+            log.loc[i, "measured_on"] = "bookmaker avg -> " + src
+        else:
+            log.loc[i, ["shift", "move"]] = np.nan
+            log.loc[i, "measured_on"] = "no prices"
     log.to_csv(NEWS_LOG, index=False)
     return log
 
