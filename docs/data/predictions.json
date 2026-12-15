@@ -1,6 +1,6 @@
 {
  "version": "0.9",
- "generated": "2026-12-15T16:00+00:00",
+ "generated": "2026-12-15T22:06+00:00",
  "model_fitted_to": "2026-12-15",
  "min_edge": 0.05,
  "error": null,
@@ -10,9 +10,9 @@
  },
  "betfair": {
   "error": null,
-  "fetched": 114,
+  "fetched": 116,
   "no_betfair_match": [],
-  "fixtures_from_betfair": 0
+  "fixtures_from_betfair": 2
  },
  "home_advantage": {
   "E0": 1.202,
@@ -132,9 +132,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.3135,
-     0.245,
-     0.4415
+     0.2674,
+     0.2417,
+     0.4909
     ],
     "first": [
      0.3277,
@@ -142,10 +142,10 @@
      0.4406
     ],
     "first_at": 1797250751618,
-    "at": 1797350219159,
-    "move": -0.0151,
-    "mt": 18670,
-    "over": 0.6487
+    "at": 1797364021140,
+    "move": -0.1106,
+    "mt": 49794,
+    "over": 0.6199
    },
    "market_source": "bookmakers"
   },
@@ -255,9 +255,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.3043,
-     0.2559,
-     0.4398
+     0.3155,
+     0.2708,
+     0.4137
     ],
     "first": [
      0.3313,
@@ -265,10 +265,10 @@
      0.4095
     ],
     "first_at": 1797105902851,
-    "at": 1797350219159,
-    "move": -0.0573,
-    "mt": 13835,
-    "over": 0.5711
+    "at": 1797364021140,
+    "move": -0.02,
+    "mt": 35829,
+    "over": 0.532
    },
    "market_source": "bookmakers"
   },
@@ -381,9 +381,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.3956,
-     0.2762,
-     0.3283
+     0.3407,
+     0.2842,
+     0.3751
     ],
     "first": [
      0.4245,
@@ -391,10 +391,10 @@
      0.3179
     ],
     "first_at": 1797105902851,
-    "at": 1797350219159,
-    "move": -0.0393,
-    "mt": 5630,
-    "over": 0.4875
+    "at": 1797364021140,
+    "move": -0.141,
+    "mt": 15768,
+    "over": 0.4913
    },
    "market_source": "bookmakers"
   },
@@ -504,9 +504,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.274,
-     0.2797,
-     0.4464
+     0.2631,
+     0.2799,
+     0.4569
     ],
     "first": [
      0.3004,
@@ -514,10 +514,10 @@
      0.4144
     ],
     "first_at": 1797250751618,
-    "at": 1797350219159,
-    "move": -0.0584,
-    "mt": 4327,
-    "over": 0.4641
+    "at": 1797363871125,
+    "move": -0.0798,
+    "mt": 17431,
+    "over": 0.4619
    },
    "market_source": "bookmakers"
   },
@@ -627,9 +627,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.3112,
-     0.2562,
-     0.4326
+     0.2945,
+     0.2445,
+     0.461
     ],
     "first": [
      0.3171,
@@ -637,12 +637,238 @@
      0.4178
     ],
     "first_at": 1797279556112,
-    "at": 1797349799132,
-    "move": -0.0207,
-    "mt": 260,
-    "over": 0.5736
+    "at": 1797371402507,
+    "move": -0.0658,
+    "mt": 277,
+    "over": 0.5754
    },
    "market_source": "bookmakers"
+  },
+  {
+   "div": "E2",
+   "league": "League One",
+   "date": "2026-12-18",
+   "time": "19:45",
+   "home": "Cambridge",
+   "away": "Stevenage",
+   "xg": {
+    "home": 1.28,
+    "away": 0.93
+   },
+   "xg_model": {
+    "home": 1.05,
+    "away": 0.91
+   },
+   "xg_base": {
+    "home": 1.05,
+    "away": 0.91
+   },
+   "prob": {
+    "h": 0.454,
+    "d": 0.29,
+    "a": 0.256,
+    "o25": 0.413,
+    "u25": 0.587
+   },
+   "prob_base": {
+    "h": 0.379,
+    "d": 0.32,
+    "a": 0.302
+   },
+   "prob_model": {
+    "h": 0.379,
+    "d": 0.32,
+    "a": 0.302,
+    "o25": 0.312,
+    "u25": 0.688
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.011
+   },
+   "prob_market": {
+    "h": 0.454,
+    "d": 0.29,
+    "a": 0.256
+   },
+   "fair": {
+    "h": 2.2,
+    "d": 3.45,
+    "a": 3.91,
+    "o25": 2.42,
+    "u25": 1.7
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 2.31,
+    "d": 3.62,
+    "a": 4.1,
+    "o25": 2.55,
+    "u25": 1.79
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.4544,
+     0.2898,
+     0.2558
+    ],
+    "first": [
+     0.4544,
+     0.2898,
+     0.2558
+    ],
+    "first_at": 1797364171209,
+    "at": 1797371372922,
+    "move": 0.0,
+    "mt": 36,
+    "over": 0.4137
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "EC",
+   "league": "National League",
+   "date": "2026-12-18",
+   "time": "19:45",
+   "home": "Fylde",
+   "away": "Southend",
+   "xg": {
+    "home": 1.61,
+    "away": 1.97
+   },
+   "xg_model": {
+    "home": 1.43,
+    "away": 1.97
+   },
+   "xg_base": {
+    "home": 1.43,
+    "away": 1.97
+   },
+   "prob": {
+    "h": 0.333,
+    "d": 0.217,
+    "a": 0.45,
+    "o25": 0.725,
+    "u25": 0.275
+   },
+   "prob_base": {
+    "h": 0.277,
+    "d": 0.224,
+    "a": 0.499
+   },
+   "prob_model": {
+    "h": 0.277,
+    "d": 0.224,
+    "a": 0.499,
+    "o25": 0.66,
+    "u25": 0.34
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.011
+   },
+   "prob_market": {
+    "h": 0.333,
+    "d": 0.217,
+    "a": 0.45
+   },
+   "fair": {
+    "h": 3.0,
+    "d": 4.61,
+    "a": 2.22,
+    "o25": 1.38,
+    "u25": 3.64
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 3.15,
+    "d": 4.85,
+    "a": 2.33,
+    "o25": 1.45,
+    "u25": 3.82
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.3334,
+     0.2167,
+     0.4499
+    ],
+    "first": [
+     0.3364,
+     0.2162,
+     0.4474
+    ],
+    "first_at": 1797364171209,
+    "at": 1797371372922,
+    "move": -0.0055,
+    "mt": 665,
+    "over": 0.7257
+   },
+   "market_source": "betfair"
   }
  ],
  "ratings": [
