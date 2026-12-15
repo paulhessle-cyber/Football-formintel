@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-14T17:58+00:00",
+ "generated": "2026-12-15T01:37+00:00",
  "tagged": 27,
- "settled": 26,
+ "settled": 27,
  "matches": [
   {
    "date": "2026-12-12",
    "home": "Mansfield",
    "away": "Wycombe",
    "tags": "Mansfield (Elliott Hewitt): injury - regular defender out - hamstring forced off v Colchester out 3-4 weeks - Chad 10/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "0-1",
+   "shift": -0.018,
+   "move": 0.0566
   },
   {
    "date": "2026-12-05",
@@ -282,7 +282,7 @@
   "note": "23 Sat EFL fixtures + Colchester v Port Vale Tue - SM preview Mansfield v Wycombe only - LWOS Oxford + Squawka - NL no fixtures found (FA Trophy wknd)"
  },
  "runs": 14,
- "moved_our_way_pct": 0.538,
- "capture": -0.32,
- "avg_shift_pts": 2.1
+ "moved_our_way_pct": 0.519,
+ "capture": -0.37,
+ "avg_shift_pts": 2.0
 }
