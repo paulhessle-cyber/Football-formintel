@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-15T07:55+00:00",
- "tagged": 27,
+ "generated": "2026-12-15T08:57+00:00",
+ "tagged": 29,
  "settled": 27,
  "matches": [
+  {
+   "date": "2026-12-15",
+   "home": "Peterboro",
+   "away": "Notts County",
+   "tags": "Peterboro (Sam Hughes): injury - first-choice CB out - calf v Barnsley 12/12 Okagbue to replace - Sports Mole 14/12 | Notts County (Callum Roberts): injury - star winger out - forced off v Plymouth 12/12 expected to miss - Sports Mole 14/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2026-12-15",
+   "home": "Barnsley",
+   "away": "Milton Keynes Dons",
+   "tags": "Barnsley (Arley Kay): suspended - regular defender - fifth yellow v Peterborough 12/12 - Sports Mole/the72 14/12 | Barnsley (Jack Shepherd): injury - regular defender out - missed Peterborough after scans unavailable - the72 14/12 | Barnsley (Ziyad Larkeche): injury - regular defender out - knee inflammation back at QPR for treatment - the72 14/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
   {
    "date": "2026-12-12",
    "home": "Mansfield",
@@ -275,13 +295,13 @@
   }
  ],
  "last_run": {
-  "run_utc": "2026-12-12T09:02",
-  "matches_checked": 24,
+  "run_utc": "2026-12-15T08:57",
+  "matches_checked": 34,
   "previews_found": 4,
-  "tags_added": 1,
-  "note": "23 Sat EFL fixtures + Colchester v Port Vale Tue - SM preview Mansfield v Wycombe only - LWOS Oxford + Squawka - NL no fixtures found (FA Trophy wknd)"
+  "tags_added": 5,
+  "note": "4 Tue EFL + Crewe v Salford + 29 Sat fixtures from footballwebpages - Sat previews not out yet - Tue games via SM/LWOS/the72/OneValeFan"
  },
- "runs": 14,
+ "runs": 15,
  "moved_our_way_pct": 0.519,
  "capture": -0.37,
  "avg_shift_pts": 2.0
