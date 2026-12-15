@@ -20,13 +20,15 @@
  "englishCompetitionsOnBetfair": [
   "English FA Cup",
   "English Football League Cup",
+  "English Isthmian Division 1",
   "English National League",
   "English National League South",
+  "English Northern Division 1",
   "English Premier League",
-  "English Premier League 2 - Div 1",
   "English Sky Bet Championship",
   "English Sky Bet League 1",
   "English Sky Bet League 2",
+  "English Southern Division 1",
   "English U21 Pro Development League",
   "English WSL"
  ],
@@ -34,11 +36,11 @@
  "days": 16,
  "marketsFollowed": 10,
  "awaitingResult": 0,
- "catalogueAt": "2026-12-15T01:19:19.935Z",
+ "catalogueAt": "2026-12-15T07:49:24.386Z",
  "delayedData": true,
- "betfairCalls": 189,
+ "betfairCalls": 227,
  "errors": 0,
  "lastError": null,
  "lastErrorAt": null,
- "now": "2026-12-15T01:37:48.785Z"
+ "now": "2026-12-15T07:55:45.422Z"
 }
