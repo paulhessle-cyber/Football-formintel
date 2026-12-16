@@ -24,6 +24,8 @@
   "English Isthmian League Cup",
   "English Ladies League Cup",
   "English National League",
+  "English National League North",
+  "English National League South",
   "English Premier League",
   "English Sky Bet Championship",
   "English Sky Bet League 1",
@@ -32,13 +34,13 @@
  ],
  "firstDay": "2026-11-20",
  "days": 18,
- "marketsFollowed": 56,
+ "marketsFollowed": 64,
  "awaitingResult": 0,
- "catalogueAt": "2026-12-16T16:49:40.270Z",
+ "catalogueAt": "2026-12-16T19:49:41.309Z",
  "delayedData": true,
- "betfairCalls": 453,
+ "betfairCalls": 478,
  "errors": 0,
  "lastError": null,
  "lastErrorAt": null,
- "now": "2026-12-16T17:12:59.316Z"
+ "now": "2026-12-16T20:01:23.992Z"
 }
