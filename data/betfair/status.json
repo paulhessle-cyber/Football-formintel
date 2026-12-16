@@ -31,14 +31,14 @@
   "English WSL"
  ],
  "firstDay": "2026-11-20",
- "days": 17,
- "marketsFollowed": 6,
+ "days": 18,
+ "marketsFollowed": 20,
  "awaitingResult": 0,
- "catalogueAt": "2026-12-16T09:19:37.502Z",
+ "catalogueAt": "2026-12-16T13:19:39.045Z",
  "delayedData": true,
- "betfairCalls": 416,
+ "betfairCalls": 433,
  "errors": 0,
  "lastError": null,
  "lastErrorAt": null,
- "now": "2026-12-16T09:49:28.827Z"
+ "now": "2026-12-16T13:43:24.773Z"
 }
