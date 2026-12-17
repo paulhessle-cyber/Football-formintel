@@ -20,9 +20,6 @@
  "englishCompetitionsOnBetfair": [
   "English FA Cup",
   "English Football League Cup",
-  "English Isthmian Division 1",
-  "English Isthmian League Cup",
-  "English Ladies League Cup",
   "English National League",
   "English National League North",
   "English National League South",
@@ -36,11 +33,11 @@
  "days": 18,
  "marketsFollowed": 64,
  "awaitingResult": 0,
- "catalogueAt": "2026-12-17T02:19:44.349Z",
+ "catalogueAt": "2026-12-17T08:19:48.037Z",
  "delayedData": true,
- "betfairCalls": 538,
+ "betfairCalls": 590,
  "errors": 0,
  "lastError": null,
  "lastErrorAt": null,
- "now": "2026-12-17T02:19:57.999Z"
+ "now": "2026-12-17T08:49:29.152Z"
 }
