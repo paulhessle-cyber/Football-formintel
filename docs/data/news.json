@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-18T08:43+00:00",
- "tagged": 29,
+ "generated": "2026-12-18T08:58+00:00",
+ "tagged": 32,
  "settled": 29,
  "matches": [
+  {
+   "date": "2026-12-19",
+   "home": "Bromley",
+   "away": "Bradford",
+   "tags": "Bradford (Matthew Pennington): suspended - regular CB - red card v Man City - Sports Mole 18/12 | Bradford (Antoni Sarcevic): suspended - regular midfielder - second red of season v AFC Wimbledon - Sports Mole 18/12 | Bromley (George Saville): suspended - regular midfielder - fifth yellow card - Sports Mole 18/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Leyton Orient",
+   "away": "Notts County",
+   "tags": "Notts County (Callum Roberts): injury - top scorer out for season - ACL confirmed out for season 7 goals - Sports Mole 17/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Cambridge",
+   "away": "Stevenage",
+   "tags": "Stevenage (Carl Piergianni): doubt - captain first-choice CB - injured v Stockport Freestone likely to replace - Sports Mole 17/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
   {
    "date": "2026-12-15",
    "home": "Peterboro",
@@ -295,13 +325,13 @@
   }
  ],
  "last_run": {
-  "run_utc": "2026-12-15T08:57",
-  "matches_checked": 34,
-  "previews_found": 4,
+  "run_utc": "2026-12-18T08:57",
+  "matches_checked": 35,
+  "previews_found": 7,
   "tags_added": 5,
-  "note": "4 Tue EFL + Crewe v Salford + 29 Sat fixtures from footballwebpages - Sat previews not out yet - Tue games via SM/LWOS/the72/OneValeFan"
+  "note": "35 fixtures from predictions.json - 7 SM previews (Fri Cambridge v Stevenage + 6 L1 Sat) - no L2 or NL previews yet"
  },
- "runs": 15,
+ "runs": 16,
  "moved_our_way_pct": 0.517,
  "capture": -0.25,
  "avg_shift_pts": 2.1
