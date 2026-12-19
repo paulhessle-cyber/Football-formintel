@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T08:30+00:00",
- "tagged": 32,
+ "generated": "2026-12-19T08:59+00:00",
+ "tagged": 35,
  "settled": 29,
  "matches": [
   {
@@ -18,6 +18,36 @@
    "home": "Leyton Orient",
    "away": "Notts County",
    "tags": "Notts County (Callum Roberts): injury - top scorer out for season - ACL confirmed out for season 7 goals - Sports Mole 17/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Plymouth",
+   "away": "Mansfield",
+   "tags": "Plymouth (Mathias Ross): injury - regular CB out - hip strain ruled out MacKenzie to replace - Sports Mole 17/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Wigan",
+   "away": "Peterboro",
+   "tags": "Wigan (Jensen Weir): suspended - regular midfielder - yellow card accumulation - Sports Mole 17/12 | Wigan (Ryan Trevitt): doubt - regular midfielder - injured v Luton likely out - Sports Mole 17/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Sheffield Weds",
+   "away": "Luton",
+   "tags": "Luton (Kasey Palmer): suspended - key creative midfielder - fifth yellow card - Sports Mole 18/12 | Luton (Teden Mengi): doubt - regular CB - forced off first half v Wigan midweek - Sports Mole 18/12",
    "status": "open",
    "result": null,
    "shift": null,
@@ -325,13 +355,13 @@
   }
  ],
  "last_run": {
-  "run_utc": "2026-12-18T08:57",
-  "matches_checked": 35,
-  "previews_found": 7,
+  "run_utc": "2026-12-19T08:59",
+  "matches_checked": 33,
+  "previews_found": 6,
   "tags_added": 5,
-  "note": "35 fixtures from predictions.json - 7 SM previews (Fri Cambridge v Stevenage + 6 L1 Sat) - no L2 or NL previews yet"
+  "note": "33 Sat-Sun fixtures from predictions.json - 6 SM L1 previews read - no L2 or NL previews found"
  },
- "runs": 16,
+ "runs": 17,
  "moved_our_way_pct": 0.517,
  "capture": -0.25,
  "avg_shift_pts": 2.1
