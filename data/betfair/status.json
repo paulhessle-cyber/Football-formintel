@@ -24,7 +24,6 @@
   "English National League North",
   "English National League South",
   "English Premier League",
-  "English Premier League 2 - Div 1",
   "English Sky Bet Championship",
   "English Sky Bet League 1",
   "English Sky Bet League 2",
@@ -34,11 +33,11 @@
  "days": 19,
  "marketsFollowed": 66,
  "awaitingResult": 0,
- "catalogueAt": "2026-12-19T00:50:11.789Z",
+ "catalogueAt": "2026-12-19T08:20:16.463Z",
  "delayedData": true,
- "betfairCalls": 1122,
+ "betfairCalls": 1192,
  "errors": 0,
  "lastError": null,
  "lastErrorAt": null,
- "now": "2026-12-19T01:14:28.611Z"
+ "now": "2026-12-19T08:30:53.169Z"
 }
