@@ -27,17 +27,19 @@
   "English Sky Bet Championship",
   "English Sky Bet League 1",
   "English Sky Bet League 2",
+  "English U21 Premier League Cup",
+  "English U21 Pro Development League",
   "English Women's Matches"
  ],
  "firstDay": "2026-11-20",
  "days": 20,
  "marketsFollowed": 2,
  "awaitingResult": 0,
- "catalogueAt": "2026-12-21T14:50:42.765Z",
+ "catalogueAt": "2026-12-21T19:50:44.937Z",
  "delayedData": true,
- "betfairCalls": 2018,
+ "betfairCalls": 2039,
  "errors": 0,
  "lastError": null,
  "lastErrorAt": null,
- "now": "2026-12-21T15:15:27.563Z"
+ "now": "2026-12-21T19:56:28.330Z"
 }
