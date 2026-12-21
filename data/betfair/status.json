@@ -21,21 +21,22 @@
   "English FA Cup",
   "English Football League Cup",
   "English National League",
+  "English National League South",
   "English Premier League",
   "English Sky Bet Championship",
   "English Sky Bet League 1",
   "English Sky Bet League 2",
-  "English WSL"
+  "English Women's Matches"
  ],
  "firstDay": "2026-11-20",
  "days": 19,
- "marketsFollowed": 2,
- "awaitingResult": 2,
- "catalogueAt": "2026-12-20T15:20:34.033Z",
+ "marketsFollowed": 0,
+ "awaitingResult": 0,
+ "catalogueAt": "2026-12-21T00:50:37.333Z",
  "delayedData": true,
- "betfairCalls": 1935,
+ "betfairCalls": 1977,
  "errors": 0,
  "lastError": null,
  "lastErrorAt": null,
- "now": "2026-12-20T15:48:42.065Z"
+ "now": "2026-12-21T01:13:23.171Z"
 }
