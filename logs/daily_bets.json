@@ -1,0 +1,35 @@
+[
+ {
+  "date": "2026-12-22",
+  "kind": "same",
+  "book": null,
+  "odds": 5.0,
+  "chance": 0.1552,
+  "expect": 5.7,
+  "legs": [
+   {
+    "div": "E2",
+    "league": "League One",
+    "date": "2026-12-22",
+    "time": "19:45",
+    "home": "Mansfield",
+    "away": "Leyton Orient",
+    "sel": "a",
+    "label": "Leyton Orient to win"
+   },
+   {
+    "div": "E2",
+    "league": "League One",
+    "date": "2026-12-22",
+    "time": "19:45",
+    "home": "Mansfield",
+    "away": "Leyton Orient",
+    "sel": "btts",
+    "label": "Both teams to score"
+   }
+  ],
+  "picked_at": "2026-12-22T16:35+00:00",
+  "version": "1.0",
+  "status": "open"
+ }
+]
