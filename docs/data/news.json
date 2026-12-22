@@ -1,67 +1,67 @@
 {
- "generated": "2026-12-21T19:56+00:00",
+ "generated": "2026-12-22T03:18+00:00",
  "tagged": 35,
- "settled": 29,
+ "settled": 35,
  "matches": [
   {
    "date": "2026-12-19",
    "home": "Bromley",
    "away": "Bradford",
    "tags": "Bradford (Matthew Pennington): suspended - regular CB - red card v Man City - Sports Mole 18/12 | Bradford (Antoni Sarcevic): suspended - regular midfielder - second red of season v AFC Wimbledon - Sports Mole 18/12 | Bromley (George Saville): suspended - regular midfielder - fifth yellow card - Sports Mole 18/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "0-1",
+   "shift": 0.021,
+   "move": 0.0538
   },
   {
    "date": "2026-12-19",
    "home": "Leyton Orient",
    "away": "Notts County",
    "tags": "Notts County (Callum Roberts): injury - top scorer out for season - ACL confirmed out for season 7 goals - Sports Mole 17/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "0-1",
+   "shift": 0.036,
+   "move": -0.0048
   },
   {
    "date": "2026-12-19",
    "home": "Plymouth",
    "away": "Mansfield",
    "tags": "Plymouth (Mathias Ross): injury - regular CB out - hip strain ruled out MacKenzie to replace - Sports Mole 17/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "2-2",
+   "shift": -0.018,
+   "move": -0.0459
   },
   {
    "date": "2026-12-19",
    "home": "Wigan",
    "away": "Peterboro",
    "tags": "Wigan (Jensen Weir): suspended - regular midfielder - yellow card accumulation - Sports Mole 17/12 | Wigan (Ryan Trevitt): doubt - regular midfielder - injured v Luton likely out - Sports Mole 17/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "1-1",
+   "shift": -0.026,
+   "move": 0.0092
   },
   {
    "date": "2026-12-19",
    "home": "Sheffield Weds",
    "away": "Luton",
    "tags": "Luton (Kasey Palmer): suspended - key creative midfielder - fifth yellow card - Sports Mole 18/12 | Luton (Teden Mengi): doubt - regular CB - forced off first half v Wigan midweek - Sports Mole 18/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "1-1",
+   "shift": 0.029,
+   "move": -0.0327
   },
   {
    "date": "2026-12-18",
    "home": "Cambridge",
    "away": "Stevenage",
    "tags": "Stevenage (Carl Piergianni): doubt - captain first-choice CB - injured v Stockport Freestone likely to replace - Sports Mole 17/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "1-0",
+   "shift": 0.011,
+   "move": -0.0146
   },
   {
    "date": "2026-12-15",
@@ -362,7 +362,7 @@
   "note": "33 Sat-Sun fixtures from predictions.json - 6 SM L1 previews read - no L2 or NL previews found"
  },
  "runs": 17,
- "moved_our_way_pct": 0.517,
- "capture": -0.25,
+ "moved_our_way_pct": 0.486,
+ "capture": -0.19,
  "avg_shift_pts": 2.1
 }
