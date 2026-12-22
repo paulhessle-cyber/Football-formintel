@@ -1,6 +1,6 @@
 {
  "version": "0.9",
- "generated": "2026-12-22T08:57+00:00",
+ "generated": "2026-12-22T09:30+00:00",
  "model_fitted_to": "2026-12-22",
  "min_edge": 0.05,
  "error": null,
@@ -12,7 +12,7 @@
   "error": null,
   "fetched": 88,
   "no_betfair_match": [],
-  "fixtures_from_betfair": 1
+  "fixtures_from_betfair": 0
  },
  "home_advantage": {
   "E0": 1.195,
@@ -30,7 +30,7 @@
    "home": "Mansfield",
    "away": "Leyton Orient",
    "xg": {
-    "home": 1.63,
+    "home": 1.65,
     "away": 1.22
    },
    "xg_model": {
@@ -42,11 +42,11 @@
     "away": 1.1
    },
    "prob": {
-    "h": 0.462,
-    "d": 0.262,
-    "a": 0.277,
-    "o25": 0.577,
-    "u25": 0.423
+    "h": 0.468,
+    "d": 0.257,
+    "a": 0.276,
+    "o25": 0.586,
+    "u25": 0.414
    },
    "prob_base": {
     "h": 0.461,
@@ -66,61 +66,71 @@
     "w_ou25": 0.014
    },
    "prob_market": {
-    "h": 0.462,
-    "d": 0.262,
-    "a": 0.277
+    "h": 0.468,
+    "d": 0.257,
+    "a": 0.276
    },
    "fair": {
-    "h": 2.17,
-    "d": 3.82,
-    "a": 3.62,
-    "o25": 1.73,
-    "u25": 2.36
+    "h": 2.14,
+    "d": 3.9,
+    "a": 3.63,
+    "o25": 1.71,
+    "u25": 2.42
    },
    "odds": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
+    "h": 2.05,
+    "d": 3.8,
+    "a": 3.4,
+    "o25": 1.65,
+    "u25": 2.2
    },
    "book": {
-    "h": "",
-    "d": "",
-    "a": "",
-    "o25": "",
-    "u25": ""
+    "h": "bwin",
+    "d": "Sky Bet",
+    "a": "Bet365",
+    "o25": "Bet365",
+    "u25": "Bet365"
    },
    "odds_max": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
+    "h": 2.1,
+    "d": 3.8,
+    "a": 3.5,
+    "o25": 1.65,
+    "u25": 2.3
    },
    "min_odds": {
-    "h": 2.27,
-    "d": 4.01,
-    "a": 3.8,
-    "o25": 1.82,
-    "u25": 2.48
+    "h": 2.25,
+    "d": 4.09,
+    "a": 3.81,
+    "o25": 1.79,
+    "u25": 2.54
    },
    "edge": {
-    "h": null,
-    "d": null,
-    "a": null,
-    "o25": null,
-    "u25": null
+    "h": -0.041,
+    "d": -0.025,
+    "a": -0.062,
+    "o25": -0.033,
+    "u25": -0.089
    },
-   "ah_market": null,
+   "ah_market": {
+    "line": -0.5,
+    "home_odds": 2.05,
+    "away_odds": 1.8,
+    "home_book": "Bet365",
+    "away_book": "Bet365",
+    "home_fair": 2.17,
+    "away_fair": 1.86,
+    "home_edge": -0.055,
+    "away_edge": -0.03
+   },
    "news": [],
    "value": [],
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.4616,
-     0.2619,
-     0.2765
+     0.4623,
+     0.2625,
+     0.2752
     ],
     "first": [
      0.468,
@@ -128,12 +138,12 @@
      0.2784
     ],
     "first_at": 1797844840688,
-    "at": 1797929481203,
-    "move": -0.0045,
-    "mt": 2544,
-    "over": 0.578
+    "at": 1797931281544,
+    "move": -0.0025,
+    "mt": 2688,
+    "over": 0.5763
    },
-   "market_source": "betfair"
+   "market_source": "bookmakers"
   }
  ],
  "ratings": [
