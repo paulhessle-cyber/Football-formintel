@@ -8,12 +8,13 @@ Usage:  python predict.py [--no-download]
 """
 import argparse
 import json
+import traceback
 from datetime import datetime, timezone
 
 import numpy as np
 import pandas as pd
 
-from fp import betfair, blend, config, data, markets, model, news, newslog, paper
+from fp import betfair, blend, config, daily, data, markets, model, news, newslog, paper
 
 
 def num(x, nd=3):
@@ -135,6 +136,12 @@ def predict_fixture(tm: model.TeamModel, r: pd.Series, events: pd.DataFrame,
         "unknown_team": [t for t in (r["home"], r["away"]) if t not in tm.attack],
         "betfair": bf_view,
         "market_source": market_src if has_mkt else None,
+        # for the bet of the day (removed before the JSON is written): fair
+        # chances before news, each bookmaker's own prices, scoreline matrix
+        "_daily": {"p": {**dict(zip("hda", map(float, b1))),
+                         **(dict(zip(("o25", "u25"), map(float, b2))) if np.all(np.isfinite(k2)) else {})},
+                   "prices": data.book_prices(r) if has_mkt and market_src == "bookmakers" else {},
+                   "m": blend.fit_matrix(m0, b1, b2), "market": has_mkt},
     }
 
 
@@ -205,7 +212,7 @@ def main():
     try:
         if a.no_download and (config.RAW_DIR / "fixtures.csv").exists():
             raw = pd.read_csv(config.RAW_DIR / "fixtures.csv")
-            fixtures = data.normalise(raw[raw["Div"].isin(config.LEAGUES)])
+            fixtures = data.normalise(raw[raw["Div"].isin(config.LEAGUES)], per_book=True)
         else:
             fixtures = data.download_fixtures()
     except Exception as e:                       # site down etc.
@@ -228,6 +235,13 @@ def main():
     if not fixtures.empty:
         fixtures = fixtures.sort_values(["date", "time", "div"]).reset_index(drop=True)
         preds = [predict_fixture(tm, r, events, weights, bf_index) for _, r in fixtures.iterrows()]
+
+    try:
+        daily.run(preds, results, bf_index, run_ts)
+    except Exception:                            # never let the bet of the day stop the predictions
+        traceback.print_exc()
+    for p in preds:
+        p.pop("_daily", None)
 
     out = {"version": config.VERSION, "generated": run_ts,
            "model_fitted_to": str(tm.fitted_to.date()),

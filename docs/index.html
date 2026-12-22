@@ -30,6 +30,13 @@ main{padding:8px 16px 40px;max-width:720px;margin:0 auto}
 .day{font-size:13px;font-weight:600;color:var(--muted);margin:18px 2px 8px;text-transform:uppercase;letter-spacing:.04em}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}
 .card.val{border-color:var(--value)}
+.card.bet{border:2px solid var(--home)}
+.bet .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-weight:700;font-size:16px}
+.bet .top span:last-child{white-space:nowrap}
+.bet .top small{font-weight:400;font-size:12px;color:var(--muted)}
+.bet .leg{display:grid;grid-template-columns:1fr auto;gap:0 10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.bet .leg .m{color:var(--muted);font-size:12px;grid-column:1/-1}
+.bet .leg .r{font-variant-numeric:tabular-nums;font-weight:600}
 .meta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}
 .teams{display:flex;justify-content:space-between;align-items:baseline;margin:6px 0 8px;font-weight:600;font-size:16px;gap:8px}
 .teams .xg{font-weight:400;color:var(--muted);font-size:12px;white-space:nowrap}
@@ -81,7 +88,7 @@ p.note{color:var(--muted);font-size:12.5px}
 
 <script>
 const LEAGUES = {E2:"League One",E3:"League Two",EC:"National League"};
-let P = null, B = null, PB = null, NW = null, tab = "fixtures", league = "all", valueOnly = false;
+let P = null, B = null, PB = null, NW = null, DY = null, tab = "fixtures", league = "all", valueOnly = false;
 
 const pct = x => x == null ? "–" : Math.round(x*100) + "%";
 const odd = x => x == null ? "–" : x.toFixed(2);
@@ -94,6 +101,7 @@ async function load(){
   try { B = await (await fetch("data/backtest.json",{cache:"no-store"})).json(); } catch(e) {}
   try { PB = await (await fetch("data/paper.json",{cache:"no-store"})).json(); } catch(e) {}
   try { NW = await (await fetch("data/news.json",{cache:"no-store"})).json(); } catch(e) {}
+  try { DY = await (await fetch("data/daily.json",{cache:"no-store"})).json(); } catch(e) {}
   document.getElementById("sub").textContent = P
     ? `v${P.version} · updated ${new Date(P.generated).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"})}`
     : "No predictions yet — run the daily workflow";
@@ -168,6 +176,66 @@ function card(f){
   return html + `</div>`;
 }
 
+// "4.5/1 (5.51)" - the way accumulators are usually quoted
+const frac = x => { const n = x - 1; return (Math.abs(n - Math.round(n)) < 0.05 ? Math.round(n) : n.toFixed(1)) + "/1"; };
+const units = x => (x>0?"+":"") + x.toFixed(2).replace(/\.?0+$/,"") + "u";
+const betName = b => b.kind === "same" ? "One-match bet" : `${esc(b.book)} ${b.legs.length === 3 ? "treble" : "double"}`;
+const betBadge = b => b.status === "open" ? "" : ` <span class="badge ${b.status==="won"?"b-win":b.status==="lost"?"b-loss":"b-open"}">${b.status}</span>`;
+
+const score = l => l.score ? ` <span style="white-space:nowrap">${esc(l.score)}</span>` : "";
+const tick = l => ({won:" ✓",lost:" ✗",void:" (postponed)"}[l.state] || "");
+
+function dailyCard(day){
+  const b = DY && DY.picks && DY.picks[day];
+  if (!b) {
+    if (!DY || !DY.waiting || DY.waiting[0] !== day) return "";
+    return `<div class="card bet"><div class="top"><span>Bet of the day</span></div>
+      <p class="note" style="margin:6px 0 0">Appears once the bookmakers' prices are in: usually by Friday evening for weekend matches, and during the afternoon for midweek ones.</p></div>`;
+  }
+  const same = b.kind === "same", f = b.legs[0], inN = Math.round(1/b.chance);
+  let h = `<div class="card bet"><div class="top"><span>Bet of the day${betBadge(b)}</span>
+    <span>${same ? "4/1 or bigger" : `${frac(b.odds)} <small>(${odd(b.odds)})</small>`}</span></div>`;
+  if (same) {
+    h += `<div class="meta" style="margin-top:2px"><span>One match · ${esc(f.home)} v ${esc(f.away)}</span><span>${esc(f.time)}</span></div>`;
+    h += b.legs.map((l,i) => `<div class="leg"><span>${i ? "and " : ""}<b>${esc(l.label)}</b></span></div>`).join("");
+    const mk = b.legs[1].sel.includes("btts") ? "Result &amp; both teams to score" : "Result &amp; over/under 2.5 goals";
+    h += `<div class="extra"><span>Chance <b>${pct(b.chance)}</b>, about 1 in ${inN}</span><span>Fair price <b>${odd(1/b.chance)}</b></span><span>Should pay about <b>${frac(b.expect)}</b></span></div>
+      <p class="note" style="margin:8px 0 0">Look under “${mk}”, or put it in a bet builder. <b>Only take it at 4/1 (5.0) or bigger.</b>
+      For fun, not an edge: one-match bets like this lose about 12p per £1 on average.</p>`;
+  } else {
+    h += `<div class="meta" style="margin-top:2px"><span>${b.legs.length === 3 ? "Treble" : "Double"}, all at ${esc(b.book)}</span><span>£10 returns £${(b.odds*10).toFixed(2)}</span></div>`;
+    h += b.legs.map(l => `<div class="leg"><span><b>${esc(l.label)}</b></span><span class="r">${odd(l.price)}</span>
+      <span class="m">${esc(l.home)} v ${esc(l.away)} · ${esc(l.league)} · ${esc(l.time)}</span></div>`).join("");
+    h += `<div class="extra"><span>Chance <b>${pct(b.chance)}</b>, about 1 in ${inN}</span><span>Fair price <b>${odd(1/b.chance)}</b></span></div>
+      <p class="note" style="margin:8px 0 0"><b>Check it still pays 4/1 or more before placing it.</b>
+      For fun, not an edge: on past prices, bets picked this way lose about 3–7p per £1 on average.</p>`;
+  }
+  const a = DY.stats.all;
+  if (a.settled) h += `<div class="extra"><span>Record: <b>${a.won}</b> won from <b>${a.settled}</b></span><span>${units(a.profit)}</span></div>`;
+  return h + `</div>`;
+}
+
+function dailyRecord(){
+  if (!DY) return "";
+  const a = DY.stats.all, mu = DY.stats.multi;
+  let h = `<div class="day">Bet of the day</div><div class="card">
+    <p class="note" style="margin-top:0">One suggested bet per match day at 4/1 or bigger, fixed when it's first shown and settled automatically at 1 unit. Expect about 1 winner in 6. In testing on past seasons the longest losing run was 18 match days.</p>`;
+  if (a.settled) h += `<div class="big">
+      <div><b>${a.won} of ${a.settled}</b><span>Won</span></div>
+      <div><b>${a.expected}</b><span>Wins expected</span></div>
+      <div><b class="${a.profit>=0?"good":"bad"}">${units(a.profit)}</b><span>Profit</span></div></div>`;
+  if (mu && mu.close_ev != null) h += `<p class="note">Judged by the closing prices, the doubles and trebles were worth <b>${sgn(mu.close_ev)}</b> per bet. That settles down much faster than profit does.</p>`;
+  for (const b of (DY.history || []).slice(0,60)) {
+    const same = b.kind === "same";
+    h += `<div class="pl"><span><b>${betName(b)}</b> @ ${odd(b.odds)}${betBadge(b) || ` <span class="badge b-open">open</span>`}</span>
+      <span class="r">${b.profit != null ? `<b class="${b.profit>=0?"good":"bad"}">${b.profit>0?"+":""}${b.profit.toFixed(2)}</b>` : ""}</span>
+      <span class="m" style="grid-column:1/-1">${b.date.slice(8)}/${b.date.slice(5,7)}${same ? ` · ${esc(b.legs[0].home)} v ${esc(b.legs[0].away)}${score(b.legs[0])}<br>${b.legs.map(l=>esc(l.label)+tick(l)).join(" + ")}`
+        : b.legs.map(l => `<br>${esc(l.label)} · ${esc(l.home)} v ${esc(l.away)}${score(l)}${tick(l)}`).join("")}</span></div>`;
+  }
+  if (!(DY.history || []).length) h += `<p class="note" style="margin-bottom:0">No results yet.</p>`;
+  return h + `</div>`;
+}
+
 function fixtures(){
   if (!P || !P.fixtures.length) return `<div class="empty">${P && P.error ? esc(P.error) : "No upcoming fixtures."}</div>`;
   let fx = P.fixtures.filter(f => (league==="all"||f.div===league) && (!valueOnly || f.value.length));
@@ -177,6 +245,7 @@ function fixtures(){
     if (f.date !== day) {
       day = f.date;
       out += `<div class="day">${new Date(day+"T12:00").toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"short"})}</div>`;
+      if (league === "all" && !valueOnly) out += dailyCard(day);
     }
     out += card(f);
   }
@@ -284,7 +353,7 @@ function newsCard(){
 function paperTab(){
   const intro = `<p class="note">Every value bet the site flags is recorded at 1 unit, at the best UK bookmaker price, the first time it's flagged, then settled automatically. <b>CLV</b> (did we beat the closing price?) is the number to judge by — profit over a few dozen bets is mostly luck.</p>`;
   const o = (PB && PB.overall) || {bets:0}, t = (PB && PB.by_type) || {}, lg = (PB && PB.legacy) || {bets:0};
-  let h = intro;
+  let h = dailyRecord() + `<div class="day">Value bets</div>` + intro;
   if (o.bets) {
     h += `<div class="card"><div class="big">
       <div><b class="${(o.profit_best||0)>=0?"good":"bad"}">${o.settled ? (o.profit_best>0?"+":"")+o.profit_best+"u" : "–"}</b><span>Profit</span></div>

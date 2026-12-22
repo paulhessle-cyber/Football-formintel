@@ -1,4 +1,4 @@
-# Lower League Predictor — v0.9
+# Lower League Predictor — v1.0
 
 Match predictions for **League One, League Two and the National League**, built in layers so each one has to prove it improves accuracy before it's trusted.
 
@@ -7,8 +7,9 @@ Match predictions for **League One, League Two and the National League**, built 
 | 1. Team model (time-weighted Dixon-Coles; goals + shots on target) | ✅ v0.7 |
 | 1b. Market blending — model must earn its weight | ✅ v0.4 |
 | 2. News tags from match previews (scheduled, twice a week) | ✅ v0.6 — scored by the news scorecard |
-| 3. Lineup / availability adjustments | planned |
+| 3. Lineup / availability adjustments | tested on 5,463 matches (`research/`): the closing price already includes them, so not added |
 | 4. Betfair Exchange prices from the FormIntel odds proxy (`server/football.js`) | ✅ v0.8 |
+| 5. Bet of the day at 4/1 or bigger (`fp/daily.py`) | ✅ v1.0 — for fun, no edge |
 
 Markets: 1X2, Over/Under 2.5, Asian handicap (fair price at the market line).
 
@@ -21,6 +22,24 @@ Markets: 1X2, Over/Under 2.5, Asian handicap (fair price at the market line).
 - **Benchmark:** the **Betfair Exchange closing price** (Pinnacle stopped supplying data in 2025). The backtest refits weekly and only uses matches before each week. It reports log loss vs the closing line, plus value-bet ROI and **closing-line value (CLV)**. CLV is the number to trust; ROI over a few dozen bets is mostly luck.
 - **News scorecard:** every match with news tags is scored on whether the bookmakers' price later moved the way the tags predicted (`logs/news_log.csv`). This judges the news layer on every tagged match, not just the rare value bets.
 - **Logging:** every prediction is appended to `logs/predictions_log.csv` before kick-off, with and without news adjustments, so each layer can be scored honestly later.
+
+## Bet of the day
+
+One suggested bet per match day at **4/1 (5.0) or bigger**, shown at the top of that day's fixtures. It is for fun: it has no edge, it is just the 4/1+ bet that gives the least away.
+
+- **Two or more matches with prices:** the double or treble at **one** UK bookmaker, paying 4/1 to 5/1, with the highest chance × price (chance = average bookmaker price with the margin removed).
+- **One match, or no bookmaker prices by match day:** a team to win plus a goals line (both teams to score, or over/under 2.5) in one match. No feed carries those prices, so the site shows the fair price and says to take it only at 4/1 or bigger.
+- The pick is made at the first run after the bookmakers' prices arrive (or up to 6 hours before the first kick-off if they don't) and never changes. It ignores news tags.
+- Every pick is logged at 1 unit in `logs/daily_bets.json` and settled automatically, from Betfair the same night where possible. A postponed leg is dropped, as a bookmaker would. The record is in the Paper bets tab.
+
+Tested on past seasons with `research/daily_bet_test.py`:
+
+| Rule | Tested on | Chance | Won | Cost per £1 staked, judged by the closing price |
+|---|---|---|---|---|
+| Double/treble | 283 match days since 2023/24 | 17.6% | 19.1% | 3p (7p in 2026/27) |
+| One-match bet | 4,012 matches since 2024/25 | 14.4% | 14.5% | about 12p, from real prices for five matches |
+
+The longest losing run for the doubles and trebles was 18 match days. Among other ways to reach 4/1, trebles cost about 5–7p per £1, and singles and fourfolds about 9–11p.
 
 ## Betfair prices (odds proxy on the droplet)
 
@@ -79,6 +98,7 @@ fp/data.py        download & normalise football-data CSVs
 fp/model.py       Dixon-Coles team model
 fp/markets.py     1X2, O/U, Asian handicap maths
 fp/news.py        news-event adjustments
+fp/daily.py       bet of the day: pick, log, settle
 predict.py        daily run
 backtest.py       walk-forward evaluation
 docs/index.html   website (GitHub Pages)
@@ -86,6 +106,7 @@ docs/index.html   website (GitHub Pages)
 
 ## Changelog
 
+- **v1.0** — Bet of the day: one suggested bet per match day at 4/1 or bigger, with its own running record. Runs always start from the newest saved files, so a pick or paper bet can't be replaced by a run that was queued behind another.
 - **v0.9.1** — News scorecard now measures from the bookmakers' average pre-match price to the close (Betfair close where recorded); early Betfair prices are too thin to use as the starting point. All past tags re-measured.
 - **v0.9** — When football-data's fixture file is out of date, upcoming matches come from the Betfair recorder instead (Betfair price as the market; no value flags until bookmaker prices arrive).
 - **v0.8** — Betfair Exchange prices recorded by the odds proxy on the droplet: current price and movement on each fixture, true Betfair closing price for paper bets and the news scorecard.

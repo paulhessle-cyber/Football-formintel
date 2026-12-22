@@ -52,30 +52,49 @@ BOOK_SUFFIX = {"h": "H", "d": "D", "a": "A", "o25": ">2.5", "u25": "<2.5",
 SELECTIONS = list(BOOK_SUFFIX)
 
 
+def _uk_prices(raw: pd.DataFrame, sel: str):
+    """(bookmaker names, matches x bookmakers array of prices) for a selection."""
+    suf = BOOK_SUFFIX[sel]
+    have = [(code, name) for code, name in UK_BOOKS.items() if code + suf in raw.columns]
+    if not have:
+        return [], np.empty((len(raw), 0))
+    prices = np.column_stack([pd.to_numeric(raw[c + suf], errors="coerce").to_numpy(float)
+                              for c, _ in have])
+    prices[~(prices > 1)] = np.nan
+    # Sanity check: a bookmaker price above the file's own "market maximum"
+    # was collected at a different time (seen with William Hill in 2024/25)
+    # and isn't a real opportunity, so ignore it.
+    if "Max" + suf in raw.columns:
+        cap = pd.to_numeric(raw["Max" + suf], errors="coerce").to_numpy(float) * 1.011
+        prices[prices > np.where(np.isfinite(cap), cap, np.inf)[:, None]] = np.nan
+    return [n for _, n in have], prices
+
+
 def _uk_best(raw: pd.DataFrame) -> dict:
     """Best pre-match price among UK bookmakers for each selection, and who."""
     cols = {}
-    for sel, suf in BOOK_SUFFIX.items():
-        have = [(code, name) for code, name in UK_BOOKS.items() if code + suf in raw.columns]
-        if not have:
+    for sel in BOOK_SUFFIX:
+        names, prices = _uk_prices(raw, sel)
+        if not names:
             cols[f"uk_{sel}"] = np.nan
             cols[f"ukb_{sel}"] = ""
             continue
-        prices = np.column_stack([pd.to_numeric(raw[c + suf], errors="coerce").to_numpy(float)
-                                  for c, _ in have])
-        prices[~(prices > 1)] = np.nan
-        # Sanity check: a bookmaker price above the file's own "market maximum"
-        # was collected at a different time (seen with William Hill in 2024/25)
-        # and isn't a real opportunity, so ignore it.
-        if "Max" + suf in raw.columns:
-            cap = pd.to_numeric(raw["Max" + suf], errors="coerce").to_numpy(float) * 1.011
-            prices[prices > np.where(np.isfinite(cap), cap, np.inf)[:, None]] = np.nan
         filled = np.where(np.isfinite(prices), prices, -1.0)
-        idx = filled.argmax(axis=1)
         best = filled.max(axis=1)
-        names = np.array([n for _, n in have], dtype=object)[idx]
+        who = np.array(names, dtype=object)[filled.argmax(axis=1)]
         cols[f"uk_{sel}"] = np.where(best > 1, best, np.nan)
-        cols[f"ukb_{sel}"] = np.where(best > 1, names, "")
+        cols[f"ukb_{sel}"] = np.where(best > 1, who, "")
+    return cols
+
+
+def _per_book(raw: pd.DataFrame) -> dict:
+    """Every UK bookmaker's own price (pb_<bookmaker>_<selection>), for bets
+    whose legs must all be at the same bookmaker."""
+    cols = {}
+    for sel in ("h", "d", "a", "o25", "u25"):
+        names, prices = _uk_prices(raw, sel)
+        for j, name in enumerate(names):
+            cols[f"pb_{name}_{sel}"] = prices[:, j]
     return cols
 
 
@@ -93,7 +112,7 @@ def _get(url: str, retries: int = 3) -> str:
     return ""
 
 
-def normalise(raw: pd.DataFrame, div: str | None = None) -> pd.DataFrame:
+def normalise(raw: pd.DataFrame, div: str | None = None, per_book: bool = False) -> pd.DataFrame:
     """Turn a football-data frame into our standard shape."""
     raw = raw.dropna(how="all")
     raw = raw.rename(columns=lambda c: str(c).strip())
@@ -112,6 +131,8 @@ def normalise(raw: pd.DataFrame, div: str | None = None) -> pd.DataFrame:
     extra = {dst: (pd.to_numeric(raw[src], errors="coerce") if src in raw.columns else np.nan)
              for src, dst in ODDS_COLS.items()}
     extra.update(_uk_best(raw))
+    if per_book:
+        extra.update(_per_book(raw))
     out = pd.concat([out, pd.DataFrame(extra, index=raw.index)], axis=1)
     out = out.dropna(subset=["date"])
     out = out[(out["home"] != "nan") & (out["away"] != "nan")]
@@ -155,11 +176,25 @@ def download_fixtures() -> pd.DataFrame:
     raw = pd.read_csv(io.StringIO(text), on_bad_lines="skip")
     raw = raw.rename(columns=lambda c: str(c).strip())
     raw = raw[raw["Div"].isin(config.LEAGUES.keys())]
-    return normalise(raw)
+    return normalise(raw, per_book=True)
 
 
 def completed(df: pd.DataFrame) -> pd.DataFrame:
     return df.dropna(subset=["hg", "ag"]).reset_index(drop=True)
+
+
+def book_prices(r) -> dict:
+    """{bookmaker: {selection: price}} for one fixture row (from per_book=True)."""
+    out = {}
+    for name in UK_BOOKS.values():
+        got = {}
+        for sel in ("h", "d", "a", "o25", "u25"):
+            v = r.get(f"pb_{name}_{sel}", np.nan)
+            if pd.notna(v) and v > 1:
+                got[sel] = float(v)
+        if got:
+            out[name] = got
+    return out
 
 
 def best_price(r, sel: str):
