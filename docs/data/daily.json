@@ -1,8 +1,32 @@
 {
- "generated": "2026-12-22T17:39+00:00",
+ "generated": "2026-12-23T02:14+00:00",
  "min_odds": 5.0,
- "picks": {
-  "2026-12-22": {
+ "picks": {},
+ "waiting": [],
+ "stats": {
+  "all": {
+   "bets": 1,
+   "settled": 1,
+   "won": 0,
+   "expected": 0.2,
+   "profit": -1.0,
+   "close_ev": null
+  },
+  "multi": {
+   "bets": 0,
+   "settled": 0
+  },
+  "same": {
+   "bets": 1,
+   "settled": 1,
+   "won": 0,
+   "expected": 0.2,
+   "profit": -1.0,
+   "close_ev": null
+  }
+ },
+ "history": [
+  {
    "date": "2026-12-22",
    "kind": "same",
    "book": null,
@@ -18,7 +42,8 @@
      "home": "Mansfield",
      "away": "Leyton Orient",
      "sel": "a",
-     "label": "Leyton Orient to win"
+     "label": "Leyton Orient to win",
+     "state": "lost"
     },
     {
      "div": "E2",
@@ -33,23 +58,8 @@
    ],
    "picked_at": "2026-12-22T16:35+00:00",
    "version": "1.0",
-   "status": "open"
+   "status": "lost",
+   "profit": -1.0
   }
- },
- "waiting": [],
- "stats": {
-  "all": {
-   "bets": 1,
-   "settled": 0
-  },
-  "multi": {
-   "bets": 0,
-   "settled": 0
-  },
-  "same": {
-   "bets": 1,
-   "settled": 0
-  }
- },
- "history": []
+ ]
 }

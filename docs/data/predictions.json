@@ -1,6 +1,6 @@
 {
  "version": "1.0",
- "generated": "2026-12-22T17:39+00:00",
+ "generated": "2026-12-23T02:14+00:00",
  "model_fitted_to": "2026-12-22",
  "min_edge": 0.05,
  "error": null,
@@ -21,131 +21,7 @@
   "E3": 1.217,
   "EC": 1.203
  },
- "fixtures": [
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2026-12-22",
-   "time": "19:45",
-   "home": "Mansfield",
-   "away": "Leyton Orient",
-   "xg": {
-    "home": 1.65,
-    "away": 1.22
-   },
-   "xg_model": {
-    "home": 1.5,
-    "away": 1.1
-   },
-   "xg_base": {
-    "home": 1.5,
-    "away": 1.1
-   },
-   "prob": {
-    "h": 0.468,
-    "d": 0.257,
-    "a": 0.276,
-    "o25": 0.586,
-    "u25": 0.414
-   },
-   "prob_base": {
-    "h": 0.461,
-    "d": 0.264,
-    "a": 0.275
-   },
-   "prob_model": {
-    "h": 0.461,
-    "d": 0.264,
-    "a": 0.275,
-    "o25": 0.483,
-    "u25": 0.517
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.014
-   },
-   "prob_market": {
-    "h": 0.468,
-    "d": 0.257,
-    "a": 0.276
-   },
-   "fair": {
-    "h": 2.14,
-    "d": 3.9,
-    "a": 3.63,
-    "o25": 1.71,
-    "u25": 2.42
-   },
-   "odds": {
-    "h": 2.05,
-    "d": 3.8,
-    "a": 3.4,
-    "o25": 1.65,
-    "u25": 2.2
-   },
-   "book": {
-    "h": "bwin",
-    "d": "Sky Bet",
-    "a": "Bet365",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 2.1,
-    "d": 3.8,
-    "a": 3.5,
-    "o25": 1.65,
-    "u25": 2.3
-   },
-   "min_odds": {
-    "h": 2.25,
-    "d": 4.09,
-    "a": 3.81,
-    "o25": 1.79,
-    "u25": 2.54
-   },
-   "edge": {
-    "h": -0.041,
-    "d": -0.025,
-    "a": -0.062,
-    "o25": -0.033,
-    "u25": -0.089
-   },
-   "ah_market": {
-    "line": -0.5,
-    "home_odds": 2.05,
-    "away_odds": 1.8,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 2.17,
-    "away_fair": 1.86,
-    "home_edge": -0.055,
-    "away_edge": -0.03
-   },
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.4623,
-     0.2625,
-     0.2752
-    ],
-    "first": [
-     0.468,
-     0.2536,
-     0.2784
-    ],
-    "first_at": 1797844840688,
-    "at": 1797960984792,
-    "move": -0.0025,
-    "mt": 13434,
-    "over": 0.5798
-   },
-   "market_source": "bookmakers"
-  }
- ],
+ "fixtures": [],
  "ratings": [
   {
    "team": "Huddersfield",
