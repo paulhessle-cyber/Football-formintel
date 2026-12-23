@@ -1,6 +1,6 @@
 {
  "version": "1.0",
- "generated": "2026-12-23T09:03+00:00",
+ "generated": "2026-12-23T13:45+00:00",
  "model_fitted_to": "2026-12-22",
  "min_edge": 0.05,
  "error": null,
@@ -10,9 +10,9 @@
  },
  "betfair": {
   "error": null,
-  "fetched": 88,
+  "fetched": 90,
   "no_betfair_match": [],
-  "fixtures_from_betfair": 0
+  "fixtures_from_betfair": 2
  },
  "home_advantage": {
   "E0": 1.195,
@@ -21,7 +21,234 @@
   "E3": 1.217,
   "EC": 1.203
  },
- "fixtures": [],
+ "fixtures": [
+  {
+   "div": "EC",
+   "league": "National League",
+   "date": "2026-12-26",
+   "time": "12:30",
+   "home": "Aldershot",
+   "away": "Woking",
+   "xg": {
+    "home": 1.24,
+    "away": 1.82
+   },
+   "xg_model": {
+    "home": 1.4,
+    "away": 1.6
+   },
+   "xg_base": {
+    "home": 1.4,
+    "away": 1.6
+   },
+   "prob": {
+    "h": 0.233,
+    "d": 0.23,
+    "a": 0.537,
+    "o25": 0.597,
+    "u25": 0.403
+   },
+   "prob_base": {
+    "h": 0.333,
+    "d": 0.248,
+    "a": 0.42
+   },
+   "prob_model": {
+    "h": 0.333,
+    "d": 0.248,
+    "a": 0.42,
+    "o25": 0.578,
+    "u25": 0.422
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.014
+   },
+   "prob_market": {
+    "h": 0.233,
+    "d": 0.23,
+    "a": 0.537
+   },
+   "fair": {
+    "h": 4.29,
+    "d": 4.35,
+    "a": 1.86,
+    "o25": 1.67,
+    "u25": 2.48
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 4.5,
+    "d": 4.57,
+    "a": 1.96,
+    "o25": 1.76,
+    "u25": 2.61
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.2331,
+     0.23,
+     0.537
+    ],
+    "first": [
+     0.2314,
+     0.2362,
+     0.5324
+    ],
+    "first_at": 1798030265816,
+    "at": 1798032095668,
+    "move": -0.0029,
+    "mt": 1226,
+    "over": 0.5977
+   },
+   "market_source": "betfair"
+  },
+  {
+   "div": "EC",
+   "league": "National League",
+   "date": "2026-12-26",
+   "time": "12:30",
+   "home": "Eastleigh",
+   "away": "Worthing",
+   "xg": {
+    "home": 1.53,
+    "away": 1.81
+   },
+   "xg_model": {
+    "home": 1.54,
+    "away": 1.95
+   },
+   "xg_base": {
+    "home": 1.54,
+    "away": 1.95
+   },
+   "prob": {
+    "h": 0.331,
+    "d": 0.242,
+    "a": 0.428,
+    "o25": 0.629,
+    "u25": 0.371
+   },
+   "prob_base": {
+    "h": 0.304,
+    "d": 0.224,
+    "a": 0.472
+   },
+   "prob_model": {
+    "h": 0.304,
+    "d": 0.224,
+    "a": 0.472,
+    "o25": 0.677,
+    "u25": 0.323
+   },
+   "no_market": false,
+   "weights": {
+    "w_1x2": 0.0,
+    "w_ou25": 0.014
+   },
+   "prob_market": {
+    "h": 0.331,
+    "d": 0.242,
+    "a": 0.428
+   },
+   "fair": {
+    "h": 3.03,
+    "d": 4.14,
+    "a": 2.34,
+    "o25": 1.59,
+    "u25": 2.69
+   },
+   "odds": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "book": {
+    "h": "",
+    "d": "",
+    "a": "",
+    "o25": "",
+    "u25": ""
+   },
+   "odds_max": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "min_odds": {
+    "h": 3.18,
+    "d": 4.35,
+    "a": 2.45,
+    "o25": 1.67,
+    "u25": 2.83
+   },
+   "edge": {
+    "h": null,
+    "d": null,
+    "a": null,
+    "o25": null,
+    "u25": null
+   },
+   "ah_market": null,
+   "news": [],
+   "value": [],
+   "unknown_team": [],
+   "betfair": {
+    "now": [
+     0.3305,
+     0.2416,
+     0.4279
+    ],
+    "first": [
+     0.3305,
+     0.2416,
+     0.4279
+    ],
+    "first_at": 1798030265816,
+    "at": 1798032095668,
+    "move": 0.0,
+    "mt": 124,
+    "over": 0.6279
+   },
+   "market_source": "betfair"
+  }
+ ],
  "ratings": [
   {
    "team": "Huddersfield",
