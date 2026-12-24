@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:17+00:00",
+ "generated": "2026-12-24T13:50+00:00",
  "min_odds": 5.0,
  "picks": {},
  "waiting": [
@@ -45,7 +45,8 @@
      "away": "Leyton Orient",
      "sel": "a",
      "label": "Leyton Orient to win",
-     "state": "lost"
+     "state": "lost",
+     "score": "1-1"
     },
     {
      "div": "E2",
@@ -55,7 +56,9 @@
      "home": "Mansfield",
      "away": "Leyton Orient",
      "sel": "btts",
-     "label": "Both teams to score"
+     "label": "Both teams to score",
+     "score": "1-1",
+     "state": "won"
     }
    ],
    "picked_at": "2026-12-22T16:35+00:00",
