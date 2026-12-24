@@ -36,5 +36,41 @@
   "version": "1.0",
   "status": "lost",
   "profit": -1.0
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "multi",
+  "book": "Bet365",
+  "odds": 5.32,
+  "chance": 0.1826,
+  "legs": [
+   {
+    "div": "EC",
+    "league": "National League",
+    "date": "2026-12-26",
+    "time": "15:00",
+    "home": "Boreham Wood",
+    "away": "Wealdstone",
+    "sel": "h",
+    "label": "Boreham Wood to win",
+    "price": 1.33,
+    "chance": 0.7476
+   },
+   {
+    "div": "E2",
+    "league": "League One",
+    "date": "2026-12-26",
+    "time": "15:00",
+    "home": "Oxford",
+    "away": "Plymouth",
+    "sel": "a",
+    "label": "Plymouth to win",
+    "price": 4.0,
+    "chance": 0.2442
+   }
+  ],
+  "picked_at": "2026-12-24T17:25+00:00",
+  "version": "1.0",
+  "status": "open"
  }
 ]
