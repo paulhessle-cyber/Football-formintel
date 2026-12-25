@@ -17,3 +17,4 @@ run_utc,matches_checked,previews_found,tags_added,note
 2026-12-18T08:57,35,7,5,35 fixtures from predictions.json - 7 SM previews (Fri Cambridge v Stevenage + 6 L1 Sat) - no L2 or NL previews yet
 2026-12-19T08:59,33,6,5,33 Sat-Sun fixtures from predictions.json - 6 SM L1 previews read - no L2 or NL previews found
 2026-12-22T08:57,37,0,0,Mansfield v Orient Tue + 36 Boxing Day fixtures from footballwebpages - no SM previews yet - Tue previews had no team news
+2026-12-25T08:59,60,12,8,36 Boxing Day + 24 Tue 29th fixtures - 12 SM L1 Boxing Day previews - no L2 or NL previews - 29th previews not out
