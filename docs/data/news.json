@@ -1,8 +1,68 @@
 {
- "generated": "2026-12-25T02:29+00:00",
- "tagged": 35,
+ "generated": "2026-12-25T08:59+00:00",
+ "tagged": 41,
  "settled": 35,
  "matches": [
+  {
+   "date": "2026-12-26",
+   "home": "Bradford",
+   "away": "Stockport",
+   "tags": "Bradford (Antoni Sarcevic): suspended - regular midfielder - still suspended v former club - Sports Mole 24/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Huddersfield",
+   "away": "Blackpool",
+   "tags": "Huddersfield (Radinio Balker): injury - regular CB out - hamstring out 12 weeks - Sports Mole 24/12 | Blackpool (Dion Charles): ineligible - forward v parent club - cannot face parent club Huddersfield - Sports Mole 24/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Mansfield",
+   "away": "Barnsley",
+   "tags": "Barnsley (Rylan Brownlie): suspended - starting striker - red v Huddersfield 19/12 three-game ban - Sports Mole 25/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Milton Keynes Dons",
+   "away": "Leyton Orient",
+   "tags": "Milton Keynes Dons (Charlie Goode): suspended - first-choice CB - sent off v Stockport - Sports Mole 25/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Oxford",
+   "away": "Plymouth",
+   "tags": "Oxford (Cameron Brannagan): suspended - captain key midfielder - second game of two-match ban red v Doncaster - Sports Mole 25/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Stevenage",
+   "away": "Reading",
+   "tags": "Reading (Jack Marriott): doubt - star striker - serious doubt Brown to start if out - Sports Mole 24/12 | Stevenage (Terence Vancooten): doubt - regular CB - taken off v Cambridge 18/12 may not be available - Sports Mole 24/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
   {
    "date": "2026-12-19",
    "home": "Bromley",
@@ -355,13 +415,13 @@
   }
  ],
  "last_run": {
-  "run_utc": "2026-12-22T08:57",
-  "matches_checked": 37,
-  "previews_found": 0,
-  "tags_added": 0,
-  "note": "Mansfield v Orient Tue + 36 Boxing Day fixtures from footballwebpages - no SM previews yet - Tue previews had no team news"
+  "run_utc": "2026-12-25T08:59",
+  "matches_checked": 60,
+  "previews_found": 12,
+  "tags_added": 8,
+  "note": "36 Boxing Day + 24 Tue 29th fixtures - 12 SM L1 Boxing Day previews - no L2 or NL previews - 29th previews not out"
  },
- "runs": 18,
+ "runs": 19,
  "moved_our_way_pct": 0.486,
  "capture": -0.19,
  "avg_shift_pts": 2.1
