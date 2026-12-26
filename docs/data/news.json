@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T02:17+00:00",
+ "generated": "2026-12-26T08:57+00:00",
  "tagged": 41,
  "settled": 35,
  "matches": [
@@ -415,13 +415,13 @@
   }
  ],
  "last_run": {
-  "run_utc": "2026-12-25T08:59",
+  "run_utc": "2026-12-26T08:57",
   "matches_checked": 60,
-  "previews_found": 12,
-  "tags_added": 8,
-  "note": "36 Boxing Day + 24 Tue 29th fixtures - 12 SM L1 Boxing Day previews - no L2 or NL previews - 29th previews not out"
+  "previews_found": 3,
+  "tags_added": 0,
+  "note": "36 Boxing Day + 24 Tue 29th fixtures - L1 Boxing Day tagged yesterday - no SM L2/NL or 29th previews - 3 local/stat previews had no fresh news"
  },
- "runs": 19,
+ "runs": 20,
  "moved_our_way_pct": 0.486,
  "capture": -0.19,
  "avg_shift_pts": 2.1
