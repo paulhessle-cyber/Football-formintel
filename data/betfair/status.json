@@ -21,21 +21,20 @@
   "English FA Cup",
   "English Football League Cup",
   "English National League",
-  "English National League South",
   "English Premier League",
   "English Sky Bet Championship",
   "English Sky Bet League 1",
   "English Sky Bet League 2"
  ],
  "firstDay": "2026-11-20",
- "days": 24,
- "marketsFollowed": 74,
+ "days": 25,
+ "marketsFollowed": 114,
  "awaitingResult": 0,
- "catalogueAt": "2026-12-27T01:13:49.294Z",
+ "catalogueAt": "2026-12-27T09:13:52.396Z",
  "delayedData": true,
- "betfairCalls": 878,
+ "betfairCalls": 970,
  "errors": 0,
  "lastError": null,
  "lastErrorAt": null,
- "now": "2026-12-27T01:27:28.770Z"
+ "now": "2026-12-27T09:23:39.513Z"
 }
