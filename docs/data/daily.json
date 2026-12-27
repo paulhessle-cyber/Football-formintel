@@ -1,16 +1,99 @@
 {
- "generated": "2026-12-27T09:23+00:00",
+ "generated": "2026-12-27T13:13+00:00",
  "min_odds": 5.0,
- "picks": {},
+ "picks": {
+  "2026-12-28": {
+   "date": "2026-12-28",
+   "kind": "multi",
+   "book": "Bet365",
+   "odds": 5.29,
+   "chance": 0.1709,
+   "legs": [
+    {
+     "div": "EC",
+     "league": "National League",
+     "date": "2026-12-28",
+     "time": "15:00",
+     "home": "Carlisle",
+     "away": "Hartlepool",
+     "sel": "o25",
+     "label": "Over 2.5 goals",
+     "price": 1.57,
+     "chance": 0.6231
+    },
+    {
+     "div": "EC",
+     "league": "National League",
+     "date": "2026-12-28",
+     "time": "15:00",
+     "home": "Halifax",
+     "away": "Scunthorpe",
+     "sel": "h",
+     "label": "Halifax to win",
+     "price": 1.62,
+     "chance": 0.6017
+    },
+    {
+     "div": "EC",
+     "league": "National League",
+     "date": "2026-12-28",
+     "time": "15:00",
+     "home": "Tamworth",
+     "away": "Kidderminster",
+     "sel": "u25",
+     "label": "Under 2.5 goals",
+     "price": 2.08,
+     "chance": 0.4557
+    }
+   ],
+   "picked_at": "2026-12-27T13:13+00:00",
+   "version": "1.0",
+   "status": "open"
+  },
+  "2026-12-29": {
+   "date": "2026-12-29",
+   "kind": "multi",
+   "book": "Bet365",
+   "odds": 5.83,
+   "chance": 0.1515,
+   "legs": [
+    {
+     "div": "EC",
+     "league": "National League",
+     "date": "2026-12-29",
+     "time": "19:45",
+     "home": "Wealdstone",
+     "away": "Eastleigh",
+     "sel": "o25",
+     "label": "Over 2.5 goals",
+     "price": 1.62,
+     "chance": 0.5929
+    },
+    {
+     "div": "EC",
+     "league": "National League",
+     "date": "2026-12-29",
+     "time": "19:45",
+     "home": "Boston Utd",
+     "away": "Harrogate",
+     "sel": "h",
+     "label": "Boston Utd to win",
+     "price": 3.6,
+     "chance": 0.2555
+    }
+   ],
+   "picked_at": "2026-12-27T13:13+00:00",
+   "version": "1.0",
+   "status": "open"
+  }
+ },
  "waiting": [
-  "2026-12-28",
-  "2026-12-29",
   "2027-01-01",
   "2027-01-02"
  ],
  "stats": {
   "all": {
-   "bets": 2,
+   "bets": 4,
    "settled": 2,
    "won": 0,
    "expected": 0.3,
@@ -18,7 +101,7 @@
    "close_ev": 0.0008
   },
   "multi": {
-   "bets": 1,
+   "bets": 3,
    "settled": 1,
    "won": 0,
    "expected": 0.2,
@@ -53,7 +136,8 @@
      "label": "Boreham Wood to win",
      "price": 1.33,
      "chance": 0.7476,
-     "state": "lost"
+     "state": "lost",
+     "score": "2-2"
     },
     {
      "div": "E2",
