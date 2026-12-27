@@ -54,7 +54,8 @@
     "sel": "h",
     "label": "Boreham Wood to win",
     "price": 1.33,
-    "chance": 0.7476
+    "chance": 0.7476,
+    "state": "lost"
    },
    {
     "div": "E2",
@@ -66,11 +67,14 @@
     "sel": "a",
     "label": "Plymouth to win",
     "price": 4.0,
-    "chance": 0.2442
+    "chance": 0.2442,
+    "state": "won"
    }
   ],
   "picked_at": "2026-12-24T17:25+00:00",
   "version": "1.0",
-  "status": "open"
+  "status": "lost",
+  "profit": -1.0,
+  "close_ev": 0.0008
  }
 ]

@@ -1,8 +1,40 @@
 {
- "generated": "2026-12-26T16:38+00:00",
+ "generated": "2026-12-27T01:27+00:00",
  "min_odds": 5.0,
- "picks": {
-  "2026-12-26": {
+ "picks": {},
+ "waiting": [
+  "2026-12-28",
+  "2026-12-29",
+  "2027-01-02"
+ ],
+ "stats": {
+  "all": {
+   "bets": 2,
+   "settled": 2,
+   "won": 0,
+   "expected": 0.3,
+   "profit": -2.0,
+   "close_ev": 0.0008
+  },
+  "multi": {
+   "bets": 1,
+   "settled": 1,
+   "won": 0,
+   "expected": 0.2,
+   "profit": -1.0,
+   "close_ev": 0.0008
+  },
+  "same": {
+   "bets": 1,
+   "settled": 1,
+   "won": 0,
+   "expected": 0.2,
+   "profit": -1.0,
+   "close_ev": null
+  }
+ },
+ "history": [
+  {
    "date": "2026-12-26",
    "kind": "multi",
    "book": "Bet365",
@@ -19,7 +51,8 @@
      "sel": "h",
      "label": "Boreham Wood to win",
      "price": 1.33,
-     "chance": 0.7476
+     "chance": 0.7476,
+     "state": "lost"
     },
     {
      "div": "E2",
@@ -31,41 +64,16 @@
      "sel": "a",
      "label": "Plymouth to win",
      "price": 4.0,
-     "chance": 0.2442
+     "chance": 0.2442,
+     "state": "won"
     }
    ],
    "picked_at": "2026-12-24T17:25+00:00",
    "version": "1.0",
-   "status": "open"
-  }
- },
- "waiting": [
-  "2026-12-28",
-  "2026-12-29"
- ],
- "stats": {
-  "all": {
-   "bets": 2,
-   "settled": 1,
-   "won": 0,
-   "expected": 0.2,
+   "status": "lost",
    "profit": -1.0,
-   "close_ev": null
+   "close_ev": 0.0008
   },
-  "multi": {
-   "bets": 1,
-   "settled": 0
-  },
-  "same": {
-   "bets": 1,
-   "settled": 1,
-   "won": 0,
-   "expected": 0.2,
-   "profit": -1.0,
-   "close_ev": null
-  }
- },
- "history": [
   {
    "date": "2026-12-22",
    "kind": "same",
