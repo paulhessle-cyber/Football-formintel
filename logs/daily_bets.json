@@ -95,7 +95,8 @@
     "sel": "o25",
     "label": "Over 2.5 goals",
     "price": 1.57,
-    "chance": 0.6231
+    "chance": 0.6231,
+    "state": "won"
    },
    {
     "div": "EC",
@@ -119,12 +120,14 @@
     "sel": "u25",
     "label": "Under 2.5 goals",
     "price": 2.08,
-    "chance": 0.4557
+    "chance": 0.4557,
+    "state": "lost"
    }
   ],
   "picked_at": "2026-12-27T13:13+00:00",
   "version": "1.0",
-  "status": "open"
+  "status": "lost",
+  "profit": -1.0
  },
  {
   "date": "2026-12-29",
