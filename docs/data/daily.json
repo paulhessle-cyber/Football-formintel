@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T16:36+00:00",
+ "generated": "2026-12-28T21:06+00:00",
  "min_odds": 5.0,
  "picks": {
   "2026-12-28": {
@@ -32,7 +32,8 @@
      "sel": "h",
      "label": "Halifax to win",
      "price": 1.62,
-     "chance": 0.6017
+     "chance": 0.6017,
+     "state": "lost"
     },
     {
      "div": "EC",
@@ -51,7 +52,8 @@
    "picked_at": "2026-12-27T13:13+00:00",
    "version": "1.0",
    "status": "lost",
-   "profit": -1.0
+   "profit": -1.0,
+   "close_ev": -0.0407
   },
   "2026-12-29": {
    "date": "2026-12-29",
@@ -101,7 +103,7 @@
    "won": 0,
    "expected": 0.5,
    "profit": -3.0,
-   "close_ev": 0.0008
+   "close_ev": -0.0199
   },
   "multi": {
    "bets": 3,
@@ -109,7 +111,7 @@
    "won": 0,
    "expected": 0.4,
    "profit": -2.0,
-   "close_ev": 0.0008
+   "close_ev": -0.0199
   },
   "same": {
    "bets": 1,
@@ -151,7 +153,8 @@
      "sel": "h",
      "label": "Halifax to win",
      "price": 1.62,
-     "chance": 0.6017
+     "chance": 0.6017,
+     "state": "lost"
     },
     {
      "div": "EC",
@@ -170,7 +173,8 @@
    "picked_at": "2026-12-27T13:13+00:00",
    "version": "1.0",
    "status": "lost",
-   "profit": -1.0
+   "profit": -1.0,
+   "close_ev": -0.0407
   },
   {
    "date": "2026-12-26",

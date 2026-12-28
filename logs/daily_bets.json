@@ -108,7 +108,8 @@
     "sel": "h",
     "label": "Halifax to win",
     "price": 1.62,
-    "chance": 0.6017
+    "chance": 0.6017,
+    "state": "lost"
    },
    {
     "div": "EC",
@@ -127,7 +128,8 @@
   "picked_at": "2026-12-27T13:13+00:00",
   "version": "1.0",
   "status": "lost",
-  "profit": -1.0
+  "profit": -1.0,
+  "close_ev": -0.0407
  },
  {
   "date": "2026-12-29",
