@@ -69,7 +69,8 @@
     "label": "Plymouth to win",
     "price": 4.0,
     "chance": 0.2442,
-    "state": "won"
+    "state": "won",
+    "score": "0-2"
    }
   ],
   "picked_at": "2026-12-24T17:25+00:00",
@@ -96,7 +97,8 @@
     "label": "Over 2.5 goals",
     "price": 1.57,
     "chance": 0.6231,
-    "state": "won"
+    "state": "won",
+    "score": "1-2"
    },
    {
     "div": "EC",
@@ -109,7 +111,8 @@
     "label": "Halifax to win",
     "price": 1.62,
     "chance": 0.6017,
-    "state": "lost"
+    "state": "lost",
+    "score": "1-2"
    },
    {
     "div": "EC",
@@ -122,7 +125,8 @@
     "label": "Under 2.5 goals",
     "price": 2.08,
     "chance": 0.4557,
-    "state": "lost"
+    "state": "lost",
+    "score": "2-6"
    }
   ],
   "picked_at": "2026-12-27T13:13+00:00",

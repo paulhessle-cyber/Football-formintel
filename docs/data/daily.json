@@ -1,60 +1,7 @@
 {
- "generated": "2026-12-28T21:06+00:00",
+ "generated": "2026-12-29T04:12+00:00",
  "min_odds": 5.0,
  "picks": {
-  "2026-12-28": {
-   "date": "2026-12-28",
-   "kind": "multi",
-   "book": "Bet365",
-   "odds": 5.29,
-   "chance": 0.1709,
-   "legs": [
-    {
-     "div": "EC",
-     "league": "National League",
-     "date": "2026-12-28",
-     "time": "15:00",
-     "home": "Carlisle",
-     "away": "Hartlepool",
-     "sel": "o25",
-     "label": "Over 2.5 goals",
-     "price": 1.57,
-     "chance": 0.6231,
-     "state": "won"
-    },
-    {
-     "div": "EC",
-     "league": "National League",
-     "date": "2026-12-28",
-     "time": "15:00",
-     "home": "Halifax",
-     "away": "Scunthorpe",
-     "sel": "h",
-     "label": "Halifax to win",
-     "price": 1.62,
-     "chance": 0.6017,
-     "state": "lost"
-    },
-    {
-     "div": "EC",
-     "league": "National League",
-     "date": "2026-12-28",
-     "time": "15:00",
-     "home": "Tamworth",
-     "away": "Kidderminster",
-     "sel": "u25",
-     "label": "Under 2.5 goals",
-     "price": 2.08,
-     "chance": 0.4557,
-     "state": "lost"
-    }
-   ],
-   "picked_at": "2026-12-27T13:13+00:00",
-   "version": "1.0",
-   "status": "lost",
-   "profit": -1.0,
-   "close_ev": -0.0407
-  },
   "2026-12-29": {
    "date": "2026-12-29",
    "kind": "multi",
@@ -141,7 +88,8 @@
      "label": "Over 2.5 goals",
      "price": 1.57,
      "chance": 0.6231,
-     "state": "won"
+     "state": "won",
+     "score": "1-2"
     },
     {
      "div": "EC",
@@ -154,7 +102,8 @@
      "label": "Halifax to win",
      "price": 1.62,
      "chance": 0.6017,
-     "state": "lost"
+     "state": "lost",
+     "score": "1-2"
     },
     {
      "div": "EC",
@@ -167,7 +116,8 @@
      "label": "Under 2.5 goals",
      "price": 2.08,
      "chance": 0.4557,
-     "state": "lost"
+     "state": "lost",
+     "score": "2-6"
     }
    ],
    "picked_at": "2026-12-27T13:13+00:00",
@@ -208,7 +158,8 @@
      "label": "Plymouth to win",
      "price": 4.0,
      "chance": 0.2442,
-     "state": "won"
+     "state": "won",
+     "score": "0-2"
     }
    ],
    "picked_at": "2026-12-24T17:25+00:00",

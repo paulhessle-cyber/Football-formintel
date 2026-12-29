@@ -1,67 +1,67 @@
 {
- "generated": "2026-12-28T21:06+00:00",
+ "generated": "2026-12-29T04:12+00:00",
  "tagged": 41,
- "settled": 35,
+ "settled": 41,
  "matches": [
   {
    "date": "2026-12-26",
    "home": "Bradford",
    "away": "Stockport",
    "tags": "Bradford (Antoni Sarcevic): suspended - regular midfielder - still suspended v former club - Sports Mole 24/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "0-2",
+   "shift": -0.017,
+   "move": 0.0046
   },
   {
    "date": "2026-12-26",
    "home": "Huddersfield",
    "away": "Blackpool",
    "tags": "Huddersfield (Radinio Balker): injury - regular CB out - hamstring out 12 weeks - Sports Mole 24/12 | Blackpool (Dion Charles): ineligible - forward v parent club - cannot face parent club Huddersfield - Sports Mole 24/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "1-1",
+   "shift": -0.003,
+   "move": 0.0175
   },
   {
    "date": "2026-12-26",
    "home": "Mansfield",
    "away": "Barnsley",
    "tags": "Barnsley (Rylan Brownlie): suspended - starting striker - red v Huddersfield 19/12 three-game ban - Sports Mole 25/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "1-3",
+   "shift": 0.023,
+   "move": 0.0731
   },
   {
    "date": "2026-12-26",
    "home": "Milton Keynes Dons",
    "away": "Leyton Orient",
    "tags": "Milton Keynes Dons (Charlie Goode): suspended - first-choice CB - sent off v Stockport - Sports Mole 25/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "3-1",
+   "shift": -0.022,
+   "move": -0.0489
   },
   {
    "date": "2026-12-26",
    "home": "Oxford",
    "away": "Plymouth",
    "tags": "Oxford (Cameron Brannagan): suspended - captain key midfielder - second game of two-match ban red v Doncaster - Sports Mole 25/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "0-2",
+   "shift": -0.028,
+   "move": -0.0058
   },
   {
    "date": "2026-12-26",
    "home": "Stevenage",
    "away": "Reading",
    "tags": "Reading (Jack Marriott): doubt - star striker - serious doubt Brown to start if out - Sports Mole 24/12 | Stevenage (Terence Vancooten): doubt - regular CB - taken off v Cambridge 18/12 may not be available - Sports Mole 24/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "0-3",
+   "shift": 0.012,
+   "move": -0.012
   },
   {
    "date": "2026-12-19",
@@ -422,7 +422,7 @@
   "note": "36 Boxing Day + 24 Tue 29th fixtures - L1 Boxing Day tagged yesterday - no SM L2/NL or 29th previews - 3 local/stat previews had no fresh news"
  },
  "runs": 20,
- "moved_our_way_pct": 0.486,
- "capture": -0.19,
+ "moved_our_way_pct": 0.488,
+ "capture": -0.07,
  "avg_shift_pts": 2.1
 }
