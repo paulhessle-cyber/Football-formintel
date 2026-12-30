@@ -1,7 +1,7 @@
 {
  "ok": true,
  "version": 1,
- "since": "2026-12-24T06:12:38.066Z",
+ "since": "2026-12-30T10:56:03.527Z",
  "competitions": {
   "EC": {
    "id": "11086347",
@@ -28,13 +28,13 @@
  ],
  "firstDay": "2026-11-20",
  "days": 25,
- "marketsFollowed": 59,
+ "marketsFollowed": 60,
  "awaitingResult": 0,
- "catalogueAt": "2026-12-30T09:44:36.087Z",
+ "catalogueAt": "2026-12-30T13:56:34.667Z",
  "delayedData": true,
- "betfairCalls": 2073,
+ "betfairCalls": 25,
  "errors": 0,
  "lastError": null,
  "lastErrorAt": null,
- "now": "2026-12-30T09:50:37.180Z"
+ "now": "2026-12-30T14:17:20.450Z"
 }
