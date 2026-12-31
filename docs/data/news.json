@@ -1,37 +1,37 @@
 {
- "generated": "2026-12-31T09:49+00:00",
+ "generated": "2026-12-31T14:29+00:00",
  "tagged": 44,
- "settled": 41,
+ "settled": 44,
  "matches": [
   {
    "date": "2026-12-29",
    "home": "Reading",
    "away": "Peterboro",
    "tags": "Reading (Jack Marriott): injury - star striker out - expected to miss out again Brown deputising - Sports Mole 27/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "1-2",
+   "shift": -0.039,
+   "move": -0.0277
   },
   {
    "date": "2026-12-29",
    "home": "Bromley",
    "away": "Oxford",
    "tags": "Bromley (Reece Oxford): doubt - regular CB - injured v Luton 26/12 Headman may replace - Sports Mole 27/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "2-1",
+   "shift": -0.012,
+   "move": -0.0186
   },
   {
    "date": "2026-12-29",
    "home": "Blackpool",
    "away": "Bradford",
    "tags": "Bradford (Aden Baldwin): injury - regular CB out - calf injury out several weeks Matthews to start - Sports Mole 27/12 | Blackpool (Josh Bowler): doubt - key winger - forced off injured v Huddersfield 26/12 - Sports Mole 27/12",
-   "status": "open",
-   "result": null,
-   "shift": null,
-   "move": null
+   "status": "settled",
+   "result": "0-3",
+   "shift": 0.013,
+   "move": -0.0999
   },
   {
    "date": "2026-12-26",
@@ -452,7 +452,7 @@
   "note": "27 Tue 29th fixtures from predictions.json - 9 SM L1 previews - no L2 or NL previews - 1 Jan previews not out"
  },
  "runs": 21,
- "moved_our_way_pct": 0.488,
+ "moved_our_way_pct": 0.5,
  "capture": -0.07,
  "avg_shift_pts": 2.1
 }

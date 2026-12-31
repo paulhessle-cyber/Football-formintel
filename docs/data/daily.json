@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T09:49+00:00",
+ "generated": "2026-12-31T14:29+00:00",
  "min_odds": 5.0,
  "picks": {},
  "waiting": [
@@ -51,7 +51,8 @@
      "label": "Over 2.5 goals",
      "price": 1.62,
      "chance": 0.5929,
-     "state": "lost"
+     "state": "lost",
+     "score": "1-1"
     },
     {
      "div": "EC",
@@ -64,7 +65,8 @@
      "label": "Boston Utd to win",
      "price": 3.6,
      "chance": 0.2555,
-     "state": "lost"
+     "state": "lost",
+     "score": "0-3"
     }
    ],
    "picked_at": "2026-12-27T13:13+00:00",
