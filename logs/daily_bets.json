@@ -194,7 +194,8 @@
     "sel": "a",
     "label": "Oxford to win",
     "price": 2.63,
-    "chance": 0.38
+    "chance": 0.38,
+    "state": "lost"
    },
    {
     "div": "E3",
@@ -206,12 +207,15 @@
     "sel": "h",
     "label": "Accrington to win",
     "price": 2.05,
-    "chance": 0.4733
+    "chance": 0.4733,
+    "state": "won"
    }
   ],
   "picked_at": "2027-01-01T02:41+00:00",
   "version": "1.0",
-  "status": "open"
+  "status": "lost",
+  "profit": -1.0,
+  "close_ev": -0.0821
  },
  {
   "date": "2027-01-02",
