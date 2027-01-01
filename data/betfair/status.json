@@ -32,11 +32,11 @@
  "days": 25,
  "marketsFollowed": 72,
  "awaitingResult": 0,
- "catalogueAt": "2027-01-01T02:26:54.565Z",
+ "catalogueAt": "2027-01-01T08:56:59.121Z",
  "delayedData": true,
- "betfairCalls": 321,
+ "betfairCalls": 373,
  "errors": 0,
  "lastError": null,
  "lastErrorAt": null,
- "now": "2027-01-01T02:41:38.531Z"
+ "now": "2027-01-01T08:58:38.332Z"
 }

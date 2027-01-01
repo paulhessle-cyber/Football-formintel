@@ -1,8 +1,68 @@
 {
- "generated": "2027-01-01T02:41+00:00",
- "tagged": 44,
+ "generated": "2027-01-01T08:58+00:00",
+ "tagged": 50,
  "settled": 44,
  "matches": [
+  {
+   "date": "2027-01-01",
+   "home": "Barnsley",
+   "away": "Notts County",
+   "tags": "Barnsley (Ben Hamed Toure): doubt - in-form scorer - forced off v Burton 29/12 McGeehan in line - Sports Mole 30/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Blackpool",
+   "away": "Doncaster",
+   "tags": "Blackpool (Albie Morgan): suspended - regular midfielder - red card v Bradford 29/12 - Sports Mole 30/12 | Blackpool (Olly Casey): injury - first-choice CB out - hamstring v Huddersfield 26/12 - Sports Mole 30/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Bromley",
+   "away": "Stevenage",
+   "tags": "Bromley (Reece Oxford): doubt - regular CB - major doubt missed Oxford win with knock - Sports Mole 30/12 | Stevenage (Terry Taylor): suspended - regular midfielder - sent off at Wycombe 29/12 - Sports Mole 30/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Leyton Orient",
+   "away": "Oxford",
+   "tags": "Leyton Orient (Aaron Connolly): injury - regular forward out - withdrawn injured v Leicester 29/12 Dobra to start - Sports Mole 30/12 | Oxford (Mark Harris): suspended - starting striker - red card v Bromley 29/12 - Sports Mole 30/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Reading",
+   "away": "Milton Keynes Dons",
+   "tags": "Reading (Jack Marriott): injury - top scorer out - sidelined until March Brown leads line - Sports Mole 30/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Wycombe",
+   "away": "Leicester",
+   "tags": "Leicester (Warren O'Hora): injury - first-choice CB out - hurt v Leyton Orient 29/12 Okoli to replace - Sports Mole 30/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
   {
    "date": "2026-12-29",
    "home": "Reading",
@@ -445,13 +505,13 @@
   }
  ],
  "last_run": {
-  "run_utc": "2026-12-29T08:58",
-  "matches_checked": 27,
-  "previews_found": 9,
-  "tags_added": 4,
-  "note": "27 Tue 29th fixtures from predictions.json - 9 SM L1 previews - no L2 or NL previews - 1 Jan previews not out"
+  "run_utc": "2027-01-01T08:57",
+  "matches_checked": 36,
+  "previews_found": 8,
+  "tags_added": 9,
+  "note": "36 Fri 1st + Sat 2nd fixtures from predictions.json - 8 SM L1 previews - no L2 or NL or 2nd Jan previews"
  },
- "runs": 21,
+ "runs": 22,
  "moved_our_way_pct": 0.5,
  "capture": -0.07,
  "avg_shift_pts": 2.1
