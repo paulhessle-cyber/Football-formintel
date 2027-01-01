@@ -176,5 +176,77 @@
   "status": "lost",
   "profit": -1.0,
   "close_ev": -0.1889
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "multi",
+  "book": "Paddy Power",
+  "odds": 5.39,
+  "chance": 0.1799,
+  "legs": [
+   {
+    "div": "E2",
+    "league": "League One",
+    "date": "2027-01-01",
+    "time": "15:00",
+    "home": "Leyton Orient",
+    "away": "Oxford",
+    "sel": "a",
+    "label": "Oxford to win",
+    "price": 2.63,
+    "chance": 0.38
+   },
+   {
+    "div": "E3",
+    "league": "League Two",
+    "date": "2027-01-01",
+    "time": "15:00",
+    "home": "Accrington",
+    "away": "Shrewsbury",
+    "sel": "h",
+    "label": "Accrington to win",
+    "price": 2.05,
+    "chance": 0.4733
+   }
+  ],
+  "picked_at": "2027-01-01T02:41+00:00",
+  "version": "1.0",
+  "status": "open"
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "multi",
+  "book": "Paddy Power",
+  "odds": 5.4,
+  "chance": 0.1801,
+  "legs": [
+   {
+    "div": "EC",
+    "league": "National League",
+    "date": "2027-01-02",
+    "time": "15:00",
+    "home": "Boston Utd",
+    "away": "Eastleigh",
+    "sel": "h",
+    "label": "Boston Utd to win",
+    "price": 2.4,
+    "chance": 0.4229
+   },
+   {
+    "div": "E3",
+    "league": "League Two",
+    "date": "2027-01-02",
+    "time": "15:00",
+    "home": "Gillingham",
+    "away": "Exeter",
+    "sel": "h",
+    "label": "Gillingham to win",
+    "price": 2.25,
+    "chance": 0.4258
+   }
+  ],
+  "picked_at": "2027-01-01T02:41+00:00",
+  "version": "1.0",
+  "status": "open"
  }
 ]
