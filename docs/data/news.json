@@ -1,8 +1,28 @@
 {
- "generated": "2027-01-02T02:40+00:00",
- "tagged": 50,
+ "generated": "2027-01-02T08:58+00:00",
+ "tagged": 52,
  "settled": 44,
  "matches": [
+  {
+   "date": "2027-01-02",
+   "home": "Plymouth",
+   "away": "Luton",
+   "tags": "Luton (Liam Walsh): injury - key midfielder out - forced off at AFC Wimbledon expected to miss Donley in - Sports Mole 31/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Stockport",
+   "away": "Burton",
+   "tags": "Stockport (Kyron Gordon): suspended - first-choice CB - red card 1/1 Jobe to start - Sports Mole 31/12 | Stockport (Ryan Glover): suspended - regular defender - late red card 1/1 - Sports Mole 31/12",
+   "status": "open",
+   "result": null,
+   "shift": null,
+   "move": null
+  },
   {
    "date": "2027-01-01",
    "home": "Barnsley",
@@ -505,13 +525,13 @@
   }
  ],
  "last_run": {
-  "run_utc": "2027-01-01T08:57",
-  "matches_checked": 36,
-  "previews_found": 8,
-  "tags_added": 9,
-  "note": "36 Fri 1st + Sat 2nd fixtures from predictions.json - 8 SM L1 previews - no L2 or NL or 2nd Jan previews"
+  "run_utc": "2027-01-02T08:57",
+  "matches_checked": 17,
+  "previews_found": 3,
+  "tags_added": 3,
+  "note": "17 Sat 2nd fixtures from predictions.json and footballwebpages - 3 SM L1 previews - no SM L2 or NL previews - nothing else in window"
  },
- "runs": 22,
+ "runs": 23,
  "moved_our_way_pct": 0.5,
  "capture": -0.07,
  "avg_shift_pts": 2.1
