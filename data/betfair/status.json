@@ -29,14 +29,14 @@
   "English Sky Bet League 2"
  ],
  "firstDay": "2026-11-20",
- "days": 25,
- "marketsFollowed": 34,
- "awaitingResult": 0,
- "catalogueAt": "2027-01-02T09:27:11.181Z",
+ "days": 26,
+ "marketsFollowed": 36,
+ "awaitingResult": 2,
+ "catalogueAt": "2027-01-02T13:27:13.482Z",
  "delayedData": true,
- "betfairCalls": 746,
+ "betfairCalls": 832,
  "errors": 0,
  "lastError": null,
  "lastErrorAt": null,
- "now": "2027-01-02T09:34:06.771Z"
+ "now": "2027-01-02T13:41:09.992Z"
 }
