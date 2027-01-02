@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T13:41+00:00",
+ "generated": "2027-01-02T17:04+00:00",
  "min_odds": 5.0,
  "picks": {
   "2027-01-02": {
@@ -19,7 +19,8 @@
      "sel": "h",
      "label": "Boston Utd to win",
      "price": 2.4,
-     "chance": 0.4229
+     "chance": 0.4229,
+     "state": "lost"
     },
     {
      "div": "E3",
@@ -31,33 +32,37 @@
      "sel": "h",
      "label": "Gillingham to win",
      "price": 2.25,
-     "chance": 0.4258
+     "chance": 0.4258,
+     "state": "lost"
     }
    ],
    "picked_at": "2027-01-01T02:41+00:00",
    "version": "1.0",
-   "status": "open"
+   "status": "lost",
+   "profit": -1.0,
+   "close_ev": -0.1257
   }
  },
  "waiting": [
+  "2027-01-05",
   "2027-01-09"
  ],
  "stats": {
   "all": {
    "bets": 6,
-   "settled": 5,
+   "settled": 6,
    "won": 0,
-   "expected": 0.8,
-   "profit": -5.0,
-   "close_ev": -0.0777
+   "expected": 1.0,
+   "profit": -6.0,
+   "close_ev": -0.0873
   },
   "multi": {
    "bets": 5,
-   "settled": 4,
+   "settled": 5,
    "won": 0,
-   "expected": 0.7,
-   "profit": -4.0,
-   "close_ev": -0.0777
+   "expected": 0.9,
+   "profit": -5.0,
+   "close_ev": -0.0873
   },
   "same": {
    "bets": 1,
@@ -69,6 +74,46 @@
   }
  },
  "history": [
+  {
+   "date": "2027-01-02",
+   "kind": "multi",
+   "book": "Paddy Power",
+   "odds": 5.4,
+   "chance": 0.1801,
+   "legs": [
+    {
+     "div": "EC",
+     "league": "National League",
+     "date": "2027-01-02",
+     "time": "15:00",
+     "home": "Boston Utd",
+     "away": "Eastleigh",
+     "sel": "h",
+     "label": "Boston Utd to win",
+     "price": 2.4,
+     "chance": 0.4229,
+     "state": "lost"
+    },
+    {
+     "div": "E3",
+     "league": "League Two",
+     "date": "2027-01-02",
+     "time": "15:00",
+     "home": "Gillingham",
+     "away": "Exeter",
+     "sel": "h",
+     "label": "Gillingham to win",
+     "price": 2.25,
+     "chance": 0.4258,
+     "state": "lost"
+    }
+   ],
+   "picked_at": "2027-01-01T02:41+00:00",
+   "version": "1.0",
+   "status": "lost",
+   "profit": -1.0,
+   "close_ev": -0.1257
+  },
   {
    "date": "2027-01-01",
    "kind": "multi",
