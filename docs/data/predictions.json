@@ -1,6 +1,6 @@
 {
  "version": "1.0",
- "generated": "2027-01-01T18:28+00:00",
+ "generated": "2027-01-02T02:40+00:00",
  "model_fitted_to": "2026-12-31",
  "min_edge": 0.05,
  "error": null,
@@ -10,7 +10,7 @@
  },
  "betfair": {
   "error": null,
-  "fetched": 172,
+  "fetched": 149,
   "no_betfair_match": [],
   "fixtures_from_betfair": 0
  },
@@ -22,2358 +22,6 @@
   "EC": 1.181
  },
  "fixtures": [
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "AFC Wimbledon",
-   "away": "Peterboro",
-   "xg": {
-    "home": 1.33,
-    "away": 1.52
-   },
-   "xg_model": {
-    "home": 1.33,
-    "away": 1.36
-   },
-   "xg_base": {
-    "home": 1.33,
-    "away": 1.36
-   },
-   "prob": {
-    "h": 0.316,
-    "d": 0.257,
-    "a": 0.427,
-    "o25": 0.563,
-    "u25": 0.437
-   },
-   "prob_base": {
-    "h": 0.358,
-    "d": 0.267,
-    "a": 0.375
-   },
-   "prob_model": {
-    "h": 0.358,
-    "d": 0.267,
-    "a": 0.375,
-    "o25": 0.505,
-    "u25": 0.495
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.316,
-    "d": 0.257,
-    "a": 0.427
-   },
-   "fair": {
-    "h": 3.17,
-    "d": 3.89,
-    "a": 2.34,
-    "o25": 1.78,
-    "u25": 2.29
-   },
-   "odds": {
-    "h": 3.0,
-    "d": 3.75,
-    "a": 2.25,
-    "o25": 1.7,
-    "u25": 2.1
-   },
-   "book": {
-    "h": "Bet365",
-    "d": "Sky Bet",
-    "a": "Bet365",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 3.0,
-    "d": 3.75,
-    "a": 2.3,
-    "o25": 1.7,
-    "u25": 2.15
-   },
-   "min_odds": {
-    "h": 3.33,
-    "d": 4.09,
-    "a": 2.46,
-    "o25": 1.86,
-    "u25": 2.4
-   },
-   "edge": {
-    "h": -0.053,
-    "d": -0.036,
-    "a": -0.039,
-    "o25": -0.042,
-    "u25": -0.083
-   },
-   "ah_market": {
-    "line": 0.25,
-    "home_odds": 1.88,
-    "away_odds": 1.98,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 1.95,
-    "away_fair": 2.06,
-    "home_edge": -0.03,
-    "away_edge": -0.032
-   },
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.2928,
-     0.264,
-     0.4433
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833131,
-    "at": 1798815571613,
-    "move": -0.1505,
-    "mt": 6959,
-    "over": 0.5608
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Barnsley",
-   "away": "Notts County",
-   "xg": {
-    "home": 1.37,
-    "away": 1.43
-   },
-   "xg_model": {
-    "home": 1.27,
-    "away": 1.35
-   },
-   "xg_base": {
-    "home": 1.3,
-    "away": 1.35
-   },
-   "prob": {
-    "h": 0.354,
-    "d": 0.264,
-    "a": 0.382,
-    "o25": 0.555,
-    "u25": 0.445
-   },
-   "prob_base": {
-    "h": 0.354,
-    "d": 0.269,
-    "a": 0.377
-   },
-   "prob_model": {
-    "h": 0.345,
-    "d": 0.271,
-    "a": 0.384,
-    "o25": 0.488,
-    "u25": 0.512
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.363,
-    "d": 0.262,
-    "a": 0.375
-   },
-   "fair": {
-    "h": 2.82,
-    "d": 3.79,
-    "a": 2.62,
-    "o25": 1.8,
-    "u25": 2.25
-   },
-   "odds": {
-    "h": 2.63,
-    "d": 3.6,
-    "a": 2.55,
-    "o25": 1.7,
-    "u25": 2.1
-   },
-   "book": {
-    "h": "Paddy Power",
-    "d": "Sky Bet",
-    "a": "Bet365",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 2.7,
-    "d": 3.65,
-    "a": 2.55,
-    "o25": 1.7,
-    "u25": 2.2
-   },
-   "min_odds": {
-    "h": 2.96,
-    "d": 3.98,
-    "a": 2.75,
-    "o25": 1.89,
-    "u25": 2.36
-   },
-   "edge": {
-    "h": -0.068,
-    "d": -0.051,
-    "a": -0.026,
-    "o25": -0.056,
-    "u25": -0.066
-   },
-   "ah_market": {
-    "line": 0.0,
-    "home_odds": 1.98,
-    "away_odds": 1.88,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 2.1,
-    "away_fair": 1.91,
-    "home_edge": -0.042,
-    "away_edge": -0.011
-   },
-   "news": [
-    "Barnsley (Ben Hamed Toure): doubt - in-form scorer - forced off v Burton 29/12 McGeehan in line - Sports Mole 30/12"
-   ],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.2863,
-     0.2688,
-     0.4449
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833131,
-    "at": 1798815721642,
-    "move": -0.1586,
-    "mt": 11358,
-    "over": 0.5219
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Blackpool",
-   "away": "Doncaster",
-   "xg": {
-    "home": 1.29,
-    "away": 1.57
-   },
-   "xg_model": {
-    "home": 1.3,
-    "away": 1.43
-   },
-   "xg_base": {
-    "home": 1.34,
-    "away": 1.38
-   },
-   "prob": {
-    "h": 0.299,
-    "d": 0.258,
-    "a": 0.443,
-    "o25": 0.563,
-    "u25": 0.437
-   },
-   "prob_base": {
-    "h": 0.359,
-    "d": 0.266,
-    "a": 0.375
-   },
-   "prob_model": {
-    "h": 0.338,
-    "d": 0.264,
-    "a": 0.398,
-    "o25": 0.514,
-    "u25": 0.486
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.319,
-    "d": 0.261,
-    "a": 0.42
-   },
-   "fair": {
-    "h": 3.35,
-    "d": 3.87,
-    "a": 2.26,
-    "o25": 1.78,
-    "u25": 2.29
-   },
-   "odds": {
-    "h": 3.0,
-    "d": 3.6,
-    "a": 2.3,
-    "o25": 1.7,
-    "u25": 2.1
-   },
-   "book": {
-    "h": "Bet365",
-    "d": "bwin",
-    "a": "Paddy Power",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 3.1,
-    "d": 3.6,
-    "a": 2.3,
-    "o25": 1.7,
-    "u25": 2.12
-   },
-   "min_odds": {
-    "h": 3.51,
-    "d": 4.07,
-    "a": 2.37,
-    "o25": 1.87,
-    "u25": 2.4
-   },
-   "edge": {
-    "h": -0.104,
-    "d": -0.07,
-    "a": 0.019,
-    "o25": -0.043,
-    "u25": -0.082
-   },
-   "ah_market": {
-    "line": 0.25,
-    "home_odds": 1.85,
-    "away_odds": 2.0,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 2.01,
-    "away_fair": 1.99,
-    "home_edge": -0.07,
-    "away_edge": 0.006
-   },
-   "news": [
-    "Blackpool (Albie Morgan): suspended - regular midfielder - red card v Bradford 29/12 - Sports Mole 30/12",
-    "Blackpool (Olly Casey): injury - first-choice CB out - hamstring v Huddersfield 26/12 - Sports Mole 30/12"
-   ],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.3084,
-     0.269,
-     0.4226
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833176,
-    "at": 1798816321725,
-    "move": -0.1142,
-    "mt": 19313,
-    "over": 0.5417
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Bromley",
-   "away": "Stevenage",
-   "xg": {
-    "home": 1.13,
-    "away": 1.35
-   },
-   "xg_model": {
-    "home": 1.08,
-    "away": 1.28
-   },
-   "xg_base": {
-    "home": 1.05,
-    "away": 1.26
-   },
-   "prob": {
-    "h": 0.309,
-    "d": 0.275,
-    "a": 0.416,
-    "o25": 0.468,
-    "u25": 0.532
-   },
-   "prob_base": {
-    "h": 0.304,
-    "d": 0.29,
-    "a": 0.406
-   },
-   "prob_model": {
-    "h": 0.308,
-    "d": 0.287,
-    "a": 0.406,
-    "o25": 0.42,
-    "u25": 0.58
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.305,
-    "d": 0.279,
-    "a": 0.416
-   },
-   "fair": {
-    "h": 3.23,
-    "d": 3.64,
-    "a": 2.41,
-    "o25": 2.14,
-    "u25": 1.88
-   },
-   "odds": {
-    "h": 3.2,
-    "d": 3.5,
-    "a": 2.3,
-    "o25": 2.08,
-    "u25": 1.73
-   },
-   "book": {
-    "h": "Bet365",
-    "d": "Sky Bet",
-    "a": "Bet365",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 3.2,
-    "d": 3.5,
-    "a": 2.33,
-    "o25": 2.1,
-    "u25": 1.75
-   },
-   "min_odds": {
-    "h": 3.39,
-    "d": 3.82,
-    "a": 2.53,
-    "o25": 2.24,
-    "u25": 1.97
-   },
-   "edge": {
-    "h": -0.01,
-    "d": -0.038,
-    "a": -0.044,
-    "o25": -0.027,
-    "u25": -0.08
-   },
-   "ah_market": {
-    "line": 0.25,
-    "home_odds": 1.85,
-    "away_odds": 2.0,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 1.92,
-    "away_fair": 2.09,
-    "home_edge": -0.032,
-    "away_edge": -0.036
-   },
-   "news": [
-    "Bromley (Reece Oxford): doubt - regular CB - major doubt missed Oxford win with knock - Sports Mole 30/12",
-    "Stevenage (Terry Taylor): suspended - regular midfielder - sent off at Wycombe 29/12 - Sports Mole 30/12"
-   ],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.3172,
-     0.3028,
-     0.38
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833131,
-    "at": 1798815721642,
-    "move": -0.0628,
-    "mt": 23052,
-    "over": 0.4134
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Leyton Orient",
-   "away": "Oxford",
-   "xg": {
-    "home": 1.33,
-    "away": 1.38
-   },
-   "xg_model": {
-    "home": 1.22,
-    "away": 1.34
-   },
-   "xg_base": {
-    "home": 1.25,
-    "away": 1.41
-   },
-   "prob": {
-    "h": 0.36,
-    "d": 0.27,
-    "a": 0.37,
-    "o25": 0.528,
-    "u25": 0.472
-   },
-   "prob_base": {
-    "h": 0.329,
-    "d": 0.268,
-    "a": 0.403
-   },
-   "prob_model": {
-    "h": 0.333,
-    "d": 0.275,
-    "a": 0.393,
-    "o25": 0.471,
-    "u25": 0.529
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.357,
-    "d": 0.263,
-    "a": 0.38
-   },
-   "fair": {
-    "h": 2.77,
-    "d": 3.71,
-    "a": 2.7,
-    "o25": 1.89,
-    "u25": 2.12
-   },
-   "odds": {
-    "h": 2.65,
-    "d": 3.5,
-    "a": 2.63,
-    "o25": 1.73,
-    "u25": 2.08
-   },
-   "book": {
-    "h": "bwin",
-    "d": "bwin",
-    "a": "Paddy Power",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 2.71,
-    "d": 3.6,
-    "a": 2.63,
-    "o25": 1.73,
-    "u25": 2.1
-   },
-   "min_odds": {
-    "h": 2.91,
-    "d": 3.89,
-    "a": 2.84,
-    "o25": 1.99,
-    "u25": 2.22
-   },
-   "edge": {
-    "h": -0.045,
-    "d": -0.055,
-    "a": -0.028,
-    "o25": -0.087,
-    "u25": -0.018
-   },
-   "ah_market": {
-    "line": 0.0,
-    "home_odds": 1.98,
-    "away_odds": 1.88,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 2.03,
-    "away_fair": 1.97,
-    "home_edge": -0.017,
-    "away_edge": -0.034
-   },
-   "news": [
-    "Leyton Orient (Aaron Connolly): injury - regular forward out - withdrawn injured v Leicester 29/12 Dobra to start - Sports Mole 30/12",
-    "Oxford (Mark Harris): suspended - starting striker - red card v Bromley 29/12 - Sports Mole 30/12"
-   ],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.3339,
-     0.2789,
-     0.3872
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833176,
-    "at": 1798815721693,
-    "move": -0.0533,
-    "mt": 28726,
-    "over": 0.5599
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Reading",
-   "away": "Milton Keynes Dons",
-   "xg": {
-    "home": 1.69,
-    "away": 1.21
-   },
-   "xg_model": {
-    "home": 1.54,
-    "away": 1.34
-   },
-   "xg_base": {
-    "home": 1.64,
-    "away": 1.34
-   },
-   "prob": {
-    "h": 0.499,
-    "d": 0.252,
-    "a": 0.249,
-    "o25": 0.554,
-    "u25": 0.446
-   },
-   "prob_base": {
-    "h": 0.441,
-    "d": 0.249,
-    "a": 0.311
-   },
-   "prob_model": {
-    "h": 0.417,
-    "d": 0.255,
-    "a": 0.328,
-    "o25": 0.55,
-    "u25": 0.45
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.523,
-    "d": 0.243,
-    "a": 0.234
-   },
-   "fair": {
-    "h": 2.01,
-    "d": 3.97,
-    "a": 4.01,
-    "o25": 1.81,
-    "u25": 2.24
-   },
-   "odds": {
-    "h": 1.85,
-    "d": 3.8,
-    "a": 4.2,
-    "o25": 1.67,
-    "u25": 2.15
-   },
-   "book": {
-    "h": "Paddy Power",
-    "d": "bwin",
-    "a": "Bet365",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 1.88,
-    "d": 3.9,
-    "a": 4.2,
-    "o25": 1.67,
-    "u25": 2.25
-   },
-   "min_odds": {
-    "h": 2.11,
-    "d": 4.17,
-    "a": 4.21,
-    "o25": 1.9,
-    "u25": 2.35
-   },
-   "edge": {
-    "h": -0.078,
-    "d": -0.042,
-    "a": 0.048,
-    "o25": -0.076,
-    "u25": -0.04
-   },
-   "ah_market": {
-    "line": -0.5,
-    "home_odds": 1.85,
-    "away_odds": 2.0,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 2.01,
-    "away_fair": 1.99,
-    "home_edge": -0.081,
-    "away_edge": 0.006
-   },
-   "news": [
-    "Reading (Jack Marriott): injury - top scorer out - sidelined until March Brown leads line - Sports Mole 30/12"
-   ],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.4643,
-     0.2751,
-     0.2606
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833131,
-    "at": 1798815571613,
-    "move": 0.2037,
-    "mt": 17024,
-    "over": 0.5477
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Sheffield Weds",
-   "away": "Huddersfield",
-   "xg": {
-    "home": 1.26,
-    "away": 1.62
-   },
-   "xg_model": {
-    "home": 1.24,
-    "away": 1.57
-   },
-   "xg_base": {
-    "home": 1.24,
-    "away": 1.57
-   },
-   "prob": {
-    "h": 0.291,
-    "d": 0.253,
-    "a": 0.456,
-    "o25": 0.56,
-    "u25": 0.44
-   },
-   "prob_base": {
-    "h": 0.296,
-    "d": 0.257,
-    "a": 0.447
-   },
-   "prob_model": {
-    "h": 0.296,
-    "d": 0.257,
-    "a": 0.447,
-    "o25": 0.532,
-    "u25": 0.468
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.291,
-    "d": 0.253,
-    "a": 0.456
-   },
-   "fair": {
-    "h": 3.43,
-    "d": 3.96,
-    "a": 2.19,
-    "o25": 1.79,
-    "u25": 2.27
-   },
-   "odds": {
-    "h": 3.2,
-    "d": 3.75,
-    "a": 2.1,
-    "o25": 1.7,
-    "u25": 2.1
-   },
-   "book": {
-    "h": "Bet365",
-    "d": "Sky Bet",
-    "a": "bwin",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 3.35,
-    "d": 3.75,
-    "a": 2.15,
-    "o25": 1.7,
-    "u25": 2.2
-   },
-   "min_odds": {
-    "h": 3.6,
-    "d": 4.16,
-    "a": 2.3,
-    "o25": 1.88,
-    "u25": 2.39
-   },
-   "edge": {
-    "h": -0.068,
-    "d": -0.053,
-    "a": -0.042,
-    "o25": -0.048,
-    "u25": -0.076
-   },
-   "ah_market": {
-    "line": 0.25,
-    "home_odds": 2.03,
-    "away_odds": 1.83,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 2.09,
-    "away_fair": 1.92,
-    "home_edge": -0.024,
-    "away_edge": -0.041
-   },
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.3441,
-     0.2708,
-     0.3851
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833131,
-    "at": 1798815571613,
-    "move": -0.041,
-    "mt": 10052,
-    "over": 0.5521
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Wigan",
-   "away": "Bradford",
-   "xg": {
-    "home": 1.01,
-    "away": 1.27
-   },
-   "xg_model": {
-    "home": 0.89,
-    "away": 1.11
-   },
-   "xg_base": {
-    "home": 0.89,
-    "away": 1.11
-   },
-   "prob": {
-    "h": 0.295,
-    "d": 0.28,
-    "a": 0.425,
-    "o25": 0.436,
-    "u25": 0.564
-   },
-   "prob_base": {
-    "h": 0.284,
-    "d": 0.316,
-    "a": 0.4
-   },
-   "prob_model": {
-    "h": 0.284,
-    "d": 0.316,
-    "a": 0.4,
-    "o25": 0.321,
-    "u25": 0.679
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.295,
-    "d": 0.28,
-    "a": 0.425
-   },
-   "fair": {
-    "h": 3.39,
-    "d": 3.57,
-    "a": 2.35,
-    "o25": 2.29,
-    "u25": 1.77
-   },
-   "odds": {
-    "h": 3.25,
-    "d": 3.4,
-    "a": 2.25,
-    "o25": 2.15,
-    "u25": 1.67
-   },
-   "book": {
-    "h": "Paddy Power",
-    "d": "Bet365",
-    "a": "Paddy Power",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 3.35,
-    "d": 3.4,
-    "a": 2.25,
-    "o25": 2.15,
-    "u25": 1.7
-   },
-   "min_odds": {
-    "h": 3.56,
-    "d": 3.74,
-    "a": 2.47,
-    "o25": 2.41,
-    "u25": 1.86
-   },
-   "edge": {
-    "h": -0.042,
-    "d": -0.046,
-    "a": -0.044,
-    "o25": -0.062,
-    "u25": -0.059
-   },
-   "ah_market": {
-    "line": 0.25,
-    "home_odds": 1.93,
-    "away_odds": 1.93,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 1.99,
-    "away_fair": 2.01,
-    "home_edge": -0.025,
-    "away_edge": -0.035
-   },
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.2922,
-     0.2839,
-     0.4239
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833176,
-    "at": 1798815721693,
-    "move": -0.1317,
-    "mt": 9779,
-    "over": 0.4479
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E2",
-   "league": "League One",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Wycombe",
-   "away": "Leicester",
-   "xg": {
-    "home": 1.5,
-    "away": 1.64
-   },
-   "xg_model": {
-    "home": 1.54,
-    "away": 1.49
-   },
-   "xg_base": {
-    "home": 1.48,
-    "away": 1.49
-   },
-   "prob": {
-    "h": 0.331,
-    "d": 0.252,
-    "a": 0.416,
-    "o25": 0.62,
-    "u25": 0.38
-   },
-   "prob_base": {
-    "h": 0.372,
-    "d": 0.252,
-    "a": 0.375
-   },
-   "prob_model": {
-    "h": 0.387,
-    "d": 0.249,
-    "a": 0.364,
-    "o25": 0.583,
-    "u25": 0.417
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.318,
-    "d": 0.255,
-    "a": 0.428
-   },
-   "fair": {
-    "h": 3.02,
-    "d": 3.96,
-    "a": 2.4,
-    "o25": 1.61,
-    "u25": 2.63
-   },
-   "odds": {
-    "h": 3.1,
-    "d": 3.75,
-    "a": 2.2,
-    "o25": 1.6,
-    "u25": 2.3
-   },
-   "book": {
-    "h": "Bet365",
-    "d": "Sky Bet",
-    "a": "Betfred",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 3.1,
-    "d": 3.75,
-    "a": 2.3,
-    "o25": 1.6,
-    "u25": 2.4
-   },
-   "min_odds": {
-    "h": 3.17,
-    "d": 4.16,
-    "a": 2.52,
-    "o25": 1.69,
-    "u25": 2.76
-   },
-   "edge": {
-    "h": 0.027,
-    "d": -0.053,
-    "a": -0.084,
-    "o25": -0.008,
-    "u25": -0.126
-   },
-   "ah_market": {
-    "line": 0.25,
-    "home_odds": 1.9,
-    "away_odds": 1.95,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 1.9,
-    "away_fair": 2.12,
-    "home_edge": 0.001,
-    "away_edge": -0.068
-   },
-   "news": [
-    "Leicester (Warren O'Hora): injury - first-choice CB out - hurt v Leyton Orient 29/12 Okoli to replace - Sports Mole 30/12"
-   ],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.3436,
-     0.2532,
-     0.4032
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833131,
-    "at": 1798815721642,
-    "move": -0.0596,
-    "mt": 9368,
-    "over": 0.6062
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Accrington",
-   "away": "Shrewsbury",
-   "xg": {
-    "home": 1.51,
-    "away": 1.06
-   },
-   "xg_model": {
-    "home": 1.52,
-    "away": 1.09
-   },
-   "xg_base": {
-    "home": 1.52,
-    "away": 1.09
-   },
-   "prob": {
-    "h": 0.473,
-    "d": 0.269,
-    "a": 0.258,
-    "o25": 0.47,
-    "u25": 0.53
-   },
-   "prob_base": {
-    "h": 0.467,
-    "d": 0.265,
-    "a": 0.268
-   },
-   "prob_model": {
-    "h": 0.467,
-    "d": 0.265,
-    "a": 0.268,
-    "o25": 0.482,
-    "u25": 0.518
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.473,
-    "d": 0.269,
-    "a": 0.258
-   },
-   "fair": {
-    "h": 2.11,
-    "d": 3.72,
-    "a": 3.88,
-    "o25": 2.13,
-    "u25": 1.89
-   },
-   "odds": {
-    "h": 2.05,
-    "d": 3.5,
-    "a": 3.6,
-    "o25": 2.0,
-    "u25": 1.8
-   },
-   "book": {
-    "h": "Paddy Power",
-    "d": "Bet365",
-    "a": "Bet365",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 2.05,
-    "d": 3.5,
-    "a": 3.6,
-    "o25": 2.0,
-    "u25": 1.83
-   },
-   "min_odds": {
-    "h": 2.22,
-    "d": 3.91,
-    "a": 4.07,
-    "o25": 2.23,
-    "u25": 1.98
-   },
-   "edge": {
-    "h": -0.03,
-    "d": -0.06,
-    "a": -0.071,
-    "o25": -0.06,
-    "u25": -0.046
-   },
-   "ah_market": {
-    "line": -0.25,
-    "home_odds": 1.7,
-    "away_odds": 2.1,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 1.81,
-    "away_fair": 2.23,
-    "home_edge": -0.055,
-    "away_edge": -0.049
-   },
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.4398,
-     0.283,
-     0.2771
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833131,
-    "at": 1798815721642,
-    "move": 0.1627,
-    "mt": 6575,
-    "over": 0.4634
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Colchester",
-   "away": "Rotherham",
-   "xg": {
-    "home": 1.41,
-    "away": 1.17
-   },
-   "xg_model": {
-    "home": 1.54,
-    "away": 1.09
-   },
-   "xg_base": {
-    "home": 1.54,
-    "away": 1.09
-   },
-   "prob": {
-    "h": 0.403,
-    "d": 0.283,
-    "a": 0.315,
-    "o25": 0.473,
-    "u25": 0.527
-   },
-   "prob_base": {
-    "h": 0.472,
-    "d": 0.263,
-    "a": 0.265
-   },
-   "prob_model": {
-    "h": 0.472,
-    "d": 0.263,
-    "a": 0.265,
-    "o25": 0.487,
-    "u25": 0.513
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.403,
-    "d": 0.283,
-    "a": 0.315
-   },
-   "fair": {
-    "h": 2.48,
-    "d": 3.54,
-    "a": 3.18,
-    "o25": 2.11,
-    "u25": 1.9
-   },
-   "odds": {
-    "h": 2.38,
-    "d": 3.3,
-    "a": 3.0,
-    "o25": 2.0,
-    "u25": 1.8
-   },
-   "book": {
-    "h": "Paddy Power",
-    "d": "Bet365",
-    "a": "Bet365",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 2.4,
-    "d": 3.4,
-    "a": 3.0,
-    "o25": 2.0,
-    "u25": 1.83
-   },
-   "min_odds": {
-    "h": 2.61,
-    "d": 3.72,
-    "a": 3.34,
-    "o25": 2.22,
-    "u25": 1.99
-   },
-   "edge": {
-    "h": -0.042,
-    "d": -0.068,
-    "a": -0.056,
-    "o25": -0.054,
-    "u25": -0.052
-   },
-   "ah_market": {
-    "line": -0.25,
-    "home_odds": 2.05,
-    "away_odds": 1.8,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 2.14,
-    "away_fair": 1.88,
-    "home_edge": -0.036,
-    "away_edge": -0.035
-   },
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.3873,
-     0.2833,
-     0.3294
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833131,
-    "at": 1798813921388,
-    "move": 0.0579,
-    "mt": 4402,
-    "over": 0.4657
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Crewe",
-   "away": "Oldham",
-   "xg": {
-    "home": 1.39,
-    "away": 1.26
-   },
-   "xg_model": {
-    "home": 1.21,
-    "away": 1.17
-   },
-   "xg_base": {
-    "home": 1.21,
-    "away": 1.17
-   },
-   "prob": {
-    "h": 0.401,
-    "d": 0.27,
-    "a": 0.329,
-    "o25": 0.529,
-    "u25": 0.471
-   },
-   "prob_base": {
-    "h": 0.366,
-    "d": 0.287,
-    "a": 0.346
-   },
-   "prob_model": {
-    "h": 0.366,
-    "d": 0.287,
-    "a": 0.346,
-    "o25": 0.424,
-    "u25": 0.576
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.401,
-    "d": 0.27,
-    "a": 0.329
-   },
-   "fair": {
-    "h": 2.49,
-    "d": 3.7,
-    "a": 3.04,
-    "o25": 1.89,
-    "u25": 2.12
-   },
-   "odds": {
-    "h": 2.45,
-    "d": 3.4,
-    "a": 2.8,
-    "o25": 1.8,
-    "u25": 2.0
-   },
-   "book": {
-    "h": "Paddy Power",
-    "d": "BetVictor",
-    "a": "Bet365",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 2.45,
-    "d": 3.6,
-    "a": 3.0,
-    "o25": 1.8,
-    "u25": 2.05
-   },
-   "min_odds": {
-    "h": 2.62,
-    "d": 3.89,
-    "a": 3.19,
-    "o25": 1.99,
-    "u25": 2.23
-   },
-   "edge": {
-    "h": -0.018,
-    "d": -0.082,
-    "a": -0.078,
-    "o25": -0.048,
-    "u25": -0.058
-   },
-   "ah_market": {
-    "line": 0.0,
-    "home_odds": 1.78,
-    "away_odds": 2.1,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 1.8,
-    "away_fair": 2.25,
-    "home_edge": -0.008,
-    "away_edge": -0.049
-   },
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.364,
-     0.2933,
-     0.3427
-    ],
-    "first": [
-     0.3717,
-     0.2566,
-     0.3717
-    ],
-    "first_at": 1798362833131,
-    "at": 1798815721642,
-    "move": 0.0213,
-    "mt": 11704,
-    "over": 0.4907
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Grimsby",
-   "away": "Tranmere",
-   "xg": {
-    "home": 1.92,
-    "away": 1.13
-   },
-   "xg_model": {
-    "home": 1.8,
-    "away": 1.08
-   },
-   "xg_base": {
-    "home": 1.8,
-    "away": 1.08
-   },
-   "prob": {
-    "h": 0.556,
-    "d": 0.229,
-    "a": 0.215,
-    "o25": 0.614,
-    "u25": 0.386
-   },
-   "prob_base": {
-    "h": 0.539,
-    "d": 0.239,
-    "a": 0.222
-   },
-   "prob_model": {
-    "h": 0.539,
-    "d": 0.239,
-    "a": 0.222,
-    "o25": 0.548,
-    "u25": 0.452
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.556,
-    "d": 0.229,
-    "a": 0.215
-   },
-   "fair": {
-    "h": 1.8,
-    "d": 4.37,
-    "a": 4.64,
-    "o25": 1.63,
-    "u25": 2.59
-   },
-   "odds": {
-    "h": 1.75,
-    "d": 4.2,
-    "a": 4.5,
-    "o25": 1.57,
-    "u25": 2.35
-   },
-   "book": {
-    "h": "Paddy Power",
-    "d": "Sky Bet",
-    "a": "Bet365",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 1.75,
-    "d": 4.2,
-    "a": 4.5,
-    "o25": 1.58,
-    "u25": 2.4
-   },
-   "min_odds": {
-    "h": 1.89,
-    "d": 4.59,
-    "a": 4.87,
-    "o25": 1.71,
-    "u25": 2.72
-   },
-   "edge": {
-    "h": -0.027,
-    "d": -0.04,
-    "a": -0.031,
-    "o25": -0.036,
-    "u25": -0.092
-   },
-   "ah_market": {
-    "line": -0.75,
-    "home_odds": 1.95,
-    "away_odds": 1.9,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 2.03,
-    "away_fair": 1.97,
-    "home_edge": -0.035,
-    "away_edge": -0.032
-   },
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.5646,
-     0.2295,
-     0.2058
-    ],
-    "first": [
-     0.3717,
-     0.2566,
-     0.3717
-    ],
-    "first_at": 1798362833176,
-    "at": 1798815571656,
-    "move": 0.3588,
-    "mt": 7970,
-    "over": 0.6275
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Newport County",
-   "away": "Barnet",
-   "xg": {
-    "home": 1.23,
-    "away": 1.44
-   },
-   "xg_model": {
-    "home": 1.12,
-    "away": 1.47
-   },
-   "xg_base": {
-    "home": 1.12,
-    "away": 1.47
-   },
-   "prob": {
-    "h": 0.329,
-    "d": 0.268,
-    "a": 0.403,
-    "o25": 0.514,
-    "u25": 0.486
-   },
-   "prob_base": {
-    "h": 0.284,
-    "d": 0.269,
-    "a": 0.448
-   },
-   "prob_model": {
-    "h": 0.284,
-    "d": 0.269,
-    "a": 0.448,
-    "o25": 0.477,
-    "u25": 0.523
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.329,
-    "d": 0.268,
-    "a": 0.403
-   },
-   "fair": {
-    "h": 3.04,
-    "d": 3.73,
-    "a": 2.48,
-    "o25": 1.95,
-    "u25": 2.06
-   },
-   "odds": {
-    "h": 2.88,
-    "d": 3.5,
-    "a": 2.38,
-    "o25": 1.85,
-    "u25": 1.95
-   },
-   "book": {
-    "h": "Bet365",
-    "d": "Sky Bet",
-    "a": "BetVictor",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 2.9,
-    "d": 3.6,
-    "a": 2.38,
-    "o25": 1.85,
-    "u25": 1.95
-   },
-   "min_odds": {
-    "h": 3.2,
-    "d": 3.92,
-    "a": 2.6,
-    "o25": 2.04,
-    "u25": 2.16
-   },
-   "edge": {
-    "h": -0.054,
-    "d": -0.062,
-    "a": -0.04,
-    "o25": -0.049,
-    "u25": -0.052
-   },
-   "ah_market": {
-    "line": 0.0,
-    "home_odds": 2.1,
-    "away_odds": 1.7,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 2.22,
-    "away_fair": 1.82,
-    "home_edge": -0.041,
-    "away_edge": -0.047
-   },
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.3423,
-     0.2845,
-     0.3732
-    ],
-    "first": [
-     0.3717,
-     0.2566,
-     0.3717
-    ],
-    "first_at": 1798362833131,
-    "at": 1798815721642,
-    "move": -0.0309,
-    "mt": 4884,
-    "over": 0.5154
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Port Vale",
-   "away": "Fleetwood Town",
-   "xg": {
-    "home": 1.37,
-    "away": 1.0
-   },
-   "xg_model": {
-    "home": 1.17,
-    "away": 1.0
-   },
-   "xg_base": {
-    "home": 1.17,
-    "away": 1.0
-   },
-   "prob": {
-    "h": 0.468,
-    "d": 0.273,
-    "a": 0.259,
-    "o25": 0.45,
-    "u25": 0.55
-   },
-   "prob_base": {
-    "h": 0.39,
-    "d": 0.302,
-    "a": 0.308
-   },
-   "prob_model": {
-    "h": 0.39,
-    "d": 0.302,
-    "a": 0.308,
-    "o25": 0.37,
-    "u25": 0.63
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.468,
-    "d": 0.273,
-    "a": 0.259
-   },
-   "fair": {
-    "h": 2.14,
-    "d": 3.67,
-    "a": 3.86,
-    "o25": 2.22,
-    "u25": 1.82
-   },
-   "odds": {
-    "h": 2.05,
-    "d": 3.5,
-    "a": 3.6,
-    "o25": 2.08,
-    "u25": 1.73
-   },
-   "book": {
-    "h": "Bet365",
-    "d": "Sky Bet",
-    "a": "Paddy Power",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 2.05,
-    "d": 3.5,
-    "a": 3.7,
-    "o25": 2.1,
-    "u25": 1.75
-   },
-   "min_odds": {
-    "h": 2.24,
-    "d": 3.85,
-    "a": 4.05,
-    "o25": 2.33,
-    "u25": 1.91
-   },
-   "edge": {
-    "h": -0.041,
-    "d": -0.045,
-    "a": -0.067,
-    "o25": -0.064,
-    "u25": -0.048
-   },
-   "ah_market": {
-    "line": -0.5,
-    "home_odds": 2.05,
-    "away_odds": 1.8,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 2.18,
-    "away_fair": 1.85,
-    "home_edge": -0.058,
-    "away_edge": -0.027
-   },
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.4636,
-     0.2843,
-     0.2521
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833131,
-    "at": 1798815571613,
-    "move": 0.2115,
-    "mt": 4477,
-    "over": 0.4462
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Rochdale",
-   "away": "Chesterfield",
-   "xg": {
-    "home": 1.06,
-    "away": 1.87
-   },
-   "xg_model": {
-    "home": 1.21,
-    "away": 1.45
-   },
-   "xg_base": {
-    "home": 1.21,
-    "away": 1.45
-   },
-   "prob": {
-    "h": 0.177,
-    "d": 0.211,
-    "a": 0.612,
-    "o25": 0.597,
-    "u25": 0.403
-   },
-   "prob_base": {
-    "h": 0.312,
-    "d": 0.266,
-    "a": 0.422
-   },
-   "prob_model": {
-    "h": 0.312,
-    "d": 0.266,
-    "a": 0.422,
-    "o25": 0.498,
-    "u25": 0.502
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.177,
-    "d": 0.211,
-    "a": 0.612
-   },
-   "fair": {
-    "h": 5.65,
-    "d": 4.73,
-    "a": 1.63,
-    "o25": 1.68,
-    "u25": 2.48
-   },
-   "odds": {
-    "h": 5.0,
-    "d": 4.5,
-    "a": 1.57,
-    "o25": 1.6,
-    "u25": 2.3
-   },
-   "book": {
-    "h": "Bet365",
-    "d": "Sky Bet",
-    "a": "Bet365",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 5.0,
-    "d": 4.5,
-    "a": 1.6,
-    "o25": 1.62,
-    "u25": 2.38
-   },
-   "min_odds": {
-    "h": 5.94,
-    "d": 4.97,
-    "a": 1.72,
-    "o25": 1.76,
-    "u25": 2.6
-   },
-   "edge": {
-    "h": -0.115,
-    "d": -0.048,
-    "a": -0.04,
-    "o25": -0.046,
-    "u25": -0.072
-   },
-   "ah_market": {
-    "line": 1.0,
-    "home_odds": 1.85,
-    "away_odds": 2.0,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 1.91,
-    "away_fair": 2.1,
-    "home_edge": -0.021,
-    "away_edge": -0.033
-   },
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.1789,
-     0.2201,
-     0.6009
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833131,
-    "at": 1798815571613,
-    "move": -0.422,
-    "mt": 8056,
-    "over": 0.5962
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Swindon",
-   "away": "Crawley Town",
-   "xg": {
-    "home": 1.67,
-    "away": 1.19
-   },
-   "xg_model": {
-    "home": 1.59,
-    "away": 1.29
-   },
-   "xg_base": {
-    "home": 1.59,
-    "away": 1.29
-   },
-   "prob": {
-    "h": 0.489,
-    "d": 0.256,
-    "a": 0.255,
-    "o25": 0.542,
-    "u25": 0.458
-   },
-   "prob_base": {
-    "h": 0.441,
-    "d": 0.254,
-    "a": 0.305
-   },
-   "prob_model": {
-    "h": 0.441,
-    "d": 0.254,
-    "a": 0.305,
-    "o25": 0.548,
-    "u25": 0.452
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.489,
-    "d": 0.256,
-    "a": 0.255
-   },
-   "fair": {
-    "h": 2.04,
-    "d": 3.91,
-    "a": 3.92,
-    "o25": 1.85,
-    "u25": 2.18
-   },
-   "odds": {
-    "h": 1.95,
-    "d": 3.7,
-    "a": 3.7,
-    "o25": 1.75,
-    "u25": 2.05
-   },
-   "book": {
-    "h": "Paddy Power",
-    "d": "Sky Bet",
-    "a": "Bet365",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 2.0,
-    "d": 3.7,
-    "a": 3.75,
-    "o25": 1.75,
-    "u25": 2.1
-   },
-   "min_odds": {
-    "h": 2.15,
-    "d": 4.11,
-    "a": 4.12,
-    "o25": 1.94,
-    "u25": 2.29
-   },
-   "edge": {
-    "h": -0.046,
-    "d": -0.054,
-    "a": -0.057,
-    "o25": -0.052,
-    "u25": -0.061
-   },
-   "ah_market": {
-    "line": -0.5,
-    "home_odds": 1.95,
-    "away_odds": 1.9,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 2.04,
-    "away_fair": 1.96,
-    "home_edge": -0.043,
-    "away_edge": -0.033
-   },
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.4722,
-     0.2691,
-     0.2587
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833131,
-    "at": 1798806690394,
-    "move": 0.2135,
-    "mt": 1183,
-    "over": 0.5287
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "Walsall",
-   "away": "Cheltenham",
-   "xg": {
-    "home": 2.11,
-    "away": 1.01
-   },
-   "xg_model": {
-    "home": 2.0,
-    "away": 0.99
-   },
-   "xg_base": {
-    "home": 2.0,
-    "away": 0.99
-   },
-   "prob": {
-    "h": 0.633,
-    "d": 0.199,
-    "a": 0.168,
-    "o25": 0.62,
-    "u25": 0.38
-   },
-   "prob_base": {
-    "h": 0.604,
-    "d": 0.219,
-    "a": 0.178
-   },
-   "prob_model": {
-    "h": 0.604,
-    "d": 0.219,
-    "a": 0.178,
-    "o25": 0.574,
-    "u25": 0.426
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.633,
-    "d": 0.199,
-    "a": 0.168
-   },
-   "fair": {
-    "h": 1.58,
-    "d": 5.02,
-    "a": 5.97,
-    "o25": 1.61,
-    "u25": 2.63
-   },
-   "odds": {
-    "h": 1.55,
-    "d": 4.75,
-    "a": 5.25,
-    "o25": 1.57,
-    "u25": 2.35
-   },
-   "book": {
-    "h": "Bet365",
-    "d": "Sky Bet",
-    "a": "Bet365",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 1.55,
-    "d": 4.75,
-    "a": 5.5,
-    "o25": 1.57,
-    "u25": 2.5
-   },
-   "min_odds": {
-    "h": 1.66,
-    "d": 5.27,
-    "a": 6.26,
-    "o25": 1.69,
-    "u25": 2.76
-   },
-   "edge": {
-    "h": -0.018,
-    "d": -0.054,
-    "a": -0.12,
-    "o25": -0.027,
-    "u25": -0.107
-   },
-   "ah_market": {
-    "line": -1.0,
-    "home_odds": 1.9,
-    "away_odds": 1.95,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 1.96,
-    "away_fair": 2.04,
-    "home_edge": -0.023,
-    "away_edge": -0.034
-   },
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.586,
-     0.1995,
-     0.2145
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833176,
-    "at": 1798815571656,
-    "move": 0.3715,
-    "mt": 45952,
-    "over": 0.6592
-   },
-   "market_source": "bookmakers"
-  },
-  {
-   "div": "E3",
-   "league": "League Two",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "home": "York",
-   "away": "Salford",
-   "xg": {
-    "home": 1.72,
-    "away": 1.37
-   },
-   "xg_model": {
-    "home": 1.68,
-    "away": 1.25
-   },
-   "xg_base": {
-    "home": 1.68,
-    "away": 1.25
-   },
-   "prob": {
-    "h": 0.445,
-    "d": 0.244,
-    "a": 0.311,
-    "o25": 0.619,
-    "u25": 0.381
-   },
-   "prob_base": {
-    "h": 0.47,
-    "d": 0.248,
-    "a": 0.283
-   },
-   "prob_model": {
-    "h": 0.47,
-    "d": 0.248,
-    "a": 0.283,
-    "o25": 0.562,
-    "u25": 0.438
-   },
-   "no_market": false,
-   "weights": {
-    "w_1x2": 0.0,
-    "w_ou25": 0.025
-   },
-   "prob_market": {
-    "h": 0.445,
-    "d": 0.244,
-    "a": 0.311
-   },
-   "fair": {
-    "h": 2.25,
-    "d": 4.09,
-    "a": 3.22,
-    "o25": 1.62,
-    "u25": 2.62
-   },
-   "odds": {
-    "h": 2.15,
-    "d": 4.0,
-    "a": 3.1,
-    "o25": 1.57,
-    "u25": 2.35
-   },
-   "book": {
-    "h": "Betfred",
-    "d": "Sky Bet",
-    "a": "Bet365",
-    "o25": "Bet365",
-    "u25": "Bet365"
-   },
-   "odds_max": {
-    "h": 2.16,
-    "d": 4.0,
-    "a": 3.1,
-    "o25": 1.58,
-    "u25": 2.4
-   },
-   "min_odds": {
-    "h": 2.36,
-    "d": 4.3,
-    "a": 3.38,
-    "o25": 1.7,
-    "u25": 2.76
-   },
-   "edge": {
-    "h": -0.043,
-    "d": -0.023,
-    "a": -0.037,
-    "o25": -0.028,
-    "u25": -0.105
-   },
-   "ah_market": {
-    "line": -0.25,
-    "home_odds": 1.9,
-    "away_odds": 1.95,
-    "home_book": "Bet365",
-    "away_book": "Bet365",
-    "home_fair": 1.98,
-    "away_fair": 2.02,
-    "home_edge": -0.036,
-    "away_edge": -0.03
-   },
-   "news": [],
-   "value": [],
-   "unknown_team": [],
-   "betfair": {
-    "now": [
-     0.3875,
-     0.258,
-     0.3545
-    ],
-    "first": [
-     0.3167,
-     0.3666,
-     0.3167
-    ],
-    "first_at": 1798362833131,
-    "at": 1798815721642,
-    "move": 0.033,
-    "mt": 8346,
-    "over": 0.612
-   },
-   "market_source": "bookmakers"
-  },
   {
    "div": "EC",
    "league": "National League",
@@ -2480,9 +128,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.5604,
-     0.2345,
-     0.2052
+     0.5583,
+     0.2341,
+     0.2077
     ],
     "first": [
      0.4333,
@@ -2490,10 +138,10 @@
      0.4333
     ],
     "first_at": 1798465449002,
-    "at": 1798828082930,
-    "move": 0.3552,
-    "mt": 79,
-    "over": 0.59
+    "at": 1798856887075,
+    "move": 0.3506,
+    "mt": 116,
+    "over": 0.5934
    },
    "market_source": "bookmakers"
   },
@@ -2603,9 +251,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.4232,
-     0.2832,
-     0.2936
+     0.441,
+     0.2726,
+     0.2864
     ],
     "first": [
      0.3167,
@@ -2613,10 +261,10 @@
      0.3167
     ],
     "first_at": 1798312426417,
-    "at": 1798828082930,
-    "move": 0.1296,
-    "mt": 227,
-    "over": 0.5018
+    "at": 1798856887075,
+    "move": 0.1546,
+    "mt": 1294,
+    "over": 0.5
    },
    "market_source": "bookmakers"
   },
@@ -2726,9 +374,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.2636,
-     0.2386,
-     0.4979
+     0.2565,
+     0.2383,
+     0.5051
     ],
     "first": [
      0.3167,
@@ -2736,10 +384,10 @@
      0.3167
     ],
     "first_at": 1798312426417,
-    "at": 1798828082930,
-    "move": -0.2343,
-    "mt": 34539,
-    "over": 0.5865
+    "at": 1798856887075,
+    "move": -0.2486,
+    "mt": 35398,
+    "over": 0.6011
    },
    "market_source": "bookmakers"
   },
@@ -2849,9 +497,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.7721,
-     0.1493,
-     0.0785
+     0.7679,
+     0.1497,
+     0.0825
     ],
     "first": [
      0.3167,
@@ -2859,10 +507,10 @@
      0.3167
     ],
     "first_at": 1798472649813,
-    "at": 1798828082930,
-    "move": 0.6936,
-    "mt": 672,
-    "over": 0.648
+    "at": 1798856887075,
+    "move": 0.6854,
+    "mt": 1589,
+    "over": 0.6503
    },
    "market_source": "bookmakers"
   },
@@ -2972,9 +620,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.427,
-     0.2916,
-     0.2814
+     0.4282,
+     0.2869,
+     0.2849
     ],
     "first": [
      0.3717,
@@ -2982,10 +630,10 @@
      0.3717
     ],
     "first_at": 1798307025895,
-    "at": 1798828082930,
-    "move": 0.1456,
-    "mt": 150,
-    "over": 0.4341
+    "at": 1798856887075,
+    "move": 0.1433,
+    "mt": 228,
+    "over": 0.4452
    },
    "market_source": "bookmakers"
   },
@@ -3095,9 +743,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.3578,
-     0.3037,
-     0.3385
+     0.3681,
+     0.3048,
+     0.3271
     ],
     "first": [
      0.3717,
@@ -3105,9 +753,9 @@
      0.3717
     ],
     "first_at": 1798307025895,
-    "at": 1798828082930,
-    "move": 0.0193,
-    "mt": 495,
+    "at": 1798856887075,
+    "move": 0.041,
+    "mt": 631,
     "over": 0.4151
    },
    "market_source": "bookmakers"
@@ -3218,9 +866,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.4447,
-     0.2519,
-     0.3034
+     0.4464,
+     0.2506,
+     0.303
     ],
     "first": [
      0.3859,
@@ -3228,10 +876,10 @@
      0.3252
     ],
     "first_at": 1798472649813,
-    "at": 1798828082930,
-    "move": 0.0806,
-    "mt": 44,
-    "over": 0.5908
+    "at": 1798856887075,
+    "move": 0.0827,
+    "mt": 81,
+    "over": 0.5942
    },
    "market_source": "bookmakers"
   },
@@ -3341,9 +989,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.4038,
-     0.2386,
-     0.3576
+     0.4157,
+     0.2344,
+     0.3499
     ],
     "first": [
      0.3167,
@@ -3351,10 +999,10 @@
      0.3167
     ],
     "first_at": 1798472649813,
-    "at": 1798828082930,
-    "move": 0.0462,
-    "mt": 2759,
-    "over": 0.5958
+    "at": 1798856887075,
+    "move": 0.0658,
+    "mt": 3531,
+    "over": 0.5976
    },
    "market_source": "bookmakers"
   },
@@ -3464,9 +1112,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.6387,
-     0.198,
-     0.1633
+     0.6508,
+     0.1935,
+     0.1558
     ],
     "first": [
      0.3167,
@@ -3474,10 +1122,10 @@
      0.3167
     ],
     "first_at": 1798472649813,
-    "at": 1798828082930,
-    "move": 0.4754,
-    "mt": 428,
-    "over": 0.674
+    "at": 1798856887075,
+    "move": 0.495,
+    "mt": 498,
+    "over": 0.6787
    },
    "market_source": "bookmakers"
   },
@@ -3710,9 +1358,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.231,
-     0.2051,
-     0.5639
+     0.2239,
+     0.2039,
+     0.5722
     ],
     "first": [
      0.2554,
@@ -3720,10 +1368,10 @@
      0.5067
     ],
     "first_at": 1798472649813,
-    "at": 1798828082930,
-    "move": -0.0816,
-    "mt": 43,
-    "over": 0.7095
+    "at": 1798856887075,
+    "move": -0.097,
+    "mt": 71,
+    "over": 0.7127
    },
    "market_source": "bookmakers"
   },
@@ -3833,9 +1481,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.357,
-     0.2312,
-     0.4118
+     0.3585,
+     0.2338,
+     0.4077
     ],
     "first": [
      0.3207,
@@ -3843,10 +1491,10 @@
      0.3884
     ],
     "first_at": 1798472649813,
-    "at": 1798828082930,
-    "move": 0.0129,
-    "mt": 386,
-    "over": 0.6377
+    "at": 1798856887075,
+    "move": 0.0185,
+    "mt": 400,
+    "over": 0.6406
    },
    "market_source": "bookmakers"
   },
@@ -4079,9 +1727,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.2618,
-     0.2635,
-     0.4747
+     0.2547,
+     0.2626,
+     0.4826
     ],
     "first": [
      0.3167,
@@ -4089,10 +1737,10 @@
      0.3167
     ],
     "first_at": 1798472649813,
-    "at": 1798828082930,
-    "move": -0.2129,
-    "mt": 1818,
-    "over": 0.5106
+    "at": 1798856887075,
+    "move": -0.2279,
+    "mt": 2151,
+    "over": 0.5142
    },
    "market_source": "bookmakers"
   },
@@ -4202,9 +1850,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.5343,
-     0.2146,
-     0.2511
+     0.5187,
+     0.2157,
+     0.2656
     ],
     "first": [
      0.5074,
@@ -4212,10 +1860,10 @@
      0.2842
     ],
     "first_at": 1798472649813,
-    "at": 1798828082930,
-    "move": 0.06,
-    "mt": 2071,
-    "over": 0.6332
+    "at": 1798856887075,
+    "move": 0.0299,
+    "mt": 2326,
+    "over": 0.6344
    },
    "market_source": "bookmakers"
   },
@@ -4325,9 +1973,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.5141,
-     0.2327,
-     0.2532
+     0.5187,
+     0.2335,
+     0.2477
     ],
     "first": [
      0.4351,
@@ -4335,10 +1983,10 @@
      0.3018
     ],
     "first_at": 1798472649813,
-    "at": 1798828082930,
-    "move": 0.1276,
-    "mt": 62,
-    "over": 0.6331
+    "at": 1798856887075,
+    "move": 0.1377,
+    "mt": 110,
+    "over": 0.6314
    },
    "market_source": "bookmakers"
   },
@@ -4448,9 +2096,9 @@
    "unknown_team": [],
    "betfair": {
     "now": [
-     0.5089,
-     0.2425,
-     0.2486
+     0.5073,
+     0.2463,
+     0.2463
     ],
     "first": [
      0.4788,
@@ -4458,10 +2106,10 @@
      0.2943
     ],
     "first_at": 1798472649813,
-    "at": 1798828082930,
-    "move": 0.0758,
-    "mt": 55,
-    "over": 0.5737
+    "at": 1798856887075,
+    "move": 0.0765,
+    "mt": 78,
+    "over": 0.5772
    },
    "market_source": "bookmakers"
   }

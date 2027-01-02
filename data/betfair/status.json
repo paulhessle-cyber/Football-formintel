@@ -30,13 +30,13 @@
  ],
  "firstDay": "2026-11-20",
  "days": 25,
- "marketsFollowed": 37,
+ "marketsFollowed": 34,
  "awaitingResult": 0,
- "catalogueAt": "2027-01-01T18:27:02.880Z",
+ "catalogueAt": "2027-01-02T02:27:07.012Z",
  "delayedData": true,
- "betfairCalls": 641,
+ "betfairCalls": 692,
  "errors": 0,
  "lastError": null,
  "lastErrorAt": null,
- "now": "2027-01-01T18:29:04.013Z"
+ "now": "2027-01-02T02:40:16.459Z"
 }
